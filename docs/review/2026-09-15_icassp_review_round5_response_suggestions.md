@@ -6,8 +6,11 @@ Depends on the Inference Setting*; 4 páginas de contenido + página 5 solo de r
 **Destinatario:** el editor del draft. **Regla de este documento:** cada número lleva su artefacto congelado; nada
 aquí proviene de un experimento nuevo. Intervalos = bootstrap percentil 95 % sobre prompts, B = 10⁴, salvo indicación.
 
-> Nota previa: el bloque "Análisis otro agente" que acompañaba a esta revisión es, palabra por palabra, el mismo
-> texto de la revisión. No hay una segunda opinión que integrar; este documento responde a una sola fuente.
+> Nota previa (actualizada 15:47): el primer envío del "análisis del otro agente" era una copia de la revisión; el
+> análisis real llegó después y se contrasta en §0b. **Ese análisis se hizo sobre el Draft 16** (título
+> "Recovery Gain Is Operating-Point Dependent…", sección "Prompt-sample and short-generation diagnostics", frase
+> "order of magnitude"), no sobre el Draft 17 que es el manuscrito vigente. Varias cosas que declara "ya resueltas en
+> el repo" están resueltas en el 16 y **no** en el 17 (ver §0b).
 
 ## 0. Resumen ejecutivo
 
@@ -29,6 +32,29 @@ alternativa que el propio revisor ofrece.
 Comentarios menores: semillas por prompt (reformular con la evidencia de réplicas existente), FAD/IS (existe FAD a
 10.24 s; por duración sería 0 cr en CPU pero solo para el companion), tabla A/B (recomiendo comprimir, no tabular),
 justificación de 192/96 (existe), cómputo de los fine-tunes (existe), frase del abstract (propuesta en §9).
+
+## 0b. Contraste con el análisis del otro agente
+
+Coincidimos en lo esencial: el crop check al centro, el experimento de 20k como piloto, quitar "nine times", separar
+duración de conjunto de prompts en el título, no gastar en entrenamientos nuevos, no meter FAD/IS. Difiero en cuatro
+puntos, y el primero es el que importa para el editor.
+
+| Punto | Otro agente | Este informe | Por qué |
+|---|---|---|---|
+| Control CLAP a 10.0 s | "No se cierra con los números actuales; hay que truncar 10.24 → 10.0 s y re-puntuar" | **Ese control ya está hecho por construcción**: el scorer congelado recorta centrado todo clip a 10.0 s antes de CLAP. El J = 0.159 del paper *es* el J con clips de 10.0 s. Re-puntuar reproduciría los mismos números (salvo 0.12 s de desplazamiento entre recorte centrado y recorte de cabeza). | `gate0_clap_scorer.py::_load`, líneas 57–63: `cap = SR * 10; if len(w) > cap: w = w[s:s+cap]`; la rama de fusión de `ClapFeatureExtractor._get_input_mel` exige `len > max_length`. Lo que falta no es un experimento sino la frase de §2. |
+| 65 % "ya mejorado en el repo, no hace falta tabla" | Cita la sección "Prompt-sample and short-generation diagnostics" | Esa sección existe en el **Draft 16** archivado; en el **Draft 17** el 65 % volvió a Limitaciones, que es exactamente lo que el revisor critica. Sigue haciendo falta ponerlo en Resultados (tabla de 4 filas o 3 frases, a gusto del editor; los números son los de §6). | `grep` sobre `icassp/icassp_operating_point.tex` (Draft 17): sin esa sección; el 65 % está en el párrafo "The scope is one model family…" de la Discusión. |
+| "order of magnitude" | "La última versión todavía la tiene" | El Draft 17 dice "about nine times smaller" en el abstract; el efecto es el mismo y la acción también (quitarlo). | Abstract, línea 51 del `.tex`. |
+| "prompt domain" y término paraguas "evaluation condition" | Usar "domain shift" / "prompt domain" | Usar **"prompt set"** (la palabra del revisor). El registro del proyecto evita "domain" porque el conjunto hip-hop cambia contenido *y* estilo de caption a la vez (captions 7× más largas; `docs/claims_matrix.md` C4: "domain bundles content and caption style"). El paraguas "evaluation condition" me parece bien; el Draft 17 ya lo usa en la Discusión ("Recovery depends on the evaluation conditions"). | Claims matrix C4; ledger RECOVERY-CROSS-SEVERITY-REP-1-RESULT §7 ("say context dependence, NOT domain interaction"). |
+
+Dos sugerencias suyas que adopto y no estaban en mi versión: (i) quitar la Ec. 3 y explicar la predicción en una frase
+(ahorra ≈ 3 líneas; añadido a §10); (ii) la frase mecanicista en Discusión con la palabra "hypothesis", que coincide
+con mi §1 y cuya redacción suya es buena: "One plausible mechanism is a mismatch between short latent trajectories
+and the fixed duration used during training, although the present experiments do not isolate this effect." Añadiría
+la evidencia en contra que ya tenemos (el denso responde como el audio real; al 65 % el podado conserva la respuesta),
+porque un revisor que propuso la hipótesis va a preguntar por ella.
+
+Sobre su recomendación de hacer *primero* el control a 10.0 s y dejar que "ese resultado determine cuánto endurecer el
+resto": no hay nada que esperar. El resultado ya existe y es el del paper.
 
 ## 1. Debilidad 1 — mecanismo y "aritmética"
 
@@ -103,6 +129,12 @@ scoring del paper; `preprocessor_config.json` de la revisión `365dea6e`; `trans
   batch de 192 ítems por sistema, de modo que el sorteo queda emparejado por posición entre sistemas. Efecto medido
   sobre medias ≤ 0.002 (ledger DRAFT4-DENSE-DURATION-CONTROL); por clip hasta 0.10.
 * El check con audio real usa la misma rama (referencias de 10 s y su recorte a 3.84 s).
+* La asimetría que sí queda entre duraciones no es la fusión sino el **relleno por repetición**: un clip de 3.84 s se
+  repite ≈ 2.6 veces hasta 10 s, un clip de 10.0 s no. Esa asimetría la absorbe el check de recorte: la generación
+  larga recortada a 3.84 s y la generación corta directa pasan por *exactamente* el mismo preprocesado (mismo relleno,
+  misma longitud), y aun así R_crop = 0.172 [0.150, 0.194] frente a R_short = 0.085 [0.066, 0.105]. Es decir, el
+  check de recorte ya es la comparación con ruta de scorer idéntica que el revisor pide; conviene decirlo con esas
+  palabras al presentarlo.
 
 **Cambio de texto (2.2).** La frase actual "Its short-audio preprocessing includes stochastic fusion-path selection in
 the evaluated implementation…" es la que provoca la objeción. Propuesta:
@@ -258,9 +290,10 @@ tabla aparte de cuatro líneas, y una sola frase en Limitaciones en lugar del p�
 | Partición ventana/longitud del recorte | +2 | Párrafo 15.36 s → 1 frase | −3 |
 | Frase CLAP ≤ 10 s | +1 | Frase TANGO/TTA-Bench de la Introducción | −2 |
 | Cómputo de fine-tunes, n de 192/96/64 | +3 | Párrafo 65 % de Limitaciones → 1 frase | −4 |
-| **Total** | **+20** | | **−24** |
+|  |  | Ec. 3 → una frase (sugerencia del otro agente) | −3 |
+| **Total** | **+20** | | **−27** |
 
-Neto ≈ −4 líneas: cabe.
+Neto ≈ −7 líneas: cabe, con margen para la frase mecanicista de Discusión.
 
 ## 11. Lo que no recomiendo
 
