@@ -37,6 +37,11 @@ T4, their CPU lanes). gpuq-eal, Lightning and paid compute are excluded. The wor
 | `aldm7536-e0d-1` | Kaggle T4 | e2r2-1 | pending |
 | `aldm7536-score-E1-colab-2` | Colab CPU | e0d-1 | pending |
 
+**Lane insurance (21:05Z):** `aldm7536-smoke-4` (Kaggle T4, no dependency, queued last among ours at `b805712`). If prep ends
+before Kaggle frees (≈ 22:16Z), smoke-3 runs: cancel smoke-4 (`python -m gpuq cancel aldm7536-smoke-4`). If smoke-4 starts
+first: cancel smoke-3 and the jobs above that depend on it, and requeue the chain with number 2, `e1a 2` depending on
+`aldm7536-smoke-4 aldm7536-prep-colab-1` (the audit must still gate generation), the rest as in the table.
+
 A failed or cancelled job blocks every job that depends on it. Requeue the stage with the next number and requeue its
 dependants. Never touch another project's job.
 
