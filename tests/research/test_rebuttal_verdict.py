@@ -49,7 +49,7 @@ def main():
         x = rng.normal(0, .05, n); return x - x.mean() + mean + shift
     saved = RV.SCORES, RV.VALIDATION
     with tempfile.TemporaryDirectory() as d:
-        RV.SCORES, RV.VALIDATION = d, f"{d}/validation.json"
+        RV.SCORES, RV.VALIDATION, RV.HOST = d, f"{d}/validation.json", "hostA"
         check("no validation file -> verdict refused (validated() is False)", RV.validated() is False)
         write("pruned2_A__ac_short__r0", around(cm[("pruned2_A", "3.84")]))
         write("recovered2__ac_short__r0", around(cm[("recovered2", "3.84")]))
@@ -70,6 +70,14 @@ def main():
         it2 = RV.interim_e1(Pn, {d3: Pn[d3] + .05, d10: Pn[d10] + .2}, validated=False)
         check("with e1b scored, R_raw2 has a real CI but no label before validation",
               it2["J"]["R_rawRec_vs_rawPruned"]["lo"] is not None and it2["J"]["R_rawRec_vs_rawPruned"]["label"] is None)
+        v4 = RV.validate_scorer(); json.dump({**v4, "status": "PASS"}, open(RV.VALIDATION, "w"))
+        check("a PASS recorded for another host does not validate this one", RV.validated() is True and (setattr(RV, "HOST", "hostB") or RV.validated() is False))
+        RV.HOST = "hostA"; f = json.load(open(f"{d}/pruned2_A__ac_short__r0.json")); f["host_tag"] = "hostB"; json.dump(f, open(f"{d}/pruned2_A__ac_short__r0.json", "w"))
+        try:
+            RV.provenance(["pruned2_A__ac_short__r0"]); mixed = False
+        except SystemExit:
+            mixed = True
+        check("a cell scored on another host is refused (rule 4)", mixed)
     RV.SCORES, RV.VALIDATION = saved
     print("RESULT:", "PASS" if all(R) else "FAIL", f"{sum(R)}/{len(R)}"); return 0 if all(R) else 1
 if __name__ == "__main__": sys.exit(main())

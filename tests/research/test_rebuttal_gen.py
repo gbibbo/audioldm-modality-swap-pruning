@@ -56,6 +56,35 @@ def main():
         js = json.loads(next(Path(d).rglob("pruned2_raw__ac_short__r0/shard_03.json")).read_text()); js["rows"] = js["rows"][:-1]
         next(Path(d).rglob("pruned2_raw__ac_short__r0/shard_03.json")).write_text(json.dumps(js))
         bad = Stub(); RG.run_stage("e1a", rem, bad, d); check("a short manifest is not accepted as complete", bad.n == 1)
+    # Amendment 2: two backends on one remote, opposite directions, first complete copy wins, backend recorded
+    with tempfile.TemporaryDirectory() as d:
+        rem = LocalRemote(d); os.environ["REBUTTAL_BACKEND"] = "gpuq-personal/kaggle"
+        fwd = Stub(die_after=6)
+        try:
+            RG.run_stage("e1a", rem, fwd, d, log=lambda *a, **k: None)
+        except KeyboardInterrupt:
+            pass
+        os.environ["REBUTTAL_BACKEND"] = "gpuq-personal/colab"
+        rev = Stub(); n, sk = RG.run_stage("e1a", rem, rev, d, log=lambda *a, **k: None, reverse=True)
+        check("reverse backend finishes the 10 shards the forward one left, skips its 6", (n, sk, rev.n) == (16, 6, 10))
+        b0 = rem.get_json(RG.shard_rel("pruned2_raw__ac_short__r0", 0) + ".json")["backend"]["queue"]
+        b15 = rem.get_json(RG.shard_rel("pruned2_raw__ac_native__r0", 7) + ".json")["backend"]["queue"]
+        check("each shard manifest names the backend that made it", (b0, b15) == ("gpuq-personal/kaggle", "gpuq-personal/colab"))
+    with tempfile.TemporaryDirectory() as d:
+        rem = LocalRemote(d)
+        class Racer(Stub):
+            def __call__(self, s, c, r, ps):
+                out = super().__call__(s, c, r, ps)
+                if self.n == 1:                                   # the other backend stores this very shard first
+                    od = Path(d) / "other"; od.mkdir(exist_ok=True); files = []
+                    for p in ps:
+                        f = od / f"o_{p['prompt_index']}.wav"; f.write_bytes(b"other backend"); files.append(str(f))
+                    RG.store_shard(rem, RG.cell_name(s, c, r), 0, [{"prompt_index": p["prompt_index"]} for p in ps], files, {"other": True}, d)
+                return out
+        RG.STAGES["_t"] = [("pruned2_raw", "ac_short", 0)]
+        RG.run_stage("_t", rem, Racer(), d, log=lambda *a, **k: None)
+        check("a shard completed elsewhere during generation is not overwritten", rem.get_json(RG.shard_rel("pruned2_raw__ac_short__r0", 0) + ".json")["provenance"] == {"other": True})
+        del RG.STAGES["_t"]
     ok = all(v for _n, v in R); print("RESULT:", "PASS" if ok else "FAIL", f"{sum(v for _n, v in R)}/{len(R)}"); return 0 if ok else 1
 
 

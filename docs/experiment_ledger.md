@@ -2650,3 +2650,24 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   clip existed (prep-2 / smoke-2 still pending). Addendum and protocols unchanged.
 * **Code:** `rebuttal_verdict.verdict_e1` gives ρ from the committed dense mean with a pending interval when dense per-prompt
   scores are absent; tests 21/21. Runbook in `docs/rebuttal_7536_execution.md` §6 updated.
+
+### 2026-12-03 (MVD 16:4x) | REBUTTAL-7536-AMENDMENT-2 | Compute backends: local + gpuq-personal + gpuq-eal authorised (Gabriel); frozen before any score
+
+* **Change (Gabriel):** local computer, gpuq-personal and gpuq-eal authorised; this replaces "no EAL queue" and "do not score
+  locally". Lightning and paid compute stay excluded. Rules: qualify each generation backend by the same smoke (reference clips
+  within 1 LSB); run in parallel, splitting stages by shard and recording each shard's backend; on gpuq-eal no reordering; score
+  each verdict's cells on one host that passes the scorer gate; use the local computer where it can finish in time, deleting
+  nothing; report qualified backends and speeds.
+* **Application:**
+  * The local computer has no CUDA GPU and 1.37 GB free on C: (no other drive), so it does no generation and no scoring.
+  * Backends to qualify: gpuq-personal Kaggle T4 and Colab T4.
+  * **gpuq-eal held pending Gabriel's confirmation.** Its Kaggle (`gbibboeal`) and Google accounts are Gabriel's second accounts
+    on the same platforms. The first message forbids using multiple accounts to circumvent provider quotas, and gpuq's own docs
+    record that Colab and Kaggle forbid it.
+  * Prep moved to the Colab CPU lane (available now); its audit loads one checkpoint at a time.
+* **Frozen:** `docs/rebuttal_7536_amendment_2.md` + `.sha256`, while `audioldm-7536/scores/` was empty (19:39Z).
+* **Code:** backend tag per shard, reverse walk and first-copy-wins for a second backend, per-host scoring sets and per-host
+  gate, mixed-host refusal, submit script `PLATFORM` + scoring sets, gpuq-eal refused, reorder on both lanes of gpuq-personal
+  only. Tests 13/13, 23/23, 10/10, 5/5.
+* **Queue:** `aldm7536-prep-2` / `-smoke-2` (never started) cancelled. Queued at this commit: `aldm7536-prep-colab-1` (Colab
+  CPU), then `aldm7536-smoke-3` (Kaggle T4) and `aldm7536-smoke-colab-1` (Colab T4), both depending on prep.

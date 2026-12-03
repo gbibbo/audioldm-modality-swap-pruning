@@ -13,8 +13,15 @@ file already names the same 192 WAV hashes is skipped, so a rerun or a second at
 Frozen clips, if recovered: audioldm-7536/frozen/<system>__<context>__r0.{tar,json} (json rows: prompt_index, wav,
 wav_sha256) are scored as cell frozen__<system>__<context>__r0, same convention (scorer validation, route 1).
 
-  .venv-metrics/bin/python scripts/research/rebuttal_score_job.py --stage e1a
-  .venv-metrics/bin/python scripts/research/rebuttal_score_job.py --cells pruned2_raw__ac_short__r0 pruned2_raw__ac_native__r0
+Amendment 2, rule 4: all cells that enter one verdict are scored on the same host, and that host must pass the scorer gate.
+So a job scores a whole verdict SET in one session and stores it under its host tag (GPUQ job id + attempt):
+audioldm-7536/scores/<host>/<cell>.json, plus <host>/_host.json. A new attempt is a new host and scores the set again.
+  interim-e1a  pruned2_raw (required), recovered2_raw (if complete)                      -> interim report, no verdict
+  E1           pruned2_raw (required), recovered2_raw, pruned2_A r0, recovered2 r0, dense r0, frozen__* (each if complete)
+  E2           pruned2_A / recovered2 r1 (required), r2, r0, frozen__* (each if complete)
+The gate cells (e0 r0 or frozen__*) are in E1 and E2, so the verdict host validates itself.
+
+  .venv-metrics/bin/python scripts/research/rebuttal_score_job.py --set interim-e1a
 """
 from __future__ import annotations
 
@@ -32,8 +39,26 @@ CONVENTION = ("one seed-once fused-CLAP call per 192-clip cell, AudioCaps prompt
               "manifest (frozen xsev convention); never shard by shard")
 
 
-def score_rel(cell):
-    return f"{SCORE_PREFIX}/{cell}.json"
+def C(system, ctx, rep):
+    return RG.cell_name(system, ctx, rep)
+
+
+SETS = {   # name -> (required cells, optional cells); optional cells are scored only if complete on the remote
+    "interim-e1a": ([C("pruned2_raw", c, 0) for c in RG.CTXS], [C("recovered2_raw", c, 0) for c in RG.CTXS]),
+    "E1": ([C("pruned2_raw", c, 0) for c in RG.CTXS],
+           [C(s, c, 0) for s in ("recovered2_raw", "pruned2_A", "recovered2", "dense") for c in RG.CTXS] + FROZEN_CELLS),
+    "E2": ([C(s, c, 1) for s in ("pruned2_A", "recovered2") for c in RG.CTXS],
+           [C(s, c, r) for r in (2, 0) for s in ("pruned2_A", "recovered2") for c in RG.CTXS] + FROZEN_CELLS),
+}
+
+
+def host_tag():
+    job = os.environ.get("GPUQ_JOB_ID")
+    return f"{job}.a{os.environ.get('GPUQ_ATTEMPT', '1')}" if job else f"local-{platform.node()}"
+
+
+def score_rel(cell, host):
+    return f"{SCORE_PREFIX}/{host}/{cell}.json"
 
 
 def wav_digest(rows):
@@ -102,7 +127,7 @@ def check_env():
     return {**have, "torch_threads": torch.get_num_threads()}
 
 
-def score_cells(cells, remote, scratch, log=print, score_fn=None, env=None):
+def score_cells(cells, remote, scratch, host, log=print, score_fn=None, env=None):
     """score_fn(groups, out_path, extra) is r2_verdict.score_groups in the job; tests inject a stub."""
     if score_fn is None:
         import r2_verdict as V
@@ -112,9 +137,9 @@ def score_cells(cells, remote, scratch, log=print, score_fn=None, env=None):
     for cell in cells:
         rows = cell_rows(remote, cell)
         dig = wav_digest(rows)
-        old = remote.get_json(score_rel(cell))
+        old = remote.get_json(score_rel(cell, host))
         if old and old.get("wav_digest") == dig and old.get("results", [{}])[0].get("n") == 192:
-            log(f"skip {cell}: already scored for these 192 WAVs ({dig[:12]})", flush=True)
+            log(f"skip {cell}: already scored on this host for these 192 WAVs ({dig[:12]})", flush=True)
             done.append(cell)
             continue
         dest = os.path.join(scratch, "score", cell)
@@ -128,29 +153,48 @@ def score_cells(cells, remote, scratch, log=print, score_fn=None, env=None):
         t0 = time.time()
         score_fn([{"name": cell, "items": items, "reps": 1}], out,
                        {"cell": cell, "wav_digest": dig, "wav_sha256": [r["wav_sha256"] for r in rows], "items_sha256": gin,
-                        "convention": CONVENTION, "env": env, "host": host_info()})
+                        "convention": CONVENTION, "env": env, "host": host_info(), "host_tag": host})
         d = json.load(open(out)); d["score_seconds"] = round(time.time() - t0, 1); json.dump(d, open(out, "w"), indent=1)
-        remote.put(out, score_rel(cell))
-        log(f"stored {score_rel(cell)} matched_mean {d['results'][0]['matched_mean']:.6f} ({d['score_seconds']} s)", flush=True)
+        remote.put(out, score_rel(cell, host))
+        log(f"stored {score_rel(cell, host)} matched_mean {d['results'][0]['matched_mean']:.6f} ({d['score_seconds']} s)", flush=True)
         for f in os.listdir(dest):
             os.unlink(os.path.join(dest, f))
         done.append(cell)
     return done
 
 
+def complete(remote, cell):
+    try:
+        cell_rows(remote, cell); return True
+    except SystemExit:
+        return False
+
+
+def run_set(name, remote, scratch, host, log=print, score_fn=None, env=None):
+    req, opt = SETS[name]
+    missing = [c for c in req if not complete(remote, c)]
+    if missing:
+        raise SystemExit(f"set {name}: required cells not complete on the remote: {missing}")
+    cells = req + [c for c in opt if complete(remote, c)]
+    log(f"set {name} on host {host}: {len(cells)} cells: {', '.join(cells)}", flush=True)
+    done = score_cells(cells, remote, scratch, host, log=log, score_fn=score_fn, env=env)
+    rec = {"host": host, "set": name, "cells": done, "host_info": host_info(), "env": env if env else None,
+           "finished_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    remote.put_json(rec, f"{SCORE_PREFIX}/{host}/_host.json")
+    remote.put_json(rec, f"{SCORE_PREFIX}/_hosts/{host}.json")          # flat index: lets the workstation list the hosts
+    return done
+
+
 def main():
     ap = argparse.ArgumentParser()
-    g = ap.add_mutually_exclusive_group(required=True)
-    g.add_argument("--stage", choices=list(RG.STAGES) + ["frozen"])
-    g.add_argument("--cells", nargs="+")
+    ap.add_argument("--set", required=True, choices=list(SETS))
     ap.add_argument("--scratch", default=os.environ.get("GPUQ_SCRATCH", "artifacts/rebuttal_7536/scratch"))
     a = ap.parse_args()
-    cells = a.cells or (FROZEN_CELLS if a.stage == "frozen" else [RG.cell_name(*c) for c in RG.STAGES[a.stage]])
     from gpuq.storage import Remote
     remote = Remote.from_env()
     os.makedirs(a.scratch, exist_ok=True)
-    done = score_cells(cells, remote, a.scratch)
-    print("SCORING COMPLETE:", ", ".join(done), flush=True)
+    done = run_set(a.set, remote, a.scratch, host_tag())
+    print("SCORING COMPLETE on host", host_tag(), ":", ", ".join(done), flush=True)
     return 0
 
 

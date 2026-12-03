@@ -88,6 +88,15 @@ convention). The fallback never replaces a published number; the result JSON rec
   Every shard json carries git SHA, GPUQ job/attempt/platform, GPU name, torch/CUDA/cuDNN versions, peak VRAM, manifest
   sha256, the in-memory U-Net sha256 before and after, and per-clip seed, settings and WAV sha256.
 
+## 4b. Amendment 2 (2026-12-03): backends
+
+Authorised: the local computer, gpuq-personal, gpuq-eal (Lightning and paid compute excluded). Local computer: no CUDA GPU and
+1.37 GB free, so no generation and no scoring. gpuq-personal: Kaggle T4 and Colab T4 lanes; each generates only after its own
+smoke PASS. They split each stage on the shared remote (Kaggle forward, Colab `--reverse`), and the backend is recorded per
+shard. Scoring: one host per verdict set (`score-E1`, `score-E2`), gated on that host; `score-interim-e1a` for the early
+report. gpuq-eal: held (its Kaggle and Google accounts are Gabriel's second accounts; see Amendment 2), and the submit script
+refuses it. Colab jobs: `PLATFORM=colab bash scripts/research/rebuttal_gpuq_submit.sh <stage> <n> [deps]` → `aldm7536-<stage>-colab-<n>`.
+
 ## 5. Lightning (not used)
 
 The Lightning CLI on this computer (2026.8.18) answered 410 to `studio list`. A read-only probe with the current SDK

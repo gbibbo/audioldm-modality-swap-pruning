@@ -109,21 +109,28 @@ def audit():
     U = "model.diffusion_model."
     raw = lambda sd: {k[len(U):]: v for k, v in sd.items() if k.startswith(U)}
     cfg = yaml.load(open(XG.CONFIG), Loader=yaml.FullLoader)
-    dense, pr, rec = load(CK + "audioldm-m-full.ckpt"), load(CK + "l1_audioldm-m-full_p1_dp1.ckpt"), load(CK + "l1_p1_dp1_finetuned_global_step_999999.ckpt")
-    target = rm.build_pruned_unet(cfg, [1, 2, 1, 1]).state_dict()
-    rk = rm.load_l1_ranking("artifacts/m0_baseline_reproduction/sorted_indexes_dict.pkl")
-    rawp = raw(pr); extra = sorted(set(rawp) - set(target)); keys = sorted(set(rawp) & set(target))
-    bprime = PO.prune_general(raw(dense), target, rk, PO.LAYER_MAP_BPRIME)
-    eq = sum(1 for k in keys if k in bprime and bprime[k].shape == rawp[k].shape and torch.equal(bprime[k].float(), rawp[k].float()))
+    import gc
     def ema_use(sd):
         r = raw(sd); use = 0
         for k, v in r.items():
             e = sd.get("model_ema." + ("diffusion_model." + k).replace(".", ""))
             use += int(e is not None and e.shape == v.shape)
         return use, len(r)
+    # one checkpoint in memory at a time (peak ~ dense + two pruned U-Nets), so the audit fits a 12-GB Colab CPU machine
+    target = rm.build_pruned_unet(cfg, [1, 2, 1, 1]).state_dict()
+    rk = rm.load_l1_ranking("artifacts/m0_baseline_reproduction/sorted_indexes_dict.pkl")
+    pr = load(CK + "l1_audioldm-m-full_p1_dp1.ckpt")
+    rawp = raw(pr); extra = sorted(set(rawp) - set(target)); keys = sorted(set(rawp) & set(target)); pr_use = ema_use(pr)
+    del pr; gc.collect()
+    dense = load(CK + "audioldm-m-full.ckpt")
+    bprime = PO.prune_general(raw(dense), target, rk, PO.LAYER_MAP_BPRIME)
+    del dense; gc.collect()
+    eq = sum(1 for k in keys if k in bprime and bprime[k].shape == rawp[k].shape and torch.equal(bprime[k].float(), rawp[k].float()))
+    del bprime; gc.collect()
+    rec = load(CK + "l1_p1_dp1_finetuned_global_step_999999.ckpt"); rec_use = ema_use(rec)
     out = {"released_pruned_raw_tensors": len(rawp), "released_pruned_extra_keys_not_in_(1,2,1,1)": extra,
            "bprime_of_dense_raw_equals_released_raw_pruned": f"{eq}/{len(keys)}",
-           "released_pruned_ema_usable": "%d/%d" % ema_use(pr), "recovered_ema_usable": "%d/%d" % ema_use(rec),
+           "released_pruned_ema_usable": "%d/%d" % pr_use, "recovered_ema_usable": "%d/%d" % rec_use,
            "recovered_raw_vs_ema_mean_rel_diff": None, "inputs": {}}
     r = raw(rec); rel = []
     for k, v in r.items():
@@ -134,7 +141,7 @@ def audit():
         out["inputs"][d] = {"md5": m, "sha256": digest(d, "sha256"), "size": os.path.getsize(d)}
     for n in FROM_TAR:
         out["inputs"][CK + n] = {"sha256": digest(CK + n, "sha256"), "size": os.path.getsize(CK + n)}
-    out["e1_semantics_pass"] = extra == sorted(XG.PRUNED_DP1_ORPHANS) and eq == len(keys) == len(target) and ema_use(pr)[0] < ema_use(pr)[1] and ema_use(rec)[0] == ema_use(rec)[1]
+    out["e1_semantics_pass"] = extra == sorted(XG.PRUNED_DP1_ORPHANS) and eq == len(keys) == len(target) and pr_use[0] < pr_use[1] and rec_use[0] == rec_use[1]
     print(json.dumps(out, indent=1), flush=True)
     return out
 

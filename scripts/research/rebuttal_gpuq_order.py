@@ -5,8 +5,8 @@ Gabriel 2026-12-03: "Do not cancel or modify jobs from other projects ... If the
 cancelling anything, do it." GPUQ starts, per lane, the first runnable job in queue.json order (gpuq.jobs.pick), and
 queue.json may be edited directly (gpuq docs/HOW_IT_WORKS.md). This script changes only the ORDER of entries, through gpuq's
 own read-modify-write (gpuq.cli.edit_queue): no entry is cancelled, added, removed or edited, the running job is not touched,
-and our jobs keep their relative order. They are placed just before the first other-project job that is still pending and
-could start on the Kaggle lane.
+and our jobs keep their relative order. They are placed just before the first other-project job that is still pending
+(either lane). gpuq-personal only (Amendment 2, rule 3: no reordering on gpuq-eal).
 
   python scripts/research/rebuttal_gpuq_order.py [--dry-run]       (GPUQ_DIR defaults to C:/VS/gpuq-personal)
 """
@@ -21,9 +21,8 @@ def reorder(jobs, status):
     def ours(j):
         return j.get("id", "").startswith(OURS) and not j.get("cancel") and status.get(j.get("id"), "pending") not in FINISHED
 
-    def blocks(j):
-        return (not j.get("id", "").startswith(OURS) and not j.get("cancel") and status.get(j.get("id"), "pending") == "pending"
-                and j.get("platform", "auto") in ("kaggle", "auto"))
+    def blocks(j):     # any pending job of another project, on either lane (this project now uses Kaggle and Colab)
+        return not j.get("id", "").startswith(OURS) and not j.get("cancel") and status.get(j.get("id"), "pending") == "pending"
 
     mine = [j for j in jobs if ours(j)]
     rest = [j for j in jobs if not ours(j)]
@@ -36,6 +35,8 @@ def reorder(jobs, status):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
     gdir = os.environ.get("GPUQ_DIR", "C:/VS/gpuq-personal")
+    if "gpuq-personal" not in gdir.replace("\\", "/"):
+        raise SystemExit("REFUSED: reordering is allowed on gpuq-personal only")
     sys.path.insert(0, gdir)
     from pathlib import Path
     from gpuq import cli, settings as S

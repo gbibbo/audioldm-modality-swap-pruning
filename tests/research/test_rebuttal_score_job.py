@@ -42,18 +42,18 @@ def main():
         rem = LocalRemote(os.path.join(d, "remote")); scratch = os.path.join(d, "scratch"); os.makedirs(scratch)
         cells = [RG.cell_name(*c) for c in RG.STAGES["e1a"]]
         RG.run_stage("e1a", rem, gen_stub, scratch, log=lambda *a, **k: None)
-        sc = Scorer(); SJ.score_cells(cells, rem, scratch, log=lambda *a, **k: None, score_fn=sc, env=env)
+        sc = Scorer(); SJ.score_cells(cells, rem, scratch, "h1", log=lambda *a, **k: None, score_fn=sc, env=env)
         check("one call per cell, one group of 192 per call", [(n, len(o)) for n, _c, o in sc.calls] == [(1, 192), (1, 192)])
         check("items in prompt_index order 0..191", all(o == list(range(192)) for _n, _c, o in sc.calls))
-        stored = rem.get_json(SJ.score_rel(cells[0]))
+        stored = rem.get_json(SJ.score_rel(cells[0], "h1"))
         check("score file stored with the 192 WAV hashes it belongs to", stored and stored["wav_digest"] and len(stored["wav_sha256"]) == 192)
-        again = Scorer(); SJ.score_cells(cells, rem, scratch, log=lambda *a, **k: None, score_fn=again, env=env)
+        again = Scorer(); SJ.score_cells(cells, rem, scratch, "h1", log=lambda *a, **k: None, score_fn=again, env=env)
         check("a rerun scores nothing", again.calls == [])
         # a missing shard: the cell is refused, nothing is scored
-        rem.delete(RG.shard_rel(cells[1], 5) + ".json"); rem.delete(SJ.score_rel(cells[1]))
+        rem.delete(RG.shard_rel(cells[1], 5) + ".json"); rem.delete(SJ.score_rel(cells[1], "h1"))
         part = Scorer()
         try:
-            SJ.score_cells([cells[1]], rem, scratch, log=lambda *a, **k: None, score_fn=part, env=env); refused = False
+            SJ.score_cells([cells[1]], rem, scratch, "h1", log=lambda *a, **k: None, score_fn=part, env=env); refused = False
         except SystemExit:
             refused = True
         check("a cell with a missing shard is refused (never scored shard by shard)", refused and part.calls == [])
@@ -63,10 +63,21 @@ def main():
         rem.put_json(man, RG.shard_rel(cells[1], 5) + ".json")
         bad = Scorer()
         try:
-            SJ.score_cells([cells[1]], rem, scratch, log=lambda *a, **k: None, score_fn=bad, env=env); caught = False
+            SJ.score_cells([cells[1]], rem, scratch, "h1", log=lambda *a, **k: None, score_fn=bad, env=env); caught = False
         except SystemExit:
             caught = True
         check("a WAV whose sha256 differs from its manifest stops the job before scoring", caught and bad.calls == [])
+        other = Scorer(); SJ.score_cells([cells[0]], rem, scratch, "h2", log=lambda *a, **k: None, score_fn=other, env=env)
+        check("another host scores the cell again (no reuse across hosts)", len(other.calls) == 1)
+        rem.delete(RG.shard_rel(cells[1], 5) + ".json"); RG.run_stage("e1a", rem, gen_stub, scratch, log=lambda *a, **k: None)  # repair
+        st = Scorer(); done = SJ.run_set("interim-e1a", rem, scratch, "h3", log=lambda *a, **k: None, score_fn=st, env=env)
+        check("a set scores its complete required cells and skips incomplete optional ones",
+              done == cells and rem.get_json(f"{SJ.SCORE_PREFIX}/h3/_host.json")["cells"] == cells)
+        try:
+            SJ.run_set("E2", rem, scratch, "h4", log=lambda *a, **k: None, score_fn=Scorer(), env=env); stopped = False
+        except SystemExit:
+            stopped = True
+        check("a set whose required cells are missing is refused", stopped)
         check("the frozen route lists the four EMA r0 cells", SJ.FROZEN_CELLS == ["frozen__pruned2_A__ac_short__r0", "frozen__pruned2_A__ac_native__r0",
                                                                                 "frozen__recovered2__ac_short__r0", "frozen__recovered2__ac_native__r0"])
     ok = all(R); print("RESULT:", "PASS" if ok else "FAIL", f"{sum(R)}/{len(R)}"); return 0 if ok else 1

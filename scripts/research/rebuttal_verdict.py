@@ -6,7 +6,9 @@ a frozen result; writes configs/research/rebuttal_7536_*.json.
 Audio is never scored here (Gabriel 2026-12-03): every score file is made by scripts/research/rebuttal_score_job.py on a
 Kaggle CPU machine in the frozen scorer environment and stored on the GPUQ remote. This script only reads those files.
 
-  --fetch-scores         download audioldm-7536/scores/*.json from the GPUQ remote (KB-sized files)
+  --fetch-scores         download every scoring host's files (audioldm-7536/scores/<host>/...) from the GPUQ remote (KB)
+  --host <tag>           the scoring host to use; default: the latest host that scored the set the action needs.
+                         Amendment 2, rule 4: every cell of one verdict comes from ONE host, and that host passed the gate
   --validate-scorer      Addition A gate: route 1 frozen clips vs frozen per-prompt scores (max |diff| <= 1e-5), route 2
                          regenerated r0 (stage e0) group means vs configs/research/xsev_result.json (|diff| <= 1e-4)
   --interim-e1a          points from the committed means as soon as pruned2_raw is scored; intervals marked pending
@@ -24,12 +26,13 @@ import r2_verdict as V
 
 NS = "REBUTTAL-7536|BOOTSTRAP|2026-12-03"
 ROOT = "artifacts/rebuttal_7536"
-SCORES = f"{ROOT}/scores"
+HOST = None
+SCORES = f"{ROOT}/scores/_none"
 SESOI = V.SESOI
 CTX = {"3.84": "ac_short", "10.24": "ac_native"}
 XSEV = "configs/research/xsev_result.json"
 D192 = "configs/research/xsev_dense_192_control_result.json"
-VALIDATION = "configs/research/rebuttal_7536_scorer_validation.json"
+VALIDATION = "configs/research/rebuttal_7536_scorer_validation__none.json"
 TOL_PER_PROMPT, TOL_GROUP_MEAN = 1e-5, 1e-4                     # Gabriel 2026-12-03, Addition A
 N = 192
 
@@ -43,11 +46,33 @@ def remote_open():
 
 
 def fetch_scores():
-    remote = remote_open(); os.makedirs(SCORES, exist_ok=True)
-    names = sorted(n for n in remote.ls(f"{RG.PREFIX}/scores") if n.endswith(".json"))
-    for n in names:
-        remote.get(f"{RG.PREFIX}/scores/{n}", f"{SCORES}/{n}")
-    print(len(names), "score files:", ", ".join(names))
+    remote = remote_open(); base = f"{RG.PREFIX}/scores"
+    for n in sorted(x for x in remote.ls(f"{base}/_hosts") if x.endswith(".json")):
+        h = n[:-5]; rec = remote.get_json(f"{base}/_hosts/{n}"); d = f"{ROOT}/scores/{h}"; os.makedirs(d, exist_ok=True)
+        json.dump(rec, open(f"{d}/_host.json", "w"), indent=1)
+        for c in rec["cells"]:
+            remote.get(f"{base}/{h}/{c}.json", f"{d}/{c}.json")
+        print(f"host {h}: set {rec['set']}, {len(rec['cells'])} cells, finished {rec['finished_utc']}")
+
+
+def hosts():
+    d = f"{ROOT}/scores"
+    out = [json.load(open(f"{d}/{h}/_host.json")) for h in (os.listdir(d) if os.path.isdir(d) else []) if os.path.exists(f"{d}/{h}/_host.json")]
+    return sorted(out, key=lambda r: r["finished_utc"])
+
+
+def use_host(host=None, want_set=None):
+    """Select the scoring host. Default: the latest host that scored want_set."""
+    global HOST, SCORES, VALIDATION
+    if host is None:
+        cand = [r["host"] for r in hosts() if want_set is None or r["set"] == want_set]
+        if not cand:
+            raise SystemExit(f"no scoring host has scored set {want_set}; run --fetch-scores, or wait for the scoring job")
+        host = cand[-1]
+    HOST, SCORES = host, f"{ROOT}/scores/{host}"
+    VALIDATION = f"configs/research/rebuttal_7536_scorer_validation__{host}.json"
+    print("scoring host:", host)
+    return host
 
 
 def scored(cell):
@@ -133,7 +158,7 @@ def validate_scorer():
     route2 = state(r2, len(r2) == 4)
     status = "PASS" if "PASS" in (route1, route2) else ("FAIL" if "FAIL" in (route1, route2) else "PENDING")
     envs = {cell: score_file(cell).get("env") for cell in [x["cell"] for x in r1 + r2 + extra]}
-    return {"status": status, "rule": "route 1 (frozen clips, per prompt, max |diff| <= 1e-5, both durations) OR route 2 "
+    return {"status": status, "host": HOST, "rule": "route 1 (frozen clips, per prompt, max |diff| <= 1e-5, both durations) OR route 2 "
             "(regenerated r0 pruned2_A + recovered2, 4 group means, |diff| <= 1e-4 vs xsev_result.json)",
             "route1_frozen_clips": {"state": route1, "frozen_out_delivered_and_sha256_matches": delivered, "cells": r1},
             "route2_e0_group_means": {"state": route2, "cells": r2},
@@ -267,6 +292,8 @@ def provenance(cells):
     """every score file used: same frozen scorer environment, recorded host and job."""
     rows = {}
     for c in cells:
+        if scored(c) and score_file(c).get("host_tag") not in (None, HOST):
+            raise SystemExit(f"{c}: scored on host {score_file(c).get('host_tag')}, not on {HOST} (rule 4)")
         if scored(c):
             f = score_file(c); rows[c] = {"env": f.get("env"), "host": (f.get("host") or {}).get("cpu_model"),
                                           "job": (f.get("host") or {}).get("GPUQ_JOB_ID"), "code": (f.get("host") or {}).get("GPUQ_CODE_SHA"),
@@ -278,16 +305,22 @@ def provenance(cells):
 
 
 def validated():
-    return os.path.exists(VALIDATION) and json.load(open(VALIDATION))["status"] == "PASS"
+    if not os.path.exists(VALIDATION):
+        return False
+    v = json.load(open(VALIDATION))
+    return v["status"] == "PASS" and v.get("host") == HOST
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fetch-scores", action="store_true"); ap.add_argument("--validate-scorer", action="store_true")
     ap.add_argument("--interim-e1a", action="store_true"); ap.add_argument("--verdict", choices=("E1", "E2"))
+    ap.add_argument("--host")
     a = ap.parse_args()
     if a.fetch_scores:
         fetch_scores()
+    if a.validate_scorer or a.interim_e1a or a.verdict:
+        use_host(a.host, None if a.host else ("interim-e1a" if a.interim_e1a and not a.verdict else (a.verdict or "E1")))
     if a.validate_scorer:
         v = validate_scorer(); json.dump(v, open(VALIDATION, "w"), indent=1)
         print("SCORER VALIDATION", v["status"], "| route 1", v["route1_frozen_clips"]["state"], "| route 2", v["route2_e0_group_means"]["state"])
@@ -304,12 +337,13 @@ def main():
         out = {"artifact": "rebuttal_7536_e1_interim", **meta, "INTERIM": "points from committed means; 95% intervals pending "
                "until paired reference scores exist; no verdict", "scorer_validation_status": json.load(open(VALIDATION))["status"]
                if os.path.exists(VALIDATION) else "not run", "score_provenance": provenance(cells), **interim_e1(P, Rr, validated())}
+        out["scoring_host"] = HOST
         path = "configs/research/rebuttal_7536_e1_interim.json"; json.dump(out, open(path, "w"), indent=1); print("wrote", path)
     if a.verdict:
         if not validated():
             raise SystemExit("NO VERDICT: the scorer validation (Addition A) is not PASS; run --validate-scorer and report")
         meta["frozen_r0_source"] = {s: src(s) for s in ("pruned2_A", "pruned2_B", "recovered2", "dense")}
-        meta["scorer_validation"] = json.load(open(VALIDATION))
+        meta["scorer_validation"] = json.load(open(VALIDATION)); meta["scoring_host"] = HOST
         if a.verdict == "E1":
             P = {d: vec(RG.cell_name("pruned2_raw", c, 0)) for d, c in CTX.items()}
             Rr = ({d: vec(RG.cell_name("recovered2_raw", c, 0)) for d, c in CTX.items()}

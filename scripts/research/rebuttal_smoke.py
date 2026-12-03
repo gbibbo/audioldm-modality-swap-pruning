@@ -114,7 +114,10 @@ def run(scratch):
     res["provenance"] = gen.prov()
     res["pass"] = {"compat_all_within_1_lsb": all(r["max_abs_diff_lsb"] <= 1 for r in res["compat"]) and len(res["compat"]) > 0,
                    "dummy_wav_independent": res["dummy_wav_independent"], "idempotent": res["second_pass_regenerated_shards"] == 0}
-    remote.put_json(res, f"{RG.PREFIX}/smoke/smoke_result.json")
+    res["backend"] = RG.backend_tag(gen._gpu)
+    res["speed_sec_per_clip"] = {**{f"{k} (EMA, frozen reference)": v["mean"] for k, v in res["timing"].items()},
+                                 **{f"{r['system']}/{r['context']} (raw)": r["sec_per_clip"] for r in res["raw_smoke"]}}
+    remote.put_json(res, f"{RG.PREFIX}/smoke/smoke_result_{os.environ.get('GPUQ_JOB_ID', 'local')}.json")
     print(json.dumps({k: v for k, v in res.items() if k != "compat"}, indent=1))
     ok = all(res["pass"].values())
     print("SMOKE", "PASS" if ok else "FAIL", res["pass"])

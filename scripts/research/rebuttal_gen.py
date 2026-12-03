@@ -86,14 +86,26 @@ def store_shard(remote, cell, k, rows, files, prov, scratch):
         for f in files:
             t.add(f, arcname=os.path.basename(f))
     meta = remote.put(tar, shard_rel(cell, k) + ".tar")
-    remote.put_json({"cell": cell, "shard": k, "rows": rows, "tar": meta, "provenance": prov}, shard_rel(cell, k) + ".json")
+    remote.put_json({"cell": cell, "shard": k, "rows": rows, "tar": meta, "provenance": prov,
+                     "backend": backend_tag(prov.get("gpu_name") if isinstance(prov, dict) else None)}, shard_rel(cell, k) + ".json")
     for f in list(files) + [tar]:
         os.unlink(f)
 
 
-def run_stage(stage, remote, generate_cell_shard, scratch, log=print):
-    """generate_cell_shard(system, context, rep, shard_prompts) -> (rows, files, provenance). Pure orchestration."""
+def backend_tag(gpu=None):
+    """Which backend made a shard (Amendment 2, rule 2): queue (set by the submit script), platform, GPU, GPUQ job and attempt."""
+    return {"queue": os.environ.get("REBUTTAL_BACKEND", "unknown"), "platform": os.environ.get("GPUQ_PLATFORM"), "gpu": gpu,
+            "job": os.environ.get("GPUQ_JOB_ID"), "attempt": os.environ.get("GPUQ_ATTEMPT")}
+
+
+def run_stage(stage, remote, generate_cell_shard, scratch, log=print, reverse=False):
+    """generate_cell_shard(system, context, rep, shard_prompts) -> (rows, files, provenance). Pure orchestration.
+    Several qualified backends may run the same stage on the shared remote (Amendment 2): one walks the shards forward, the
+    other in reverse, each skips shards already complete, and a shard that became complete while it was being generated
+    elsewhere is not stored again (the first complete copy stays)."""
     todo = [(s, c, r, k, ps) for (s, c, r) in STAGES[stage] for k, ps in shards(prompts())]
+    if reverse:
+        todo = todo[::-1]
     n_skip = 0
     for s, c, r, k, ps in todo:
         cell = cell_name(s, c, r)
@@ -104,6 +116,11 @@ def run_stage(stage, remote, generate_cell_shard, scratch, log=print):
         rows, files, prov = generate_cell_shard(s, c, r, ps)
         if sorted(x["prompt_index"] for x in rows) != idx or len(files) != len(ps):
             raise SystemExit(f"{cell} shard {k}: incomplete ({len(rows)} rows for {len(ps)} prompts)")
+        if shard_done(remote, cell, k, idx):
+            log(f"{cell} shard {k:02d} was completed by another backend meanwhile; this copy is discarded", flush=True)
+            for f in files:
+                os.unlink(f)
+            continue
         store_shard(remote, cell, k, rows, files, prov, scratch)
         log(f"stored {cell} shard {k:02d} ({len(rows)} clips)", flush=True)
     log(f"STAGE {stage} COMPLETE: {len(todo)} shards, {n_skip} already stored", flush=True)
@@ -202,7 +219,8 @@ class Generator:
         t = self.torch
         return {**self.G0._git_info(), **self.G0._env_info(self.dev), "gpuq_code_sha": os.environ.get("GPUQ_CODE_SHA"),
                 "gpuq_job": os.environ.get("GPUQ_JOB_ID"), "gpuq_attempt": os.environ.get("GPUQ_ATTEMPT"),
-                "platform": os.environ.get("GPUQ_PLATFORM"), "unet_sha256_before": self.fp0,
+                "platform": os.environ.get("GPUQ_PLATFORM"), "gpu_name": self._gpu, "backend": backend_tag(self._gpu),
+                "unet_sha256_before": self.fp0,
                 "peak_vram_gb": round(t.cuda.max_memory_allocated() / 2**30, 3),
                 "cudnn": t.backends.cudnn.version(), "manifest_sha256": sha256(AC_MANIFEST)}
 
@@ -224,6 +242,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", required=True, choices=list(STAGES) + ["smoke"])
     ap.add_argument("--dry-plan", action="store_true")
+    ap.add_argument("--reverse", action="store_true", help="walk the stage's shards backwards (second backend, Amendment 2)")
     ap.add_argument("--scratch", default=os.environ.get("GPUQ_SCRATCH", "artifacts/rebuttal_7536/scratch"))
     a = ap.parse_args()
     if a.dry_plan:
@@ -235,9 +254,9 @@ def main():
         return rebuttal_smoke.run(a.scratch)
     from gpuq.storage import Remote
     remote, gen = Remote.from_env(), Generator(a.scratch)
-    n, skipped = run_stage(a.stage, remote, gen.shard, a.scratch)
-    remote.put_json({"stage": a.stage, "shards": n, "skipped_on_this_attempt": skipped, "provenance": gen.prov() if skipped < n else None,
-                     "finished_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, f"{PREFIX}/gen/_stages/{a.stage}.json")
+    n, skipped = run_stage(a.stage, remote, gen.shard, a.scratch, reverse=a.reverse)
+    remote.put_json({"stage": a.stage, "shards": n, "backend": backend_tag(gen._gpu), "reverse": a.reverse, "skipped_on_this_attempt": skipped, "provenance": gen.prov() if skipped < n else None,
+                     "finished_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, f"{PREFIX}/gen/_stages/{a.stage}__{os.environ.get('GPUQ_JOB_ID', 'local')}.json")
     return 0
 
 
