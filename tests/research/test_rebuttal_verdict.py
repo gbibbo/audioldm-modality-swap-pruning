@@ -32,6 +32,12 @@ def main():
     check("three seeds reported separately", set(v["per_seed"]) == {"r0", "r1", "r2"})
     check("without B' per-prompt scores the B' offset is a committed-mean point with a pending interval",
           o["offsets"]["rawPruned_minus_prunedB"][d3]["lo"] is None and o["offsets"]["rawPruned_minus_prunedB"][d3]["label"] == "pending")
+    nd = RV.verdict_e1(P, Rr, Re, PA, None, None); cmd = RV.committed_means()
+    want = float(np.mean(Re[d10] - PA[d10])) / (cmd[("dense", d10)] - float(np.mean(PA[d10])))
+    check("amendment 1: no dense per-prompt scores -> rho from the committed dense mean, interval pending",
+          abs(nd["rho"][d10]["original_A"]["point"] - want) < 1e-12 and nd["rho"][d10]["original_A"]["lo"] is None
+          and nd["rho"][d3]["rawPruned_emaRec"]["label"] == "pending")
+    check("with dense per-prompt scores rho has a real interval", o["rho"][d10]["original_A"]["lo"] is not None)
     # ---- Addition A scorer validation and the interim e1a report, on synthetic score files
     import json, tempfile
     cm = RV.committed_means(); order = [p["prompt_index"] for p in RV.RG.prompts()]

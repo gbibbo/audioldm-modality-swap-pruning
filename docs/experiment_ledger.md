@@ -2640,3 +2640,13 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   `-smoke-2` at this commit, so every job runs one code version, and these are moved ahead of other projects' pending Kaggle jobs.
   Quota 18.60 h left (reset 2026-12-05 00:00Z).
 * **Compute:** none yet.
+
+### 2026-12-03 (MVD 16:2x) | REBUTTAL-7536-AMENDMENT-1 | Fallback order: e0 → e2r1 → e2r2 → e0d (Gabriel), frozen before any score
+
+* **Change:** if the fallback runs, dense regeneration (e0d) goes last, after both seed replicates. Dense only feeds the interval
+  of ρ, and the rebuttal needs both replicates. Until e0d is scored, ρ is reported from the committed dense means
+  (`xsev_dense_192_control_result.json`) with its interval marked pending. Nothing else changes.
+* **Frozen:** `docs/rebuttal_7536_amendment_1.md` + `.sha256`, committed while `audioldm-7536/scores/` was empty and no E1/E2
+  clip existed (prep-2 / smoke-2 still pending). Addendum and protocols unchanged.
+* **Code:** `rebuttal_verdict.verdict_e1` gives ρ from the committed dense mean with a pending interval when dense per-prompt
+  scores are absent; tests 21/21. Runbook in `docs/rebuttal_7536_execution.md` §6 updated.

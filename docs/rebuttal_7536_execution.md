@@ -98,8 +98,9 @@ outputs from the Studio drive is the cheapest way to avoid stage e0.
 
 ## 6. Runbook (as of 2026-12-03, after Gabriel's GO)
 
-Order (Gabriel 2026-12-03): prep → smoke → [smoke PASS, quota reported] → e1a → score-e1a (interim report) → e1b → score-e1b →
-[frozen scores not delivered: e0 → score-e0 → e0d → score-e0d] → e2r1 → score-e2r1 → e2r2 → score-e2r2. A failed smoke stops
+Order (Gabriel 2026-12-03, fallback order per Amendment 1): prep → smoke → [smoke PASS, quota reported] → e1a → score-e1a
+(interim report) → e1b → score-e1b → [frozen scores not delivered: e0 → score-e0] → e2r1 → score-e2r1 → e2r2 → score-e2r2
+→ [fallback only: e0d → score-e0d; until then ρ uses the committed dense means, interval pending]. A failed smoke stops
 everything: nothing further is queued. Queue from `C:\VS\audioldm` in Git Bash; each call pins the pushed HEAD and reorders:
 
 ```bash
@@ -111,16 +112,17 @@ bash scripts/research/rebuttal_gpuq_submit.sh e1a 1 aldm7536-smoke-2
 bash scripts/research/rebuttal_gpuq_submit.sh score-e1a 1 aldm7536-e1a-1               # Kaggle CPU, frozen scorer env
 bash scripts/research/rebuttal_gpuq_submit.sh e1b 1 aldm7536-e1a-1
 bash scripts/research/rebuttal_gpuq_submit.sh score-e1b 1 aldm7536-e1b-1
-# only if the frozen r0 scores are not delivered by the end of e1b:
+# only if the frozen r0 scores are not delivered by the end of e1b (Amendment 1: e0, then E2, dense last):
 bash scripts/research/rebuttal_gpuq_submit.sh e0 1 aldm7536-e1b-1
 bash scripts/research/rebuttal_gpuq_submit.sh score-e0 1 aldm7536-e0-1
-bash scripts/research/rebuttal_gpuq_submit.sh e0d 1 aldm7536-e0-1
-bash scripts/research/rebuttal_gpuq_submit.sh score-e0d 1 aldm7536-e0d-1
-# E2 (after e1b, or after e0d when the fallback runs):
-bash scripts/research/rebuttal_gpuq_submit.sh e2r1 1 aldm7536-e1b-1                   # (dependency aldm7536-e0d-1 on the fallback path)
+# E2 (after e1b, or after e0 on the fallback path):
+bash scripts/research/rebuttal_gpuq_submit.sh e2r1 1 aldm7536-e1b-1                   # (dependency aldm7536-e0-1 on the fallback path)
 bash scripts/research/rebuttal_gpuq_submit.sh score-e2r1 1 aldm7536-e2r1-1
 bash scripts/research/rebuttal_gpuq_submit.sh e2r2 1 aldm7536-e2r1-1
 bash scripts/research/rebuttal_gpuq_submit.sh score-e2r2 1 aldm7536-e2r2-1
+# fallback only, last:
+bash scripts/research/rebuttal_gpuq_submit.sh e0d 1 aldm7536-e2r2-1
+bash scripts/research/rebuttal_gpuq_submit.sh score-e0d 1 aldm7536-e0d-1
 ```
 
 GPUQ runs jobs in queue order, so a scoring job queued before the next generation job runs first. An interrupted stage is

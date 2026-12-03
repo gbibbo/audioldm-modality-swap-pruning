@@ -218,6 +218,13 @@ def verdict_e1(P, Rr, Re, PA, PB, D):
     if D:
         out["rho"] = {d: {"original_A": ratio_ci(B, Re[d] - PA[d], D[d] - PA[d]) if PA else None,
                           "rawPruned_emaRec": ratio_ci(B, Re[d] - P[d], D[d] - P[d])} for d in CTX}
+    else:
+        # Amendment 1 (Gabriel 2026-12-03): until dense per-prompt scores exist (e0d scored last, or the frozen dense output),
+        # the ratio uses the committed dense mean; numerators are the paired means; interval pending.
+        cm = committed_means(); why = "pending: dense per-prompt scores not yet available (e0d runs last); denominator = committed dense mean"
+        rho = lambda num, den: pending(float(np.mean(num)) / den, why)
+        out["rho"] = {d: {"original_A": rho(Re[d] - PA[d], cm[("dense", d)] - float(np.mean(PA[d]))) if PA else None,
+                          "rawPruned_emaRec": rho(Re[d] - P[d], cm[("dense", d)] - float(np.mean(P[d])))} for d in CTX}
     def mark(x):
         if isinstance(x, dict):
             if "lo" in x and "label" in x and x["lo"] is not None: x["label"] = label(x)
