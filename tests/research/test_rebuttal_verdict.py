@@ -30,5 +30,40 @@ def main():
     check("within-prompt seed SD recovered (0.0424)", abs(w - (.03**2 + .03**2) ** .5) < .01)
     check("between-prompt SD is corrected for the 3-seed averaging", v["variability"]["recovered__10.24"]["sd_between_prompts_corrected"] < v["variability"]["recovered__10.24"]["sd_between_prompts_of_mean"])
     check("three seeds reported separately", set(v["per_seed"]) == {"r0", "r1", "r2"})
+    check("without B' per-prompt scores the B' offset is a committed-mean point with a pending interval",
+          o["offsets"]["rawPruned_minus_prunedB"][d3]["lo"] is None and o["offsets"]["rawPruned_minus_prunedB"][d3]["label"] == "pending")
+    # ---- Addition A scorer validation and the interim e1a report, on synthetic score files
+    import json, tempfile
+    cm = RV.committed_means(); order = [p["prompt_index"] for p in RV.RG.prompts()]
+    def write(cell, vals):
+        json.dump({"results": [{"name": cell, "n": len(vals), "cosines": list(map(float, vals)), "prompt_index": order}],
+                   "env": {"torch": "2.2.2+cpu", "transformers": "4.30.2", "librosa": "0.11.0", "numpy": "1.26.4"}},
+                  open(f"{RV.SCORES}/{cell}.json", "w"))
+    def around(mean, shift=0.0):
+        x = rng.normal(0, .05, n); return x - x.mean() + mean + shift
+    saved = RV.SCORES, RV.VALIDATION
+    with tempfile.TemporaryDirectory() as d:
+        RV.SCORES, RV.VALIDATION = d, f"{d}/validation.json"
+        check("no validation file -> verdict refused (validated() is False)", RV.validated() is False)
+        write("pruned2_A__ac_short__r0", around(cm[("pruned2_A", "3.84")]))
+        write("recovered2__ac_short__r0", around(cm[("recovered2", "3.84")]))
+        check("two of four e0 cells -> PENDING", RV.validate_scorer()["status"] == "PENDING")
+        write("pruned2_A__ac_native__r0", around(cm[("pruned2_A", "10.24")], 5e-5))
+        write("recovered2__ac_native__r0", around(cm[("recovered2", "10.24")]))
+        check("four e0 means within 1e-4 -> PASS (route 2)", RV.validate_scorer()["status"] == "PASS")
+        write("pruned2_A__ac_native__r0", around(cm[("pruned2_A", "10.24")], 2e-4))
+        v2 = RV.validate_scorer()
+        check("one e0 mean off by 2e-4 -> FAIL, never PASS", v2["status"] == "FAIL" and v2["route2_e0_group_means"]["state"] == "FAIL")
+        check("route 1 needs the delivered frozen scores with the committed sha256", v2["route1_frozen_clips"]["frozen_out_delivered_and_sha256_matches"] is False)
+        Pn = {d3: around(.010), d10: around(.040)}
+        it = RV.interim_e1(Pn, None, validated=False)
+        jp = (cm[("recovered2", d10)] - .040) - (cm[("recovered2", d3)] - .010)
+        check("interim J_rawP point = committed recovered means minus raw pruned means", abs(it["J"]["R_emaRec_vs_rawPruned"]["point"] - jp) < 1e-9)
+        check("interim intervals are pending and n = 192", it["J"]["R_emaRec_vs_rawPruned"]["lo"] is None and it["J"]["R_emaRec_vs_rawPruned"]["n"] == 192)
+        check("interim committed J_A equals xsev_result J point", abs(it["J"]["R_emaRec_vs_prunedA(original)"]["point"] - it["J"]["R_emaRec_vs_prunedA(original)"]["committed_J_point"]) < 1e-9)
+        it2 = RV.interim_e1(Pn, {d3: Pn[d3] + .05, d10: Pn[d10] + .2}, validated=False)
+        check("with e1b scored, R_raw2 has a real CI but no label before validation",
+              it2["J"]["R_rawRec_vs_rawPruned"]["lo"] is not None and it2["J"]["R_rawRec_vs_rawPruned"]["label"] is None)
+    RV.SCORES, RV.VALIDATION = saved
     print("RESULT:", "PASS" if all(R) else "FAIL", f"{sum(R)}/{len(R)}"); return 0 if all(R) else 1
 if __name__ == "__main__": sys.exit(main())

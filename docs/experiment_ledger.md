@@ -2615,3 +2615,28 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
 * **Queue at submission (17:38Z):** Kaggle lane running `almvad-ensayogpu-lora-1` (another project, attempt 2, 441 min, overdue), then `traktor-zve-6/7` and `almvad-lora-piloto-1` pending ahead; Colab lane idle (`no_gpu`). Smoke outputs are throwaway (`audioldm-7536/smoke/`), never scored.
 * **Pinning note:** later stages are queued from whatever HEAD is pushed then; a later SHA is acceptable only if `git diff d4981c8 <sha> -- scripts research_pruning audioldm audioldm_train audioldm_peft pyproject.toml poetry.lock` is empty (docs-only commits), otherwise the smoke is repeated.
 * **Compute:** free Kaggle quota; no paid compute.
+
+### 2026-12-03 (MVD 15:3x→) | DECISION-REBUTTAL-7536-GO + REBUTTAL-7536-ADDENDUM-FREEZE | Gabriel's GO; scoring and validation frozen before any score
+
+* **Decisions (Gabriel):** after the smoke PASS, queue e1a, e1b, e2r1, e2r2 in order; a failed smoke stops everything. Frozen r0
+  scores: Gabriel tries to recover them from Lightning; if they are not delivered by the end of e1b, run e0 (pruned2_A,
+  recovered2) then e0d (dense) before e2r1. The agent does not touch Lightning. Other projects' jobs are not cancelled or edited;
+  ours may be moved ahead. Scoring runs as a Kaggle CPU job in the frozen scorer environment (torch 2.2.2+cpu, transformers
+  4.30.2, CLAP rev 365dea6e), one 192-item call per group in frozen prompt order, never locally and never by shard. Before any
+  verdict, the scorer must reproduce frozen numbers: frozen clips per prompt within 1e-5, or e0 group means vs
+  `xsev_result.json` within 1e-4; otherwise stop. Estimands and readings committed with a checksum before the first score.
+  E1 due Fri 2026-12-04 10:00 MVD; e1a reported as soon as it is scored (committed-mean points, intervals pending).
+* **Frozen:** `docs/rebuttal_7536_analysis_addendum.md` + `.sha256` (protocols E1/E2 unchanged, sidecars verified).
+* **Released raw pruned checkpoint hash** (streamed from Zenodo through the two hashes in memory, 1 247 s, no disk):
+  `l1_audioldm-m-full_p1_dp1.ckpt` 3 192 129 326 B, md5 `2427ffb5955d56980f81dadeae189bbc` = published,
+  sha256 `97dd37af9bdfa67068992e5f06f2b9a7151e608ab795b7e2e755fc745db542be`.
+* **Code:** `rebuttal_score_job.py` (Kaggle CPU scorer: full-cell only, WAV sha256 check, idempotent),
+  `rebuttal_setup_metrics_env.sh` (frozen pin set `docs/sa3/metrics_requirements.txt`), `rebuttal_verdict.py`
+  (`--fetch-scores`, `--validate-scorer`, `--interim-e1a`; verdicts refused unless the gate is PASS), `rebuttal_gen.py` e0 split
+  into e0 + e0d, `rebuttal_smoke.py` exits non-zero on a failed gate, `rebuttal_gpuq_order.py` (order-only queue edit through
+  `gpuq.cli.edit_queue`), submit script with score stages and a smoked-commit guard on the generation path. Tests 19/19 verdict,
+  10/10 adapter, 7/7 scoring job, 5/5 queue order.
+* **Queue:** `aldm7536-prep-1` / `-smoke-1` (pinned to d4981c8, never started) are cancelled. They are replaced by `-prep-2` /
+  `-smoke-2` at this commit, so every job runs one code version, and these are moved ahead of other projects' pending Kaggle jobs.
+  Quota 18.60 h left (reset 2026-12-05 00:00Z).
+* **Compute:** none yet.

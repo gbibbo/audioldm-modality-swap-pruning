@@ -116,5 +116,6 @@ def run(scratch):
                    "dummy_wav_independent": res["dummy_wav_independent"], "idempotent": res["second_pass_regenerated_shards"] == 0}
     remote.put_json(res, f"{RG.PREFIX}/smoke/smoke_result.json")
     print(json.dumps({k: v for k, v in res.items() if k != "compat"}, indent=1))
-    print("SMOKE", "PASS" if all(res["pass"].values()) else "CHECK", res["pass"])
-    return 0
+    ok = all(res["pass"].values())
+    print("SMOKE", "PASS" if ok else "FAIL", res["pass"])
+    return 0 if ok else 3          # a failed gate fails the job, so nothing that depends on it can start

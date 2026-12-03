@@ -29,8 +29,11 @@ Scope: the ICASSP 2027 rebuttal checks E1 (`docs/rebuttal_7536_e1_raw_baseline.m
   `+cu117` build is used on the GPU machines). The repo is put on the path by a `.pth` file (Lightning used `poetry install`'s
   editable root). The `OPENBLAS_CORETYPE=Haswell` guard is set in every command; the Ryzen 5850U is not the Sapphire Rapids
   CPU that needed it, but the frozen scripts set it anyway.
-* Not built locally: `.venv-metrics` (CLAP scoring env) and the checkpoints. C: has **< 2 GB free** (pagefile growth); the
-  11 GB of checkpoints and the 0.6 GB CLAP model do not fit. Scoring needs ≈ 2.5 GB free (CLAP + 2 304 WAVs ≈ 0.6 GB).
+* Scoring is never done on this computer (Gabriel 2026-12-03; C: has < 2 GB free). The frozen scorer environment
+  (`.venv-metrics`: torch **2.2.2+cpu**, transformers 4.30.2, librosa 0.11.0, numpy 1.26.4, the full pin set
+  `docs/sa3/metrics_requirements.txt`, the versions in every committed xsev scorer provenance) is built on the Kaggle CPU machine
+  by `scripts/research/rebuttal_setup_metrics_env.sh`. The torch 1.13.1 environment above is the *generation* environment only.
+  The checkpoints (11 GB) are not stored here either; the prep job fetches and caches them on the GPUQ remote.
 * CPU tests (`tests/research/`, 2026-12-03): 25 PASS; not runnable here for missing inputs: `test_conditioning_paths`
   (CLAP conditioner .pt), `test_random_masks` and `test_materialize_channel_mult` (dense/severity-1 checkpoints),
   `test_reversal_v1_1` (AudioCaps train.csv, part of the 31 GB dataset). The first two run in the prep job.
@@ -45,6 +48,12 @@ Scope: the ICASSP 2027 rebuttal checks E1 (`docs/rebuttal_7536_e1_raw_baseline.m
 | frozen per-clip WAVs of the 83 % runs | Lightning Studio / `/teamspace/jobs/*/artifacts` | **not reachable** (see §5) |
 | frozen per-prompt CLAP outputs `artifacts/icassp_gate0/_score_tmp/{xsev_sev2,xsev_dense192,…}_groups_out.json` | Lightning Studio, gitignored | **not reachable**; needed for every paired E1/E2 estimand |
 | AudioCaps dataset (31 GB) | Zenodo 14342967 | not needed for E1/E2 generation or scoring |
+
+Released raw pruned checkpoint (the file whose EMA is unusable), hashed 2026-12-03 by streaming it from Zenodo 21977996
+through sha256 and md5 in memory (nothing written to disk): `l1_audioldm-m-full_p1_dp1.ckpt`, 3 192 129 326 bytes, md5
+`2427ffb5955d56980f81dadeae189bbc` (= published), **sha256 `97dd37af9bdfa67068992e5f06f2b9a7151e608ab795b7e2e755fc745db542be`**.
+The loader drops exactly `model.diffusion_model.input_blocks.10.0.skip_connection.weight` and `...skip_connection.bias`.
+The prep job's `--audit` recomputes the sha256 on the downloaded copy.
 
 Committed per-prompt vectors exist only for severity 1 (`reversal_v1_1_result.json`, `op_duration_discriminator_1_result.json`).
 For severity 2 only means and CIs are committed, so paired contrasts against the frozen r0 need the Lightning scorer outputs or
@@ -68,6 +77,13 @@ convention). The fallback never replaces a published number; the result JSON rec
   `inputs/` (verified checkpoint cache), `audit/`, `gen/<system>__<context>__r<k>/shard_XX.{tar,json}`, `gen/_stages/`,
   `smoke/`. Uploads use `Remote.put` (write `.part`, rename, verify size + md5). A shard counts as done only when its json exists,
   lists exactly its 24 prompts and the tar matches the json's size and md5; the json is written after the tar.
+* Scheduling (gpuq code, `jobs.pick`): one job at a time per lane; a free lane takes the first runnable job in `queue.json`
+  order; there is no priority command, and `queue.json` may be edited directly (HOW_IT_WORKS). With Gabriel's permission
+  (2026-12-03) `scripts/research/rebuttal_gpuq_order.py` moves this project's pending jobs just before the first pending
+  Kaggle-eligible job of another project, through gpuq's own read-modify-write. It changes the order of entries only: nothing is
+  cancelled or edited, and the running job is untouched. `rebuttal_gpuq_submit.sh` runs it after every `gpuq add`.
+* Kaggle GPU quota (`kaggle quota`, account `gabrielbibb`, read 2026-12-03 18:4xZ): **18.60 h left of 30 h**, 11.40 h used,
+  reset 2026-12-05 00:00Z (Friday 21:00 Montevideo). The running `almvad-ensayogpu-lora-1` keeps drawing from it until it ends.
 * Pinning: `scripts/research/rebuttal_gpuq_submit.sh` refuses a dirty tree or an unpushed HEAD and queues `--ref <full SHA>`.
   Every shard json carries git SHA, GPUQ job/attempt/platform, GPU name, torch/CUDA/cuDNN versions, peak VRAM, manifest
   sha256, the in-memory U-Net sha256 before and after, and per-clip seed, settings and WAV sha256.
@@ -80,33 +96,44 @@ The Lightning CLI on this computer (2026.8.18) answered 410 to `studio list`. A 
 nothing was billed, no file was read. Lightning is not touched again without Gabriel. Recovering the frozen `_score_tmp`
 outputs from the Studio drive is the cheapest way to avoid stage e0.
 
-## 6. Runbook
+## 6. Runbook (as of 2026-12-03, after Gabriel's GO)
 
-Queue (from `C:\VS\audioldm`, Git Bash):
-
-```bash
-bash scripts/research/rebuttal_gpuq_submit.sh prep 1                       # Kaggle CPU: fetch + md5, cache, E1 semantics audit
-bash scripts/research/rebuttal_gpuq_submit.sh smoke 1 aldm7536-prep-1      # T4: compatibility, dummy-WAV, idempotency, timing
-# after Gabriel's GO, in this order:
-bash scripts/research/rebuttal_gpuq_submit.sh e1a 1 aldm7536-smoke-1       # 384: released raw pruned (E1 priority)
-bash scripts/research/rebuttal_gpuq_submit.sh e1b 1 aldm7536-e1a-1         # 384: released recovered, raw
-bash scripts/research/rebuttal_gpuq_submit.sh e2r1 1 aldm7536-e1b-1        # 768: replicate 1, both systems, both durations
-bash scripts/research/rebuttal_gpuq_submit.sh e2r2 1 aldm7536-e2r1-1       # 768: replicate 2
-# only if the frozen r0 scores stay unreachable:
-bash scripts/research/rebuttal_gpuq_submit.sh e0 1 aldm7536-e2r2-1         # 1152: r0 of pruned2_A / recovered2 / dense
-```
-
-Queued 2026-12-03 17:3xZ: `aldm7536-prep-1` and `aldm7536-smoke-1`, both pinned to `d4981c8` (ledger REBUTTAL-7536-PREP + -SMOKE).
-A full stage queued later from a newer HEAD must show no code difference from the smoked commit:
-`git diff d4981c8 <sha> -- scripts research_pruning audioldm audioldm_train audioldm_peft pyproject.toml poetry.lock` empty;
-otherwise the smoke is repeated at the new SHA.
-
-An interrupted stage is resumed by queueing the same stage again with the next number (`... e1a 2`): finished shards are skipped.
-Follow with `cd C:\VS\gpuq-personal && python -m gpuq status | logs <job>`. Afterwards, on CPU (needs ≈ 2.5 GB free and the
-`.venv-metrics` scorer env, `docs/sa3/metrics_env.md`):
+Order (Gabriel 2026-12-03): prep → smoke → [smoke PASS, quota reported] → e1a → score-e1a (interim report) → e1b → score-e1b →
+[frozen scores not delivered: e0 → score-e0 → e0d → score-e0d] → e2r1 → score-e2r1 → e2r2 → score-e2r2. A failed smoke stops
+everything: nothing further is queued. Queue from `C:\VS\audioldm` in Git Bash; each call pins the pushed HEAD and reorders:
 
 ```bash
-python scripts/research/rebuttal_verdict.py --collect pruned2_raw__ac_short__r0 pruned2_raw__ac_native__r0 ...
-python scripts/research/rebuttal_verdict.py --score   <same cells>
-python scripts/research/rebuttal_verdict.py --verdict E1     # and E2
+bash scripts/research/rebuttal_gpuq_submit.sh prep 2                                   # Kaggle CPU: inputs, audit, scorer-env check, tests
+bash scripts/research/rebuttal_gpuq_submit.sh smoke 2 aldm7536-prep-2                  # T4: exits non-zero if any gate fails
+# after the smoke PASS (SMOKED_SHA = the commit the smoke ran at; generation path must be identical):
+export SMOKED_SHA=<sha>
+bash scripts/research/rebuttal_gpuq_submit.sh e1a 1 aldm7536-smoke-2
+bash scripts/research/rebuttal_gpuq_submit.sh score-e1a 1 aldm7536-e1a-1               # Kaggle CPU, frozen scorer env
+bash scripts/research/rebuttal_gpuq_submit.sh e1b 1 aldm7536-e1a-1
+bash scripts/research/rebuttal_gpuq_submit.sh score-e1b 1 aldm7536-e1b-1
+# only if the frozen r0 scores are not delivered by the end of e1b:
+bash scripts/research/rebuttal_gpuq_submit.sh e0 1 aldm7536-e1b-1
+bash scripts/research/rebuttal_gpuq_submit.sh score-e0 1 aldm7536-e0-1
+bash scripts/research/rebuttal_gpuq_submit.sh e0d 1 aldm7536-e0-1
+bash scripts/research/rebuttal_gpuq_submit.sh score-e0d 1 aldm7536-e0d-1
+# E2 (after e1b, or after e0d when the fallback runs):
+bash scripts/research/rebuttal_gpuq_submit.sh e2r1 1 aldm7536-e1b-1                   # (dependency aldm7536-e0d-1 on the fallback path)
+bash scripts/research/rebuttal_gpuq_submit.sh score-e2r1 1 aldm7536-e2r1-1
+bash scripts/research/rebuttal_gpuq_submit.sh e2r2 1 aldm7536-e2r1-1
+bash scripts/research/rebuttal_gpuq_submit.sh score-e2r2 1 aldm7536-e2r2-1
 ```
+
+GPUQ runs jobs in queue order, so a scoring job queued before the next generation job runs first. An interrupted stage is
+resumed by queueing the same stage again with the next number (`... e1a 2`): finished shards and finished score files are
+skipped. Follow with `cd C:\VS\gpuq-personal && python -m gpuq status | logs <job>`. Afterwards, on this computer (it reads
+KB-sized score files and scores no audio):
+
+```bash
+python scripts/research/rebuttal_verdict.py --fetch-scores --validate-scorer      # Addition A gate -> rebuttal_7536_scorer_validation.json
+python scripts/research/rebuttal_verdict.py --interim-e1a                         # points from committed means, intervals pending
+python scripts/research/rebuttal_verdict.py --verdict E1                          # refused unless the gate is PASS; then --verdict E2
+```
+
+If Gabriel delivers the frozen outputs: put `xsev_sev2_groups_out.json` in `artifacts/icassp_gate0/_score_tmp/` (its sha256 must
+be `6235857f…`, as committed). Upload the frozen clips as `audioldm-7536/frozen/<system>__<context>__r0.{tar,json}`, then run
+`score-frozen` for route 1 of the gate.

@@ -4,7 +4,7 @@ Do not invent GPU-hour estimates. Every number below is either **MEASURED** on r
 hardware or **DERIVED** from measured values by the master-plan §7.3 formulas, and each is
 labelled. Anything still unmeasured says so.
 
-## REBUTTAL-7536 (E1, E2) — GPUQ / Kaggle T4, free quota (2026-12-03, NOT LAUNCHED)
+## REBUTTAL-7536 (E1, E2) — GPUQ / Kaggle T4, free quota (2026-12-03, APPROVED, queued after the smoke PASS)
 
 No Lightning credit is involved: the stages run on Gabriel's personal GPUQ queue, Kaggle T4 (~30 GPU-h/week, 12 h/session,
 no charge). **DERIVED planning figures** from the §A10 throughput model (7.14 s/clip at 3.84 s, 13.9 s/clip at 10.24 s,
@@ -16,12 +16,20 @@ measured on Lightning T4 for the severity-2 systems), to be replaced by the smok
 | smoke | ~24 | ≈ 0.1 h | ≈ 0.3 h | ≈ 0.4 h |
 | e1a / e1b | 384 each | ≈ 2.2 h total for 768 | ≈ 0.3 h each | ≈ 2.9 h for E1 |
 | e2r1 / e2r2 | 768 each | ≈ 4.5 h total for 1 536 | ≈ 0.3 h each | ≈ 5.1 h for E2 |
-| e0 (fallback only) | 1 152 | ≈ 3.4 h | ≈ 0.3 h | ≈ 3.7 h |
+| e0 (fallback: pruned2_A + recovered2) | 768 | ≈ 2.2 h | ≈ 0.3 h | ≈ 2.5 h |
+| e0d (fallback: dense, after e0) | 384 | ≥ 1.1 h (severity-2 rate; the dense U-Net is larger) | ≈ 0.3 h | ≥ 1.4 h |
+| score-* (Kaggle CPU, frozen scorer env) | 384–768 per job | not yet measured | env build + CLAP download ≈ 0.2 h | CPU, no GPU quota |
 
 Lightning planning references (2.5 T4-h E1, 5 T4-h E2) agree with the model. **Storage on `erclm:gpuq-test/audioldm-7536`:**
 inputs cache ≈ 13.0 GB (4.57 + 3.19 + 3.24 GB checkpoints + ≈ 2.0 GB CLAP/VAE/HiFi-GAN); WAVs 123 KB (3.84 s) / 328 KB
-(10.24 s) → E1 172 MB, E2 344 MB, e0 258 MB. **Local:** the collected WAVs (≈ 0.5–0.8 GB) and the fused-CLAP model (≈ 0.6 GB)
-need ≈ 2.5 GB free on C:, which currently has < 2 GB.
+(10.24 s) → E1 172 MB, E2 344 MB, e0 + e0d 258 MB; score files are KB-sized. **Local:** nothing; scoring runs as a Kaggle CPU
+job (Gabriel 2026-12-03), and the workstation only reads the score files.
+
+**Quota reading 2026-12-03 18:4xZ** (`kaggle quota`, account `gabrielbibb`): 11.40 h used, **18.60 h left** of 30 h, reset
+2026-12-05 00:00Z. Demand of this project: smoke 0.4 + E1 2.9 + E2 5.1 = **8.4 h**, plus fallback e0 + e0d ≥ 3.9 h → ≥ **12.3 h**.
+The running job of another project (`almvad-ensayogpu-lora-1`) draws up to ≈ 3.6 h more before Kaggle's 12-h session cap. With the
+fallback, about 3 h of this week's quota would be left for `almvad-lora-piloto-1` (7 h timeout) before the reset. That job is queued
+behind ours by Gabriel's decision to move this project's jobs ahead.
 
 ## A10 — CREDIT ESTIMATE for the reviewer's GPU asks (2026-09-03, NOT AUTHORISED, nothing launched)
 

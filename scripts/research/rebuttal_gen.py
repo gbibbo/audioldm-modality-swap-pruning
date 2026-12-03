@@ -12,7 +12,8 @@ Stages (complete before the next one starts, so an interruption never leaves a h
   e1b   recovered2_raw x {ac_short, ac_native} x r0      384 clips
   e2r1  {pruned2_A, recovered2} x {ac_short, ac_native} x r1   768 clips
   e2r2  same, r2                                               768 clips
-  e0    optional fallback: replicate 0 of pruned2_A / recovered2 / dense (1152 clips), only if the frozen scores are lost
+  e0    fallback, only if the frozen r0 scores are not recovered: replicate 0 of pruned2_A, recovered2 (768 clips)
+  e0d   fallback, after e0: replicate 0 of dense (384 clips), only for the dense-gap ratios (Gabriel 2026-12-03: dense last)
   smoke reference-clip compatibility + raw-weight smoke + timing (small, not a result)
 
 Run:  python scripts/research/rebuttal_gen.py --stage e1a
@@ -36,8 +37,10 @@ STAGES = {
     "e2r1": [(s, c, 1) for s in ("pruned2_A", "recovered2") for c in CTXS],
     "e2r2": [(s, c, 2) for s in ("pruned2_A", "recovered2") for c in CTXS],
     # NOT part of E1/E2. Only if the frozen replicate-0 scores on Lightning cannot be recovered: regenerates r0 of the EMA
-    # systems (and dense) so the paired estimands can be computed. It never replaces a frozen number.
-    "e0": [(s, c, 0) for s in ("pruned2_A", "recovered2", "dense") for c in CTXS],
+    # systems so the paired estimands can be computed, and validates the scorer (group means vs xsev_result.json). It never
+    # replaces a frozen number. Dense is a separate, later stage: it only enters the dense-gap ratios.
+    "e0": [(s, c, 0) for s in ("pruned2_A", "recovered2") for c in CTXS],
+    "e0d": [("dense", c, 0) for c in CTXS],
 }
 FRAMES = {"ac_short": 61472, "ac_native": 163872}
 

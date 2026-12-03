@@ -32,7 +32,10 @@ class Stub:
 
 def main():
     clips = {st: sum(len(ps) for _c in RG.STAGES[st] for _k, ps in RG.shards(RG.prompts())) for st in RG.STAGES}
-    check("plan sizes e1a 384, e1b 384, e2r1 768, e2r2 768", clips == {"e1a": 384, "e1b": 384, "e2r1": 768, "e2r2": 768, "e0": 1152})
+    check("plan sizes e1a 384, e1b 384, e2r1 768, e2r2 768, e0 768 (A, recovered), e0d 384 (dense)",
+          clips == {"e1a": 384, "e1b": 384, "e2r1": 768, "e2r2": 768, "e0": 768, "e0d": 384})
+    check("e0 runs pruned2_A and recovered2 before dense", [c[0] for c in RG.STAGES["e0"]] == ["pruned2_A"] * 2 + ["recovered2"] * 2
+          and {c[0] for c in RG.STAGES["e0d"]} == {"dense"})
     check("E2 is 1536 new clips, E1 768", clips["e2r1"] + clips["e2r2"] == 1536 and clips["e1a"] + clips["e1b"] == 768)
     check("shards are deterministic and cover 0..191 once",
           [i for _k, ps in RG.shards(RG.prompts()) for i in [p["prompt_index"] for p in ps]] == list(range(192)))
