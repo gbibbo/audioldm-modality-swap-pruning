@@ -55,6 +55,16 @@ Postmortem: `docs/sa3/sa3_postmortem.md`.
 | SB-phenom | Under structured pruning, the transferred legacy adapter's benefit is disproportionately damaged beyond generic capacity loss (differential fragility), and standalone recovery does not restore it. | Pre-registered phenomenon falsifier (prereg **v5**): PRIMARY = `p1_recovered`, SECONDARY/mechanistic = `p1_pruned_ema_reconstructed`, each × {±sliced LoRA}; dual gate per severity = standalone non-inferiority (upper-CI95[E]≤0.025) AND **differential fragility on D=ΔCLAP(0)−ΔCLAP(s)** (point≥0.025 AND lower-CI95[D]>0). Single primary endpoint → no MCC. | **refuted (pre-registered negative)** | prereg v5 `phenomenon`; ledger PHENOM-VERDICT (2026-08-27); `artifacts/icassp_gate0/phenomenon_verdict.json` md5 326eb639; job gate0-phenom-1 (768 WAVs, 1.6020 cr) | **PRIMARY p1_recovered: phenomenon FALSE.** Standalone NOT preserved: E point 0.174, CI95 [0.145, 0.204] (≫ 0.025 margin) — the published recovered pruned backbone does not restore standalone text-audio alignment on the held-out battery. Differential fragility IS present (D point 0.0436, CI95 [0.019, 0.069]) but is confounded with a large generic capacity loss, so the dual gate (standalone non-inferiority AND D fragility) is NOT met → descriptive only. SECONDARY p1_pruned_ema_reconstructed: E 0.080 [0.054,0.107], D 0.024 [−0.006,0.054], phenomenon FALSE. Decision statistic = **D** (F deprecated; both F<0 here). Scored with the frozen Option-B convention (192/system seed-once, rev 365dea6e; dense reproduces Gate 0 bit-exact). **STOP-2 pre-registered negative; no rescue/pivot** (amendment §I). |
 
 
+## REBUTTAL-7536 (ICASSP 2027 #7536, submitted version) — checks frozen 2026-12-03, NO RESULT YET
+
+No claim changes status until the frozen protocols produce results. Pending checks on existing claims:
+
+| ID | Claim under check | Check | Status | Protocol |
+|---|---|---|---|---|
+| RB-E1 | The 83 % duration interaction (J 0.159 [0.131, 0.187]) is not an artefact of comparing against an EMA-reconstructed P instead of the released raw pruned weights | J against the released raw `l1_p1_dp1`, raw-vs-EMA offsets | unresolved (pending E1) | `docs/rebuttal_7536_e1_raw_baseline.md` |
+| RB-E2 | R and J at 83 % do not depend on the single generation draw per prompt | 2 extra generation seeds, pooled J, per-seed J | unresolved (pending E2); says nothing on training-seed reproducibility | `docs/rebuttal_7536_e2_seed_robustness.md` |
+
+
 ## REVIEWER2-FOLLOWUP (ICASSP Draft 12 external review; runs 2026-09-05) — exploratory; NOT yet in the manuscript
 
 Allowed status values as above. These rows come from the seven pre-registered follow-ups in

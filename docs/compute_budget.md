@@ -4,6 +4,25 @@ Do not invent GPU-hour estimates. Every number below is either **MEASURED** on r
 hardware or **DERIVED** from measured values by the master-plan §7.3 formulas, and each is
 labelled. Anything still unmeasured says so.
 
+## REBUTTAL-7536 (E1, E2) — GPUQ / Kaggle T4, free quota (2026-12-03, NOT LAUNCHED)
+
+No Lightning credit is involved: the stages run on Gabriel's personal GPUQ queue, Kaggle T4 (~30 GPU-h/week, 12 h/session,
+no charge). **DERIVED planning figures** from the §A10 throughput model (7.14 s/clip at 3.84 s, 13.9 s/clip at 10.24 s,
+measured on Lightning T4 for the severity-2 systems), to be replaced by the smoke job's measurement before any launch:
+
+| stage | clips | DERIVED generation | + setup per attempt (env ~10 min, inputs from the Drive cache ~10 min) | Kaggle quota |
+|---|---|---|---|---|
+| prep (CPU) | 0 | — | first download from Zenodo ≈ 19 GB, upload of the 13 GB cache | CPU, no GPU quota |
+| smoke | ~24 | ≈ 0.1 h | ≈ 0.3 h | ≈ 0.4 h |
+| e1a / e1b | 384 each | ≈ 2.2 h total for 768 | ≈ 0.3 h each | ≈ 2.9 h for E1 |
+| e2r1 / e2r2 | 768 each | ≈ 4.5 h total for 1 536 | ≈ 0.3 h each | ≈ 5.1 h for E2 |
+| e0 (fallback only) | 1 152 | ≈ 3.4 h | ≈ 0.3 h | ≈ 3.7 h |
+
+Lightning planning references (2.5 T4-h E1, 5 T4-h E2) agree with the model. **Storage on `erclm:gpuq-test/audioldm-7536`:**
+inputs cache ≈ 13.0 GB (4.57 + 3.19 + 3.24 GB checkpoints + ≈ 2.0 GB CLAP/VAE/HiFi-GAN); WAVs 123 KB (3.84 s) / 328 KB
+(10.24 s) → E1 172 MB, E2 344 MB, e0 258 MB. **Local:** the collected WAVs (≈ 0.5–0.8 GB) and the fused-CLAP model (≈ 0.6 GB)
+need ≈ 2.5 GB free on C:, which currently has < 2 GB.
+
 ## A10 — CREDIT ESTIMATE for the reviewer's GPU asks (2026-09-03, NOT AUTHORISED, nothing launched)
 
 Gabriel asked for the credit cost of the reviewer's GPU requests **before** any new generation is

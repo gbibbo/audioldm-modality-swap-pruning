@@ -30,6 +30,11 @@ CM = [1, 2, 1, 1]
 # REVIEWER2-FOLLOWUP (docs/reviewer2_followup.md): new batteries / systems, frozen before generation.
 TEXTFT = "data/checkpoints/audioldm-m-text-ft.ckpt"          # public dense text-FT reference (TEXTFT-CHECKPOINT-AUDIT)
 REC_P1 = "data/checkpoints/l1_p1_finetuned_global_step_999999.ckpt"   # severity-1 recovered (1,2,3,1)
+# REBUTTAL-7536-E1 (docs/rebuttal_7536_e1_raw_baseline.md): the RELEASED raw (1,2,1,1) pruned U-Net.
+PRUNED_DP1 = "data/checkpoints/l1_audioldm-m-full_p1_dp1.ckpt"        # Zenodo 21977996, md5 2427ffb5955d56980f81dadeae189bbc
+# the released file keeps this dense-shaped skip connection; in (1,2,1,1) that block is 192->192 (nn.Identity skip), so
+# nothing in the architecture can hold it. Exactly these two keys may be dropped; anything else fails the strict load.
+PRUNED_DP1_ORPHANS = {"input_blocks.10.0.skip_connection.weight", "input_blocks.10.0.skip_connection.bias"}
 R2_GEN_SALT = "REVIEWER2-FOLLOWUP|GENERATION|2026-09-05"
 CLOTHO_MANIFEST = "configs/research/r2_clotho_manifest.json"
 MUSIC_EXT_MANIFEST = "configs/research/r2_music_ext_manifest.json"
@@ -146,13 +151,29 @@ def build_backbone(system, config, dev):
         rel = {k[len("model.diffusion_model."):]: v for k, v in dsd.items() if k.startswith("model.diffusion_model.")}
         unet.load_state_dict(rel, strict=True)                       # strict: proves the raw tensors ARE the dense arch
         return unet, f"dense_raw:{G0.sha_file(DENSE)[:16]}"
+    if system == "pruned2_raw":                    # REBUTTAL-7536-E1: released pruned U-Net, raw weights. Its stored EMA is
+        # dense-shaped (262/690 tensors usable), so no EMA version of this file exists.
+        psd = G0._orig_load(PRUNED_DP1, map_location="cpu"); psd = psd.get("state_dict", psd)
+        rel = {k[len("model.diffusion_model."):]: v for k, v in psd.items() if k.startswith("model.diffusion_model.")}
+        unet = rm.build_pruned_unet(config, CM).float()
+        extra = set(rel) - set(unet.state_dict())
+        if extra != PRUNED_DP1_ORPHANS:
+            raise SystemExit(f"PREFLIGHT FAIL: pruned2_raw unexpected tensors {sorted(extra ^ PRUNED_DP1_ORPHANS)}")
+        unet.load_state_dict({k: v for k, v in rel.items() if k not in PRUNED_DP1_ORPHANS}, strict=True)
+        return unet, f"pruned2_raw:{G0.sha_file(PRUNED_DP1)[:16]}"
+    if system == "recovered2_raw":                 # REBUTTAL-7536-E1: released recovered U-Net, raw trajectory weights, NO EMA copy
+        rsd = G0._orig_load(REC_DP1, map_location="cpu"); rsd = rsd.get("state_dict", rsd)
+        unet = rm.build_pruned_unet(config, CM).float()
+        rel = {k[len("model.diffusion_model."):]: v for k, v in rsd.items() if k.startswith("model.diffusion_model.")}
+        unet.load_state_dict(rel, strict=True)
+        return unet, f"recovered2_raw:{G0.sha_file(REC_DP1)[:16]}"
     raise SystemExit(f"unknown system {system}")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--system", required=True, choices=["pruned2_A", "pruned2_B", "recovered2", "dense",
-                                                       "textft", "p1_pruned", "p1_recovered", "shortft", "longft", "denseft", "dense_raw"])
+                                                       "textft", "p1_pruned", "p1_recovered", "shortft", "longft", "denseft", "dense_raw", "pruned2_raw", "recovered2_raw"])
     ap.add_argument("--context", required=True, choices=list(CTX))
     ap.add_argument("--device", default="auto", choices=["auto", "cuda", "cpu"])
     ap.add_argument("--out", default="artifacts/icassp_gate0/reversal_xsev_gen")
@@ -179,7 +200,7 @@ def main():
         # (docs/xsev_dense_192_control.md), the DRAFT5-OPSWEEP-1 sweep points (docs/draft5_opsweep.md)
         # or the REVIEWER2-FOLLOWUP anchors (docs/reviewer2_followup.md)
         raise SystemExit(f"dense generates only {DENSE_OK}")
-    if args.system in ("textft", "p1_pruned", "p1_recovered", "shortft", "longft", "denseft", "dense_raw") and args.context not in ("ac_short", "ac_native"):
+    if args.system in ("textft", "p1_pruned", "p1_recovered", "shortft", "longft", "denseft", "dense_raw", "pruned2_raw", "recovered2_raw") and args.context not in ("ac_short", "ac_native"):
         raise SystemExit("textft / p1_* / shortft / longft / denseft / dense_raw generate only ac_short and ac_native (docs/reviewer2_followup*.md, review round 3)")
 
     manifest_path, reps, T, duration, _salt, ykey, ikey = CTX[args.context]
@@ -248,7 +269,7 @@ def main():
     man = {"artifact": "reversal_xsev_gen", "system": args.system, "context": args.context,
            "manifest": manifest_path, "recipe": {"name": args.recipe, "ddim": ddim, "guidance": guidance,
            "eta": 0.0, "latent_t": T, "duration_s": duration, "reps": reps, "gen_salt": CTX[args.context][4],
-           "weight_convention": ("raw" if args.system in ("shortft", "longft", "denseft", "dense_raw") else "ema"), "first_n": args.first_n or None, "tag": args.tag or None},
+           "weight_convention": ("raw" if args.system in ("shortft", "longft", "denseft", "dense_raw", "pruned2_raw", "recovered2_raw") else "ema"), "first_n": args.first_n or None, "tag": args.tag or None},
            "provenance": prov, "n": len(rows), "rows": rows}
     outman = os.path.join(args.out, f"gen_manifest_{args.system}_{args.context}{idx_suffix}.json")
     json.dump(man, open(outman, "w"), indent=1)
