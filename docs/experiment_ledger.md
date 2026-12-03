@@ -2671,3 +2671,5 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   only. Tests 13/13, 23/23, 10/10, 5/5.
 * **Queue:** `aldm7536-prep-2` / `-smoke-2` (never started) cancelled. Queued at this commit: `aldm7536-prep-colab-1` (Colab
   CPU), then `aldm7536-smoke-3` (Kaggle T4) and `aldm7536-smoke-colab-1` (Colab T4), both depending on prep.
+
+* 2026-12-03 (MVD 16:4x) | DECISION-REBUTTAL-7536-NO-EAL | Gabriel: gpuq-eal stays out; only the gpuq-personal lanes (Kaggle, Colab) are used.
