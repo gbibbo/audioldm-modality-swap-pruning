@@ -96,6 +96,11 @@ bash scripts/research/rebuttal_gpuq_submit.sh e2r2 1 aldm7536-e2r1-1       # 768
 bash scripts/research/rebuttal_gpuq_submit.sh e0 1 aldm7536-e2r2-1         # 1152: r0 of pruned2_A / recovered2 / dense
 ```
 
+Queued 2026-12-03 17:3xZ: `aldm7536-prep-1` and `aldm7536-smoke-1`, both pinned to `d4981c8` (ledger REBUTTAL-7536-PREP + -SMOKE).
+A full stage queued later from a newer HEAD must show no code difference from the smoked commit:
+`git diff d4981c8 <sha> -- scripts research_pruning audioldm audioldm_train audioldm_peft pyproject.toml poetry.lock` empty;
+otherwise the smoke is repeated at the new SHA.
+
 An interrupted stage is resumed by queueing the same stage again with the next number (`... e1a 2`): finished shards are skipped.
 Follow with `cd C:\VS\gpuq-personal && python -m gpuq status | logs <job>`. Afterwards, on CPU (needs ≈ 2.5 GB free and the
 `.venv-metrics` scorer env, `docs/sa3/metrics_env.md`):
