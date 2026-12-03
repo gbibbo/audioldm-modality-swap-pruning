@@ -2673,3 +2673,10 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   CPU), then `aldm7536-smoke-3` (Kaggle T4) and `aldm7536-smoke-colab-1` (Colab T4), both depending on prep.
 
 * 2026-12-03 (MVD 16:4x) | DECISION-REBUTTAL-7536-NO-EAL | Gabriel: gpuq-eal stays out; only the gpuq-personal lanes (Kaggle, Colab) are used.
+
+* 2026-12-03 (20:05Z, MVD 17:05) | REBUTTAL-7536-TAKEOVER | A second agent took over from the implementer (Gabriel's brief: carry the job to the end, gpuq-personal only).
+  * **State found (19:51Z):** tree clean at `b2bb4d4`; the five frozen-file sidecars verify; remote `audioldm-7536/` holds only `inputs/` (no clip, no score); `aldm7536-prep-colab-1` running, `-smoke-3` and `-smoke-colab-1` pending; Kaggle lane held by another project's job; no recovered frozen file on this computer.
+  * **Quota (19:53Z):** Kaggle GPU 18.60 h left of 30 h, reset 2026-12-05 00:00Z. The reading is the same as at 18:4xZ, so the running session of the other project is probably charged when it ends.
+  * **Choice not covered by the runbook:** the whole chain was queued now, before the smoke result, instead of after it. Reason: `gpuq.jobs.pick` gives a free lane to the first runnable job in queue order, so with nothing of ours runnable when a job ends, the Kaggle lane would go to another project's 7-hour job. Every generation job depends on its backend's smoke job, and a failed smoke blocks its dependants, so no backend generates before its own smoke PASS. Dependencies are the runbook's (fallback path, Amendment 1 order). Nothing else changed; no other project's job was touched (order-only helper, as before).
+  * **Queued at `b2bb4d4`, `SMOKED_SHA=dfb4fe7`:** Kaggle T4 `e1a-1` → `e1b-1` → `e0-1` → `e2r1-1` → `e2r2-1` → `e0d-1`; Colab T4 `e1a-colab-1` (after `smoke-colab-1`); Colab CPU `score-interim-e1a-colab-1` (after e1a), `score-E1-colab-1` (after e0), `score-E2-colab-1` (after e2r1), `score-E2-colab-2` (after e2r2), `score-E1-colab-2` (after e0d, full set with dense).
+  * **Tooling:** `scripts/research/rebuttal_gpuq_watch.sh` (read-only status check). Living state: `docs/rebuttal_7536_status.md`.
