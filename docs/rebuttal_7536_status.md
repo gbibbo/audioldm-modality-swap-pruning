@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-03 20:05Z (17:05 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
+Updated: 2026-12-03 21:45Z (18:45 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
 
 ## Read first
 
@@ -17,11 +17,15 @@ T4, their CPU lanes). gpuq-eal, Lightning and paid compute are excluded. The wor
 * 19:57Z to 20:02Z: whole chain queued at `b2bb4d4` with `SMOKED_SHA=dfb4fe7` (generation path identical). See the ledger entry
   REBUTTAL-7536-TAKEOVER for the reason.
 
+* 21:35Z: prep done. Audit pass (688/688, pruned sha256 `97dd37af…`, only the 2 known extra keys), `SCORER ENV OK`, 6 tests
+  pass, 2 fail for files that are not rebuttal inputs (ledger). Quota 21:42Z: 18.39 h. Colab lane runs another project's
+  `traktor-zve-5`, so our Colab CPU scoring waits behind it.
+
 ## Queue (order = priority; `→` = depends on)
 
-| job | lane | depends on | state at 20:05Z |
+| job | lane | depends on | state at 21:45Z |
 |---|---|---|---|
-| `aldm7536-prep-colab-1` | Colab CPU | | running since 19:41Z |
+| `aldm7536-prep-colab-1` | Colab CPU | | **done 21:35Z**: audit pass, scorer env OK |
 | `aldm7536-smoke-3` | Kaggle T4 | prep-colab-1 | pending (lane held by `almvad-ensayogpu-lora-1` until ≈ 22:20Z) |
 | `aldm7536-smoke-colab-1` | Colab T4 | prep-colab-1 | pending (Colab gives no GPU) |
 | `aldm7536-e1a-1` | Kaggle T4 | smoke-3 | pending |
@@ -37,10 +41,7 @@ T4, their CPU lanes). gpuq-eal, Lightning and paid compute are excluded. The wor
 | `aldm7536-e0d-1` | Kaggle T4 | e2r2-1 | pending |
 | `aldm7536-score-E1-colab-2` | Colab CPU | e0d-1 | pending |
 
-**Lane insurance (21:05Z):** `aldm7536-smoke-4` (Kaggle T4, no dependency, queued last among ours at `b805712`). If prep ends
-before Kaggle frees (≈ 22:16Z), smoke-3 runs: cancel smoke-4 (`python -m gpuq cancel aldm7536-smoke-4`). If smoke-4 starts
-first: cancel smoke-3 and the jobs above that depend on it, and requeue the chain with number 2, `e1a 2` depending on
-`aldm7536-smoke-4 aldm7536-prep-colab-1` (the audit must still gate generation), the rest as in the table.
+`aldm7536-smoke-4` (lane insurance, queued 21:05Z) was cancelled unused at 21:42Z, because prep ended first.
 
 A failed or cancelled job blocks every job that depends on it. Requeue the stage with the next number and requeue its
 dependants. Never touch another project's job.
