@@ -10,7 +10,7 @@ INT="${1:-240}"; MAXMIN="${2:-120}"
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 GPUQ_DIR="${GPUQ_DIR:-/c/VS/gpuq-personal}"
 status() { ( cd "$GPUQ_DIR" && PYTHONPATH=. PYTHONIOENCODING=utf-8 python -m gpuq status 2>/dev/null );
-           [ -n "${WATCH_EAL:-1}" ] && ( cd /c/VS/gpuq-eal && PYTHONPATH=. PYTHONIOENCODING=utf-8 timeout 120 python -m gpuq status 2>/dev/null | sed "s/^dispatcher/eal dispatcher/; s/^  \(colab\|kaggle\)/  eal-/" ); }
+           [ -n "${WATCH_EAL:-1}" ] && ( cd /c/VS/gpuq-eal && PYTHONPATH=. PYTHONIOENCODING=utf-8 timeout 120 python -m gpuq status 2>/dev/null | sed "s/^dispatcher/eal dispatcher/; s/^  /  eal-/" ); }
 snap() { status | awk '/^aldm7536-/ && $2 != "cancelled" {print $1, $2, $3, $4, $5}'; }
 prev="$(snap)"; cur="$prev"; start=$(date +%s); ev=""
 echo "[$(date -u +%H:%MZ)] watching $(echo "$prev" | wc -l) jobs every ${INT}s, heartbeat ${MAXMIN} min"
