@@ -61,6 +61,9 @@ queue the scoring job on gpuq-personal **without** a dependency, e.g. `PLATFORM=
 score-interim-e1a 2` (the score job refuses incomplete required cells). Cancel the matching personal scoring job that would
 otherwise wait on the personal Kaggle chain only if it has not started. Status: `cd /c/VS/gpuq-eal && PYTHONPATH=. python -m gpuq status`.
 
+EAL kernel status (shared read access since 15:47Z): `kaggle kernels status gbibboeal/gpuq-launcher`. At 15:47Z both
+Kaggle kernels were QUEUED (no T4 from Kaggle).
+
 ## Background check
 
 `bash scripts/research/rebuttal_gpuq_watch.sh 240 120` (read-only), started with `run_in_background`. It exits when one of our
