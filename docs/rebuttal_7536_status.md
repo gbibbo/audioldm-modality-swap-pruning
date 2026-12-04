@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-03 21:45Z (18:45 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
+Updated: 2026-12-04 15:10Z (12:10 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
 
 ## Read first
 
@@ -21,15 +21,20 @@ T4, their CPU lanes). gpuq-eal, Lightning and paid compute are excluded. The wor
   pass, 2 fail for files that are not rebuttal inputs (ledger). Quota 21:42Z: 18.39 h. Colab lane runs another project's
   `traktor-zve-5`, so our Colab CPU scoring waits behind it.
 
+* **2026-12-04 15:10Z (ledger REBUTTAL-7536-NO-GPU): nothing generated, E1 deadline passed.** Colab T4 smoke FAILED
+  (signal 9 while building the pipeline, before any gate; likely RAM): Colab does not generate, `e1a-colab-1` blocked.
+  Kaggle smoke-3 has never got a GPU: attempt 1 queued at Kaggle for 13 h, attempt 2 (`gpuq-launcher` v157) QUEUED since
+  12:19Z. Quota 18.19 h. Only Kaggle T4 can still qualify. Check: `kaggle kernels status gabrielbibb/gpuq-launcher`.
+
 ## Queue (order = priority; `→` = depends on)
 
 | job | lane | depends on | state at 21:45Z |
 |---|---|---|---|
 | `aldm7536-prep-colab-1` | Colab CPU | | **done 21:35Z**: audit pass, scorer env OK |
-| `aldm7536-smoke-3` | Kaggle T4 | prep-colab-1 | pending (lane held by `almvad-ensayogpu-lora-1` until ≈ 22:20Z) |
-| `aldm7536-smoke-colab-1` | Colab T4 | prep-colab-1 | pending (Colab gives no GPU) |
+| `aldm7536-smoke-3` | Kaggle T4 | prep-colab-1 | attempt 2, queued at Kaggle since 12-04 12:19Z |
+| `aldm7536-smoke-colab-1` | Colab T4 | prep-colab-1 | **FAILED** (signal 9) → Colab line stopped |
 | `aldm7536-e1a-1` | Kaggle T4 | smoke-3 | pending |
-| `aldm7536-e1a-colab-1` | Colab T4 | smoke-colab-1 | pending |
+| `aldm7536-e1a-colab-1` | Colab T4 | smoke-colab-1 | blocked (left so) |
 | `aldm7536-score-interim-e1a-colab-1` | Colab CPU | e1a-1 | pending |
 | `aldm7536-e1b-1` | Kaggle T4 | e1a-1 | pending |
 | `aldm7536-e0-1` | Kaggle T4 | e1b-1 | pending |
