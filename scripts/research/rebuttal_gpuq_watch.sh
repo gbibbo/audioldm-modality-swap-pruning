@@ -22,9 +22,10 @@ while :; do
     done
   fi
   new="$(snap)"
-  if [ -n "$new" ] && [ "$new" != "$cur" ]; then
-    ch="$(diff <(echo "$cur") <(echo "$new") | grep '^>')"
-    echo "[$(date -u +%H:%MZ)] $ch"
+  # a status read can fail or come back partial: only a job present in both snapshots with a changed status counts
+  if [ -n "$new" ] && [ "$(echo "$new" | wc -l)" -ge "$(echo "$cur" | wc -l)" ] && [ "$new" != "$cur" ]; then
+    ch="$(awk 'NR==FNR {old[$1]=$2; next} ($1 in old) && old[$1] != $2' <(echo "$cur") <(echo "$new"))"
+    [ -n "$ch" ] && echo "[$(date -u +%H:%MZ)] $ch"
     echo "$ch" | grep -qE ' (done|failed|blocked|cancelled) ' && ev=1
     cur="$new"
   fi
