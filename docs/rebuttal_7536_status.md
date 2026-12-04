@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-04 23:35Z (20:35 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
+Updated: 2026-12-04 23:50Z (20:50 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
 
 ## Read first
 
@@ -34,7 +34,8 @@ T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledg
   The smoke's discrete divergences come from the **CLAP conditioner's own 10 % text dropout**, which is still active at
   generation: `unconditional_prob` = 0.1, not reached by `unconditional_prob_cfg=0.0`. With it off (`cond0`), all 16 clips
   repeat within 1 LSB and 15/16 match the references. The reference for `recovered2`/`ac_native`/p56 is, by inference, a
-  caption-less clip; `aldm7536-probe-drop-colab-1` (queued 23:3xZ at `82950e7`, mode `drop1`) tests this directly.
+  caption-less clip, confirmed directly by `aldm7536-probe-drop-colab-1` (done 23:42Z): with the caption always dropped, p56 is
+  within 1 LSB and the other 15 are not. All 16 references reproduce within 1 LSB on Colab Pro once the dropout decision matches.
 * **Waiting for Gabriel:** generate with the dropout as is or off, and the smoke reading that goes with that choice. Either
   way it is an amendment, which only Gabriel writes. Until then, no generation is queued on Colab. The Kaggle and EAL smokes
   stay queued as they are (path as is; a pass is about 2 % likely).
