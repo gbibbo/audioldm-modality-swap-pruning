@@ -1,12 +1,12 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-04 15:25Z (12:25 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
+Updated: 2026-12-04 18:10Z (15:10 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
 
 ## Read first
 
 `docs/rebuttal_7536_handoff.md` (practical notes), `docs/rebuttal_7536_execution.md` §3 to §6, the analysis addendum, Amendment 1
 and Amendment 2 (all frozen, never edited; sidecars verified 2026-12-03 19:52Z). Compute: gpuq-personal only (Kaggle T4, Colab
-T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledger DECISION-REBUTTAL-7536-EAL-GO; Kaggle lane only). Lightning and paid compute are excluded. The workstation orchestrates and runs the verdict maths.
+T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledger DECISION-REBUTTAL-7536-EAL-GO; Kaggle lane only). **Colab Pro (paid) authorised by Gabriel 2026-12-04 18:0xZ** (ledger DECISION-REBUTTAL-7536-COLAB-PRO; account of the gpuq-personal Colab lane, 100 units). Lightning is excluded. The workstation orchestrates and runs the verdict maths.
 
 ## Done
 
@@ -26,27 +26,22 @@ T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledg
   Kaggle smoke-3 has never got a GPU: attempt 1 queued at Kaggle for 13 h, attempt 2 (`gpuq-launcher` v157) QUEUED since
   12:19Z. Quota 18.19 h. Only Kaggle T4 can still qualify. Check: `kaggle kernels status gabrielbibb/gpuq-launcher`.
 
-## Queue (order = priority; `→` = depends on)
+## Queue (order = priority; `→` = depends on). Main line now: Colab Pro high-RAM T4
 
-| job | lane | depends on | state at 21:45Z |
-|---|---|---|---|
-| `aldm7536-prep-colab-1` | Colab CPU | | **done 21:35Z**: audit pass, scorer env OK |
-| `aldm7536-smoke-3` | Kaggle T4 | prep-colab-1 | attempt 2, queued at Kaggle since 12-04 12:19Z |
-| `aldm7536-smoke-colab-1` | Colab T4 | prep-colab-1 | **FAILED** (signal 9) → Colab line stopped |
-| `aldm7536-e1a-1` | Kaggle T4 | smoke-3 | pending |
-| `aldm7536-e1a-colab-1` | Colab T4 | smoke-colab-1 | blocked (left so) |
-| `aldm7536-score-interim-e1a-colab-1` | Colab CPU | e1a-1 | pending |
-| `aldm7536-e1b-1` | Kaggle T4 | e1a-1 | pending |
-| `aldm7536-e0-1` | Kaggle T4 | e1b-1 | pending |
-| `aldm7536-score-E1-colab-1` | Colab CPU | e0-1 | pending |
-| `aldm7536-e2r1-1` | Kaggle T4 | e0-1 | pending |
-| `aldm7536-score-E2-colab-1` | Colab CPU | e2r1-1 | pending |
-| `aldm7536-e2r2-1` | Kaggle T4 | e2r1-1 | pending |
-| `aldm7536-score-E2-colab-2` | Colab CPU | e2r2-1 | pending |
-| `aldm7536-e0d-1` | Kaggle T4 | e2r2-1 | pending |
-| `aldm7536-score-E1-colab-2` | Colab CPU | e0d-1 | pending |
+Colab line (gpuq-personal, queued 18:0xZ at `54b0521`, `SMOKED_SHA` = that commit, `HIGH_MEM=1`, generation path identical to
+`dfb4fe7`): `smoke-colab-2` → `e1a-colab-2` → `score-interim-e1a-colab-2` (CPU) ; `e1a-colab-2` → `e1b-colab-1` → `e0-colab-1`
+→ `score-E1-colab-3` (CPU) ; `e0-colab-1` → `e2r1-colab-1` → `score-E2-colab-3` ; `e2r1-colab-1` → `e2r2-colab-1` →
+`score-E2-colab-4` ; `e2r2-colab-1` → `e0d-colab-1` → `score-E1-colab-4` (full E1 with dense). All job ids prefixed `aldm7536-`.
 
-`aldm7536-smoke-4` (lane insurance, queued 21:05Z) was cancelled unused at 21:42Z, because prep ended first.
+Kaggle lines (kept as extra capacity; both kernels QUEUED at Kaggle since 12-02 for every T4 job): personal `smoke-3` →
+`e1a-1` → `e1b-1` → `e0-1` → `e2r1-1` → `e2r2-1` → `e0d-1`; EAL `smoke-eal-1` → `e1a-eal-1` → … → `e0d-eal-1` (forward /
+reverse shard walks; a stage done by any backend is skipped by the others; EAL shards need `rebuttal_mirror_eal.sh`).
+
+Stopped or cancelled: `smoke-colab-1` FAILED (signal 9, 12.7 GB VM) so `e1a-colab-1` is blocked; the five scoring jobs bound to
+the Kaggle chain (`score-*-colab-1/-2`) were cancelled before starting; `smoke-4` cancelled unused.
+
+Colab Pro balance: `ssh asr-rp5 'docker exec gpuq colab usage'`. gpuq-personal must be at `d9eb474` or later for `--high-mem`
+(`gpuq status` first line shows the dispatcher sha).
 
 A failed or cancelled job blocks every job that depends on it. Requeue the stage with the next number and requeue its
 dependants. Never touch another project's job.
