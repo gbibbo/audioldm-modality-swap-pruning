@@ -7,11 +7,21 @@
 # only after its own smoke job passed (Amendment 2, rule 1): generation stages need SMOKED_SHA=<sha the smoke passed at> and
 # refuse if the generation path differs from it. On Colab a generation stage walks the shards in reverse (two backends, one
 # stage, shared remote). REBUTTAL_BACKEND names the backend in every shard manifest.
-# gpuq-eal is NOT used: on hold (Amendment 2 application note; Gabriel's decision on the multiple-account rule is pending).
+# gpuq-eal: authorised by Gabriel 2026-12-04 15:1xZ (ledger DECISION-REBUTTAL-7536-EAL-GO). QUEUE=gpuq-eal queues smoke and
+# generation stages on the EAL Kaggle lane only (Colab's 12.7 GB VM was killed by signal 9 during the personal Colab smoke), walks
+# the shards in reverse (the personal Kaggle lane walks forward), and never reorders (Amendment 2, rule 3). Its shards land on
+# ealdrive:gpuq/audioldm-7536 and are mirrored to the project remote by rebuttal_mirror_eal.sh. Scoring stays on gpuq-personal.
 set -euo pipefail
 STAGE="$1"; N="${2:-1}"; shift || true; shift || true; DEPS=("$@")
 PLATFORM="${PLATFORM:-kaggle}"
-GPUQ_DIR="/c/VS/gpuq-personal"; QUEUE="gpuq-personal"
+QUEUE="${QUEUE:-gpuq-personal}"
+case "$QUEUE" in
+  gpuq-personal) GPUQ_DIR="/c/VS/gpuq-personal" ;;
+  gpuq-eal) GPUQ_DIR="/c/VS/gpuq-eal"
+            [ "$PLATFORM" = kaggle ] || { echo "REFUSED: gpuq-eal is used on its Kaggle lane only"; exit 1; }
+            case "$STAGE" in smoke|e1a|e1b|e0|e0d|e2r1|e2r2) ;; *) echo "REFUSED: gpuq-eal runs smoke and generation only"; exit 1 ;; esac ;;
+  *) echo "REFUSED: QUEUE must be gpuq-personal or gpuq-eal"; exit 1 ;;
+esac
 REPO="gbibbo/audioldm-modality-swap-pruning"
 cd "$(dirname "$0")/../.."
 case "$PLATFORM" in kaggle|colab) ;; *) echo "REFUSED: PLATFORM must be kaggle or colab"; exit 1 ;; esac
@@ -23,7 +33,7 @@ PY=".venv/bin/python -u"
 ENVB="export REBUTTAL_BACKEND=$QUEUE/$PLATFORM &&"
 FETCH="$PY scripts/research/rebuttal_fetch_inputs.py"
 SETUP="bash scripts/research/rebuttal_setup_env.sh"
-REV=""; [ "$PLATFORM" = colab ] && REV=" --reverse"
+REV=""; { [ "$PLATFORM" = colab ] || [ "$QUEUE" = gpuq-eal ]; } && REV=" --reverse"
 GENPATHS="scripts/research/rebuttal_gen.py scripts/research/rebuttal_smoke.py scripts/research/rebuttal_fetch_inputs.py
   scripts/research/rebuttal_setup_env.sh scripts/research/reversal_xsev_gen.py scripts/research/gate0_generator.py
   scripts/research/install_blas_fix.sh research_pruning audioldm audioldm_train pyproject.toml poetry.lock configs/research/xsev_audiocaps_manifest.json"
@@ -46,9 +56,10 @@ case "$STAGE" in
          CMD="$ENVB .venv-metrics/bin/python -u scripts/research/rebuttal_score_job.py --set ${STAGE#score-}" ;;
   *) echo "unknown stage $STAGE"; exit 1 ;;
 esac
-JOB="aldm7536-$STAGE-$N"; [ "$PLATFORM" = colab ] && JOB="aldm7536-$STAGE-colab-$N"
+JOB="aldm7536-$STAGE-$N"; [ "$PLATFORM" = colab ] && JOB="aldm7536-$STAGE-colab-$N"; [ "$QUEUE" = gpuq-eal ] && JOB="aldm7536-$STAGE-eal-$N"
 DEPARGS=(); [ ${#DEPS[@]} -gt 0 ] && DEPARGS=(--depends-on "${DEPS[@]}")
 ( cd "$GPUQ_DIR" && PYTHONPATH=. python -m gpuq add "$JOB" --repo "$REPO" --ref "$SHA" --platform "$PLATFORM" --gpu "$GPU" \
     --setup "$SETUP" --cmd "$CMD" --timeout-h "$TMO" --max-failures 1 "${DEPARGS[@]}" )
 echo "QUEUED $JOB at $SHA ($QUEUE/$PLATFORM, $GPU, timeout ${TMO} h)"
-python scripts/research/rebuttal_gpuq_order.py          # defaults to C:/VS/gpuq-personal
+[ "$QUEUE" = gpuq-personal ] && python scripts/research/rebuttal_gpuq_order.py   # gpuq-personal only (rule 3)
+exit 0

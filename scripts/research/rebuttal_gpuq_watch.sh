@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# REBUTTAL-7536: read-only background status check for this project's jobs on Gabriel's personal GPUQ.
+# REBUTTAL-7536: read-only background status check for this project's jobs on gpuq-personal and gpuq-eal (WATCH_EAL='' to skip).
 # It only runs `gpuq status` and looks for recovered frozen files on this computer. It changes nothing.
 #   bash scripts/research/rebuttal_gpuq_watch.sh [interval_s=240] [max_min=120]
 # Prints every status change of an aldm7536 job. Exits (which re-invokes the agent that started it in the background) when
@@ -9,7 +9,8 @@
 INT="${1:-240}"; MAXMIN="${2:-120}"
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 GPUQ_DIR="${GPUQ_DIR:-/c/VS/gpuq-personal}"
-status() { ( cd "$GPUQ_DIR" && PYTHONPATH=. PYTHONIOENCODING=utf-8 python -m gpuq status 2>/dev/null ); }
+status() { ( cd "$GPUQ_DIR" && PYTHONPATH=. PYTHONIOENCODING=utf-8 python -m gpuq status 2>/dev/null );
+           [ -n "${WATCH_EAL:-1}" ] && ( cd /c/VS/gpuq-eal && PYTHONPATH=. PYTHONIOENCODING=utf-8 timeout 120 python -m gpuq status 2>/dev/null | sed "s/^dispatcher/eal dispatcher/; s/^  \(colab\|kaggle\)/  eal-/" ); }
 snap() { status | awk '/^aldm7536-/ && $2 != "cancelled" {print $1, $2, $3, $4, $5}'; }
 prev="$(snap)"; cur="$prev"; start=$(date +%s); ev=""
 echo "[$(date -u +%H:%MZ)] watching $(echo "$prev" | wc -l) jobs every ${INT}s, heartbeat ${MAXMIN} min"
@@ -30,5 +31,5 @@ while :; do
   [ -n "$ev" ] && break
   [ $(( ($(date +%s) - start) / 60 )) -ge "$MAXMIN" ] && { echo "[$(date -u +%H:%MZ)] HEARTBEAT"; break; }
 done
-echo "--- lanes"; status | sed -n 1,3p
+echo "--- lanes"; status | grep -E "dispatcher|^  "
 echo "--- our jobs that are not pending"; echo "$cur" | grep -v ' pending '
