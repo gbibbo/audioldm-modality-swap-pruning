@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-04 18:10Z (15:10 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
+Updated: 2026-12-04 19:10Z (16:10 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
 
 ## Read first
 
@@ -25,6 +25,10 @@ T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledg
   (signal 9 while building the pipeline, before any gate; likely RAM): Colab does not generate, `e1a-colab-1` blocked.
   Kaggle smoke-3 has never got a GPU: attempt 1 queued at Kaggle for 13 h, attempt 2 (`gpuq-launcher` v157) QUEUED since
   12:19Z. Quota 18.19 h. Only Kaggle T4 can still qualify. Check: `kaggle kernels status gabrielbibb/gpuq-launcher`.
+
+* **2026-12-04 19:10Z: STOP, Colab Pro smoke FAILED** (ledger REBUTTAL-7536-SMOKE-COLAB2-FAIL): 14/16 reference clips within
+  1 LSB, 2/16 (`recovered2`/`ac_native` prompts 56, 64) completely different; dummy-WAV check failed; generation is not
+  repeatable run to run in that session. Colab line blocked, waiting for Gabriel. Speed 6.2 s/clip (3.84 s), 9.0 s/clip (10.24 s).
 
 ## Queue (order = priority; `→` = depends on). Main line now: Colab Pro high-RAM T4
 
