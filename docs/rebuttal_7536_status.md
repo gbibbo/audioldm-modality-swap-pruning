@@ -1,12 +1,12 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-04 15:10Z (12:10 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
+Updated: 2026-12-04 15:25Z (12:25 Montevideo). Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
 
 ## Read first
 
 `docs/rebuttal_7536_handoff.md` (practical notes), `docs/rebuttal_7536_execution.md` §3 to §6, the analysis addendum, Amendment 1
 and Amendment 2 (all frozen, never edited; sidecars verified 2026-12-03 19:52Z). Compute: gpuq-personal only (Kaggle T4, Colab
-T4, their CPU lanes). gpuq-eal, Lightning and paid compute are excluded. The workstation orchestrates and runs the verdict maths.
+T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledger DECISION-REBUTTAL-7536-EAL-GO; Kaggle lane only). Lightning and paid compute are excluded. The workstation orchestrates and runs the verdict maths.
 
 ## Done
 
@@ -50,6 +50,16 @@ T4, their CPU lanes). gpuq-eal, Lightning and paid compute are excluded. The wor
 
 A failed or cancelled job blocks every job that depends on it. Requeue the stage with the next number and requeue its
 dependants. Never touch another project's job.
+
+## gpuq-eal line (Kaggle `gbibboeal`, queued 15:2xZ at `ae05338`, generation path identical to `dfb4fe7`)
+
+`aldm7536-smoke-eal-1` → `e1a-eal-1` → `e1b-eal-1` → `e0-eal-1` → `e2r1-eal-1` → `e2r2-eal-1` → `e0d-eal-1` (each depends on the
+previous; all `--reverse`; queued with `QUEUE=gpuq-eal SMOKED_SHA=ae05338844d57865d46b2eef5b86caccb6ca1302`). Shards land on
+`ealdrive:gpuq/audioldm-7536`; smoke result: `rclone cat ealdrive:gpuq/audioldm-7536/smoke/smoke_result_aldm7536-smoke-eal-1.json`.
+After each EAL stage: `bash scripts/research/rebuttal_mirror_eal.sh` (copies complete shard pairs into the project remote), then
+queue the scoring job on gpuq-personal **without** a dependency, e.g. `PLATFORM=colab bash scripts/research/rebuttal_gpuq_submit.sh
+score-interim-e1a 2` (the score job refuses incomplete required cells). Cancel the matching personal scoring job that would
+otherwise wait on the personal Kaggle chain only if it has not started. Status: `cd /c/VS/gpuq-eal && PYTHONPATH=. python -m gpuq status`.
 
 ## Background check
 
