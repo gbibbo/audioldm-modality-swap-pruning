@@ -849,3 +849,13 @@ scoring (135.5623 at launch → **+1.38 cr** for job + Studio). Of Gabriel's 4-c
 used for the estimate came from r2 jobs whose eval share was entangled with training; use 0.0030 for dense inference, 0.0022 for
 pruned). Reading DEGRADATION (ledger REVIEW3-DENSERAW-RESULT). Nothing else launched; the Studio keeps billing ≈ 0.27 cr/h until
 stopped or idle-guarded.
+
+### 2026-12-04 (MVD 15:0x) | REBUTTAL-7536: Colab Pro bought (paid compute authorised by Gabriel)
+
+Kaggle has started no T4 kernel on either account since 2026-12-02 (ledger REBUTTAL-7536-NO-GPU), and the standard 12.7 GB Colab VM
+killed the Colab smoke (signal 9). Gabriel bought **Colab Pro** on the Google account of gpuq-personal's Colab lane and authorised
+its use for the remaining rebuttal work ("puedes seguir utilizando los recursos para finalizar lo que nos queda pendiente"); he
+cancels the renewal himself. Balance read on the dispatcher (`colab usage`, 17:5xZ): **100.00 compute units**. Our Colab GPU jobs
+ask for the high-RAM T4 shape (`--high-mem`). Need: ≈ 3 450 clips + smoke; s/clip is measured by the smoke (at an assumed 10 to 20
+s/clip, 10 to 20 T4-hours, ≈ 20 to 40 units at ≈ 2 units/h, to be replaced by the measured rate). Side effect: other projects'
+Colab GPU jobs on gpuq-personal also draw from the Pro balance now (standard shape). Lightning not used; Studio not involved.

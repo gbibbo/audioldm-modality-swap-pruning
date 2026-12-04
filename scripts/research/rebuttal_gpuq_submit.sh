@@ -58,8 +58,11 @@ case "$STAGE" in
 esac
 JOB="aldm7536-$STAGE-$N"; [ "$PLATFORM" = colab ] && JOB="aldm7536-$STAGE-colab-$N"; [ "$QUEUE" = gpuq-eal ] && JOB="aldm7536-$STAGE-eal-$N"
 DEPARGS=(); [ ${#DEPS[@]} -gt 0 ] && DEPARGS=(--depends-on "${DEPS[@]}")
+# HIGH_MEM=1: Colab Pro high-RAM shape for a Colab GPU job (Gabriel 2026-12-04: Colab Pro bought for this work; the standard
+# 12.7 GB Colab VM killed smoke-colab-1 with signal 9). gpuq-personal >= d9eb474 passes it to `colab new --high-mem`.
+HM=(); if [ -n "${HIGH_MEM:-}" ] && [ "$PLATFORM" = colab ] && [ "$GPU" != CPU ]; then HM=(--high-mem); fi
 ( cd "$GPUQ_DIR" && PYTHONPATH=. python -m gpuq add "$JOB" --repo "$REPO" --ref "$SHA" --platform "$PLATFORM" --gpu "$GPU" \
-    --setup "$SETUP" --cmd "$CMD" --timeout-h "$TMO" --max-failures 1 "${DEPARGS[@]}" )
-echo "QUEUED $JOB at $SHA ($QUEUE/$PLATFORM, $GPU, timeout ${TMO} h)"
+    --setup "$SETUP" --cmd "$CMD" --timeout-h "$TMO" --max-failures 1 "${DEPARGS[@]}" "${HM[@]}" )
+echo "QUEUED $JOB at $SHA ($QUEUE/$PLATFORM, $GPU${HM:+ high-mem}, timeout ${TMO} h)"
 [ "$QUEUE" = gpuq-personal ] && python scripts/research/rebuttal_gpuq_order.py   # gpuq-personal only (rule 3)
 exit 0
