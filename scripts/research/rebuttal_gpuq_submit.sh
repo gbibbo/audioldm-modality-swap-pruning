@@ -50,6 +50,9 @@ case "$STAGE" in
   e1a|e1b) GPU=T4; TMO=4; CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage $STAGE$REV" ;;
   e2r1|e2r2) GPU=T4; TMO=6; CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage $STAGE$REV" ;;
   e0)    GPU=T4; TMO=5;  CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage e0$REV" ;;
+  probe-det) GPU=T4; TMO=2   # diagnostic only (Gabriel 2026-12-04): run-to-run repeatability, baseline vs deterministic settings
+         PR="$PY scripts/research/rebuttal_determinism_probe.py"
+         CMD="$ENVB $FETCH && $PR --mode baseline && $PR --mode det && $PR --compare" ;;
   e0d)   GPU=T4; TMO=3;  CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage e0d$REV" ;;
   score-interim-e1a|score-E1|score-E2)
          GPU=CPU; TMO=3; SETUP="bash scripts/research/rebuttal_setup_metrics_env.sh"
