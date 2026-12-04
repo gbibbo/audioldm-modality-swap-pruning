@@ -56,6 +56,9 @@ case "$STAGE" in
   probe-cond) GPU=T4; TMO=2  # diagnostic only: trace the CLAP conditioner's text dropout; baseline vs unconditional_prob = 0
          PR="$PY scripts/research/rebuttal_determinism_probe.py"
          CMD="$ENVB $FETCH && $PR --mode baseline && $PR --mode cond0 && $PR --compare --modes baseline,cond0" ;;
+  probe-drop) GPU=T4; TMO=2  # diagnostic only: caption always dropped; which frozen references are caption-less clips
+         PR="$PY scripts/research/rebuttal_determinism_probe.py"
+         CMD="$ENVB $FETCH && $PR --mode drop1 && $PR --compare --modes drop1" ;;
   e0d)   GPU=T4; TMO=3;  CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage e0d$REV" ;;
   score-interim-e1a|score-E1|score-E2)
          GPU=CPU; TMO=3; SETUP="bash scripts/research/rebuttal_setup_metrics_env.sh"

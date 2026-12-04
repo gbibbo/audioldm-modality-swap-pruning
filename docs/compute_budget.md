@@ -859,3 +859,10 @@ cancels the renewal himself. Balance read on the dispatcher (`colab usage`, 17:5
 ask for the high-RAM T4 shape (`--high-mem`). Need: ≈ 3 450 clips + smoke; s/clip is measured by the smoke (at an assumed 10 to 20
 s/clip, 10 to 20 T4-hours, ≈ 20 to 40 units at ≈ 2 units/h, to be replaced by the measured rate). Side effect: other projects'
 Colab GPU jobs on gpuq-personal also draw from the Pro balance now (standard shape). Lightning not used; Studio not involved.
+
+### 2026-12-04 (23:21Z, MVD 20:21) | REBUTTAL-7536: Colab Pro reading after the two diagnostic probes
+
+`colab usage`: **93.30 units**, usage rate 1.32 units/h while a T4 assignment is active. Since 21:19Z (96.13) that covers another
+project's `traktor-zve-8` and our `aldm7536-probe-cond-colab-1` (22 min). Measured smoke speed (ledger REBUTTAL-7536-SMOKE-COLAB2-FAIL):
+6.2 s/clip at 3.84 s, 9.0 s/clip at 10.24 s; the ≈ 3 450-clip chain is ≈ 7 T4-hours plus about 20 min setup per job, ≈ 10 to 14
+units. `aldm7536-probe-drop-colab-1` (diagnostic) adds ≈ 0.5 units.

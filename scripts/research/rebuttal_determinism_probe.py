@@ -13,6 +13,7 @@ two sweeps; each sweep reloads every pipeline, so repeats are across loads, as i
   --mode det        torch.backends.cudnn.deterministic = True, cudnn.benchmark = False,
                     torch.use_deterministic_algorithms(True, warn_only=True), CUBLAS_WORKSPACE_CONFIG=:4096:8 (set before torch)
   --mode cond0      the conditioner's text dropout off (unconditional_prob = 0.0 after every load); trace in every mode
+  --mode drop1      the caption always dropped (unconditional_prob = 1.0 after every load): which references are caption-less clips
   --compare         read the result files of --modes and print the summary
 Results: audioldm-7536/diag/<job>/<mode>.json on the GPUQ remote. Each clip row records sha256, max |diff| to the reference
 and to the other sweep, and a hash of the torch / CUDA / numpy RNG states just before the clip (does global RNG state matter).
@@ -21,7 +22,7 @@ import argparse, hashlib, json, os, sys, time
 from pathlib import Path
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--mode", choices=("baseline", "det", "cond0"))
+ap.add_argument("--mode", choices=("baseline", "det", "cond0", "drop1"))
 ap.add_argument("--modes", default="baseline,det", help="modes compared by --compare")
 ap.add_argument("--compare", action="store_true")
 ap.add_argument("--scratch", default=os.environ.get("GPUQ_SCRATCH", "artifacts/rebuttal_7536/scratch"))
@@ -65,14 +66,14 @@ def probe(mode, remote):
     def traced(self, prob):
         r = _md(self, prob); events.append((float(prob), bool(r))); return r
     CM.CLAPAudioEmbeddingClassifierFreev2.make_decision = traced
-    if mode == "cond0":                                 # unconditional_prob = 0 on the conditioner after every load
+    if mode in ("cond0", "drop1"):                      # unconditional_prob = 0 (or 1) on the conditioner after every load
         _load = gen.load
 
         def load0(sysn, ctx):
             _load(sysn, ctx)
             for m in gen.model.cond_stage_models:
                 if isinstance(m, CM.CLAPAudioEmbeddingClassifierFreev2):
-                    m.unconditional_prob = 0.0
+                    m.unconditional_prob = 0.0 if mode == "cond0" else 1.0
         gen.load = load0
     ref = SM.reference_table()
     all_p = {p["prompt_index"]: p for p in RG.prompts()}
