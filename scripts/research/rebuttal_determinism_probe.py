@@ -12,7 +12,8 @@ two sweeps; each sweep reloads every pipeline, so repeats are across loads, as i
   --mode baseline   the generation path as it is (as the smoke ran)
   --mode det        torch.backends.cudnn.deterministic = True, cudnn.benchmark = False,
                     torch.use_deterministic_algorithms(True, warn_only=True), CUBLAS_WORKSPACE_CONFIG=:4096:8 (set before torch)
-  --compare         read both result files and print the summary
+  --mode cond0      the conditioner's text dropout off (unconditional_prob = 0.0 after every load); trace in every mode
+  --compare         read the result files of --modes and print the summary
 Results: audioldm-7536/diag/<job>/<mode>.json on the GPUQ remote. Each clip row records sha256, max |diff| to the reference
 and to the other sweep, and a hash of the torch / CUDA / numpy RNG states just before the clip (does global RNG state matter).
 """
@@ -20,7 +21,8 @@ import argparse, hashlib, json, os, sys, time
 from pathlib import Path
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--mode", choices=("baseline", "det"))
+ap.add_argument("--mode", choices=("baseline", "det", "cond0"))
+ap.add_argument("--modes", default="baseline,det", help="modes compared by --compare")
 ap.add_argument("--compare", action="store_true")
 ap.add_argument("--scratch", default=os.environ.get("GPUQ_SCRATCH", "artifacts/rebuttal_7536/scratch"))
 a = ap.parse_args()
@@ -53,6 +55,25 @@ def probe(mode, remote):
         torch.backends.cudnn.deterministic = True
         torch.backends.cudnn.benchmark = False
         torch.use_deterministic_algorithms(True, warn_only=True)
+    # trace (all modes, behaviour unchanged): the CLAP conditioner's own text dropout. Upstream default unconditional_prob=0.1,
+    # not overridden by the frozen config (research_pruning/diagnostics/conditioning.py); forward() replaces the caption
+    # embedding by the empty-text token when torch.rand(1) < unconditional_prob (global CPU RNG).
+    import audioldm_train.conditional_models as CM
+    _md = CM.CLAPAudioEmbeddingClassifierFreev2.make_decision
+    events = []
+
+    def traced(self, prob):
+        r = _md(self, prob); events.append((float(prob), bool(r))); return r
+    CM.CLAPAudioEmbeddingClassifierFreev2.make_decision = traced
+    if mode == "cond0":                                 # unconditional_prob = 0 on the conditioner after every load
+        _load = gen.load
+
+        def load0(sysn, ctx):
+            _load(sysn, ctx)
+            for m in gen.model.cond_stage_models:
+                if isinstance(m, CM.CLAPAudioEmbeddingClassifierFreev2):
+                    m.unconditional_prob = 0.0
+        gen.load = load0
     ref = SM.reference_table()
     all_p = {p["prompt_index"]: p for p in RG.prompts()}
     avail = sorted({k[2] for k in ref if k[0] == "recovered2" and k[1] == "ac_short"})[:SM.NPROMPTS]
@@ -67,7 +88,7 @@ def probe(mode, remote):
                 for pi in avail:
                     if (sysn, ctx, pi) not in ref:
                         continue
-                    st = rng_hash(torch)
+                    st = rng_hash(torch); events.clear()
                     d = out / f"s{sweep}"; d.mkdir(exist_ok=True)
                     row, f = gen.clip(ctx, all_p[pi], 0, sysn, str(d))
                     y, _ = sf.read(f, dtype="int16")
@@ -78,7 +99,8 @@ def probe(mode, remote):
                     dref = int(np.abs(x.astype(int) - y.astype(int)).max()) if x.shape == y.shape else 99999
                     r = {"sweep": sweep, "system": sysn, "context": ctx, "prompt_index": pi, "wav_sha256": row["wav_sha256"],
                          "max_abs_diff_ref_lsb": dref, "n_diff_ref": int((x != y).sum()) if x.shape == y.shape else -1,
-                         "rng_state_hash_before": st, "gen_seconds": row["gen_seconds"]}
+                         "rng_state_hash_before": st, "gen_seconds": row["gen_seconds"],
+                         "clap_dropout_calls": [list(e) for e in events], "text_dropped": any(r for _p, r in events)}
                     if sweep == 2:
                         y1 = wavs[key]
                         r["max_abs_diff_sweep1_lsb"] = int(np.abs(y1.astype(int) - y.astype(int)).max())
@@ -99,13 +121,17 @@ def probe(mode, remote):
                        "within_1_lsb_of_reference": {f"sweep{k}": sum(r["max_abs_diff_ref_lsb"] <= 1 for r in rows if r["sweep"] == k)
                                                      for k in (1, 2)},
                        "bit_identical_to_reference": {f"sweep{k}": sum(r["max_abs_diff_ref_lsb"] == 0 for r in rows if r["sweep"] == k)
-                                                      for k in (1, 2)}}}
+                                                      for k in (1, 2)},
+                       "text_dropped_clips": [f"s{r['sweep']} {r['system']}/{r['context']}/p{r['prompt_index']} ref_diff={r['max_abs_diff_ref_lsb']}"
+                                              for r in rows if r["text_dropped"]],
+                       "beyond_1_lsb_clips": [f"s{r['sweep']} {r['system']}/{r['context']}/p{r['prompt_index']} dropped={r['text_dropped']}"
+                                              for r in rows if r["max_abs_diff_ref_lsb"] > 1]}}
     remote.put_json(res, f"{DIAG}/{mode}.json")
     print("PROBE", mode, json.dumps(res["summary"]), flush=True)
 
 
 def compare(remote):
-    out = {m: remote.get_json(f"{DIAG}/{m}.json")["summary"] for m in ("baseline", "det")}
+    out = {m: remote.get_json(f"{DIAG}/{m}.json")["summary"] for m in a.modes.split(",")}
     print("PROBE COMPARE", json.dumps(out, indent=1), flush=True)
 
 

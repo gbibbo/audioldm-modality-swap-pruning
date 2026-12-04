@@ -53,6 +53,9 @@ case "$STAGE" in
   probe-det) GPU=T4; TMO=2   # diagnostic only (Gabriel 2026-12-04): run-to-run repeatability, baseline vs deterministic settings
          PR="$PY scripts/research/rebuttal_determinism_probe.py"
          CMD="$ENVB $FETCH && $PR --mode baseline && $PR --mode det && $PR --compare" ;;
+  probe-cond) GPU=T4; TMO=2  # diagnostic only: trace the CLAP conditioner's text dropout; baseline vs unconditional_prob = 0
+         PR="$PY scripts/research/rebuttal_determinism_probe.py"
+         CMD="$ENVB $FETCH && $PR --mode baseline && $PR --mode cond0 && $PR --compare --modes baseline,cond0" ;;
   e0d)   GPU=T4; TMO=3;  CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage e0d$REV" ;;
   score-interim-e1a|score-E1|score-E2)
          GPU=CPU; TMO=3; SETUP="bash scripts/research/rebuttal_setup_metrics_env.sh"
