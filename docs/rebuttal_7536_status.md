@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-04 23:44Z (20:44 Montevideo). Colab Pro balance 92.77 units. Montevideo = UTC−3. E1 is due Fri 2026-12-04 13:00Z (10:00 Montevideo).
+Updated: 2026-12-05 01:05Z (12-04 22:05 Montevideo). Colab Pro balance 92.77 units (23:43Z); Kaggle 29.76 h (01:03Z).
 
 ## Read first
 
@@ -36,6 +36,9 @@ T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledg
   repeat within 1 LSB and 15/16 match the references. The reference for `recovered2`/`ac_native`/p56 is, by inference, a
   caption-less clip, confirmed directly by `aldm7536-probe-drop-colab-1` (done 23:42Z): with the caption always dropped, p56 is
   within 1 LSB and the other 15 are not. All 16 references reproduce within 1 LSB on Colab Pro once the dropout decision matches.
+* **2026-12-05 01:02Z: Kaggle smoke-3 FAILED** (ledger REBUTTAL-7536-SMOKE-3-FAIL), with the same dropout mechanism:
+  `recovered2`/`ac_short`/p64 dropped (12 082 LSB = the drop1 value) and p56 not dropped. Kaggle T4 = Colab Pro T4 wherever the
+  decision matches. Personal Kaggle chain blocked, left as is. Kaggle T4s start again (quota reset, 29.76 h).
 * **Waiting for Gabriel:** generate with the dropout as is or off, and the smoke reading that goes with that choice. Either
   way it is an amendment, which only Gabriel writes. Until then, no generation is queued on Colab. The Kaggle and EAL smokes
   stay queued as they are (path as is; a pass is about 2 % likely).
