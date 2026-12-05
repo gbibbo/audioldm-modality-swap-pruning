@@ -2742,3 +2742,8 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Reading: the same mechanism as the Colab Pro smoke (ledger DETERMINISM-PROBE entries). The Kaggle T4 reproduces the references within 1 LSB wherever the dropout decision matches, so the two backends behave the same.
   * The personal Kaggle chain (`e1a-1` to `e0d-1`) is blocked by the dispatcher and is left blocked; nothing was requeued. Speed: 6.0 to 6.9 s/clip at 3.84 s and 8.2 to 8.5 s/clip at 10.24 s, peak VRAM 3.94 GB.
   * Kaggle quota 01:03Z: 29.76 h left of 30 h; the weekly reset happened, next reset 2026-12-12. The EAL smoke (`smoke-eal-1`) is still queued, unchanged.
+
+* 2026-12-05 (03:32Z, MVD 00:32) | REBUTTAL-7536-SMOKE-EAL-FAIL (gpuq-eal Kaggle T4; stop condition: a smoke job failed) | `aldm7536-smoke-eal-1` got a T4 at 03:17Z (git `ae05338`, torch 1.13.1+cu117, cuDNN 8500) and the gate FAILED. Result: `ealdrive:gpuq/audioldm-7536/smoke/smoke_result_aldm7536-smoke-eal-1.json`.
+  * 13/16 clips within 1 LSB. Two clips were dropped, each exactly at its `drop1` value: `pruned2_A`/`ac_native`/p52 at 40 539 LSB and `pruned2_A`/`ac_native`/p64 at 23 815 LSB. `recovered2`/`ac_native`/p56 is at 41 512 LSB (caption-less reference, not dropped in this run). The dummy-WAV check failed; idempotency passed.
+  * Reading: the same CLAP dropout mechanism. Three T4 backends (Colab Pro, Kaggle personal, Kaggle EAL) reproduce the references within 1 LSB wherever the dropout decision matches, and every divergence equals the `drop1` or p56 value.
+  * The EAL chain (`e1a-eal-1` to `e0d-eal-1`) is blocked and left as is; nothing was requeued. Speed: 6.6 to 7.0 s/clip at 3.84 s and 8.4 to 9.1 s/clip at 10.24 s.
