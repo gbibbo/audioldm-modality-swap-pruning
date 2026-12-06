@@ -2769,3 +2769,13 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Nits left for the results file: interval for the absolute levels, labels for `J_new_minus_J_r0`, descriptive marks.
   * Amendment 3 frozen with sidecar `e40ac50e…`. Separately, a local scorer-environment build succeeded (pins exact), but the first local host check did not produce a score file; it is not used until it is fixed and passes route 1.
 * 2026-12-06 (22:10Z) | REBUTTAL-7536 local scorer host: not usable | `.venv-metrics` built on this workstation (Windows; uv, Python 3.10.20, pins exact: torch 2.2.2+cpu, transformers 4.30.2, librosa 0.11.0, numpy 1.26.4). Scoring a frozen cell crashed twice with a Windows access violation inside `modeling_clap.py:457` (audio encoder forward, `get_audio_features`), with and without `OPENBLAS_CORETYPE=Haswell`. Nothing was scored locally and no flag was tuned. All scoring stays on GPUQ CPU (`score-E1-colab-5` queued after `e1a-colab-3`).
+
+* 2026-12-06 (23:30Z, MVD 20:30) | REBUTTAL-7536-E1-RESULT (from e1a; e1b pending) | `aldm7536-e1a-colab-3` (Colab Pro T4, `41543a8`, 21:55 to 23:02Z) produced `pruned2_raw` at 192 prompts × 2 durations. Shard U-Net hash unchanged. Traced caption-less clips: 18/192 at 3.84 s, 23/192 at 10.24 s. The dummy-WAV check passed (1 LSB, 46 samples, no dropout).
+  * Scoring: `aldm7536-score-E1-colab-5.a1` (Colab CPU, frozen environment).
+  * **Scorer gate PASS** by route 1: max |Δ| 5.2e-7 to 8.8e-7 per prompt on the 4 frozen cells.
+  * Verdict: `rebuttal_verdict.py --verdict E1`, file `configs/research/rebuttal_7536_e1_result.json`. Reference r0 and dense come from the frozen Lightning scores.
+  * **J_rawP = 0.1619 [0.1332, 0.1890], n = 192.** lo95 > 0, so the duration interaction holds against the released raw-weight pruned baseline.
+  * **ΔJ = +0.0025 [−0.0041, 0.0092].** No difference detected; the whole CI is within the ±0.025 SESOI (not an equivalence claim).
+  * The P offsets (O_P^A, O_P^B, at both durations and as duration differences) are all unresolved and within the SESOI.
+  * ρ(3.84) = 0.434 [0.350, 0.523] and ρ(10.24) = 0.817 [0.721, 0.924], against the paper's P values of 0.442 and 0.817.
+  * Results table: `docs/rebuttal_7536_results.md`.
