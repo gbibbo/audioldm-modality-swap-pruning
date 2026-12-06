@@ -2755,3 +2755,16 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Consequence: e0 and e0d are not needed (Amendment 1's fallback is not triggered).
   * `tests/research/test_rebuttal_verdict.py` now reports 22/23, with or without this session's code changes. The failing case ("route 1 needs the delivered frozen scores") assumes the frozen files are absent, and they are now present.
 * 2026-12-06 (20:05Z) | DECISION-REBUTTAL-7536-AMENDMENT-3 (draft, awaiting approval) | Gabriel chose option A (keep the CLAP text dropout, record every decision) and qualification of the backends on the existing evidence, without a new smoke. Draft `docs/rebuttal_7536_amendment_3.md`, to be frozen with a sidecar on approval. Code: per-clip dropout recording in `rebuttal_gen.py` (pass-through) and `rebuttal_dummy_check.py` at the start of stage e1a. The rebuttal tests pass (`test_rebuttal_gen`, `test_rebuttal_score_job`); `test_rebuttal_verdict` fails only the case described in the entry above.
+
+* 2026-12-06 (20:35Z, MVD 17:35) | REBUTTAL-7536-AMENDMENT-3-AUDIT and freeze | Gabriel asked for an independent audit with Fable 5.2, then for its fixes to be applied and the jobs launched at once ("lanza una auditoría con Fable 5.2 … Corrige con sus sugerencias y lanza inmediatamente los jobs"); this is the approval of Amendment 3. The audit was a read-only subagent at `d093104`.
+  * Verdict: GO WITH FIXES, no blocker.
+  * Verified by the audit: `frozen()` gives 192 per-prompt values for `pruned2_A`, `pruned2_B`, `recovered2` and `dense` at both durations, and their means equal the committed means (≤ 7e-18). J_A recomputes to 0.159401. e1a, e1b, e2r1 and e2r2 cover every E1 §4 and E2 §3 estimand, and nothing needs e0 or e0d. Simulated E1 and E2 sets give scorer gate route 1 PASS (a 5e-5 perturbation gives FAIL). The dropout trace is pass-through. The dummy check is correct by reading.
+  * Fixes applied:
+    * (S1) Amendment 3 §1.8 now says a replicate is x_T plus the conditioner's dropout draw.
+    * (S2) `verdict_e2` now takes 2 or 3 replicates. Before, the pre-registered (r0, r1) fallback crashed. `test_rebuttal_verdict` is unchanged at 22/23 (the known case), and a synthetic run with 2 and with 3 replicates works.
+    * (S3) `score-interim-e1a` dropped: it has no frozen cells and cannot test the gate. `score-E1` runs after e1a and again after e1b.
+    * (S4) Kaggle qualification reworded as exact-distance matches.
+    * (S5) Dropout disclosure required.
+    * (S6) The frozen scorer outputs are backed up to `erclm:gpuq-test/audioldm-7536/frozen/_score_tmp/` (md5 equal).
+  * Nits left for the results file: interval for the absolute levels, labels for `J_new_minus_J_r0`, descriptive marks.
+  * Amendment 3 frozen with sidecar `e40ac50e…`. Separately, a local scorer-environment build succeeded (pins exact), but the first local host check did not produce a score file; it is not used until it is fixed and passes route 1.

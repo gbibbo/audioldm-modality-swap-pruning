@@ -259,14 +259,19 @@ def verdict_e1(P, Rr, Re, PA, PB, D):
 
 
 def verdict_e2(PA, Re):
-    """PA, Re: {duration: [r0, r1, r2] per-prompt vectors (192,)}. Pure function, tested on synthetic data."""
-    n = len(PA["3.84"][0]); B = V.Boot(NS + "|E2", n)
+    """PA, Re: {duration: [r0, r1(, r2)] per-prompt vectors (192,)}. Pure function, tested on synthetic data.
+    Three replicates normally; two (r0, r1) is the pre-registered result if e2r2 did not finish (E2 protocol §4)."""
+    n = len(PA["3.84"][0]); B = V.Boot(NS + "|E2", n); nrep = len(PA["3.84"])
+    if nrep not in (2, 3):
+        raise SystemExit(f"E2 needs 2 or 3 replicates, got {nrep}")
     d3, d10 = "3.84", "10.24"
-    diff = {d: [np.asarray(Re[d][r]) - np.asarray(PA[d][r]) for r in range(3)] for d in CTX}          # (3, n)
-    J = [diff[d10][r] - diff[d3][r] for r in range(3)]
-    out = {"per_seed": {f"r{r}": {"R_3.84": B.ci(diff[d3][r]), "R_10.24": B.ci(diff[d10][r]), "J": B.ci(J[r])} for r in range(3)}}
+    diff = {d: [np.asarray(Re[d][r]) - np.asarray(PA[d][r]) for r in range(nrep)] for d in CTX}          # (nrep, n)
+    J = [diff[d10][r] - diff[d3][r] for r in range(nrep)]
+    out = {"n_replicates": nrep, "per_seed": {f"r{r}": {"R_3.84": B.ci(diff[d3][r]), "R_10.24": B.ci(diff[d10][r]), "J": B.ci(J[r])} for r in range(nrep)}}
+    if nrep == 2:
+        out["partial_note"] = "two-replicate analysis (r0, r1): e2r2 did not finish (E2 protocol §4, pre-registered)"
     pooled = {d: np.mean(diff[d], 0) for d in CTX}
-    out["pooled_3_replicates"] = {"R_3.84": B.ci(pooled[d3]), "R_10.24": B.ci(pooled[d10]), "J": B.ci(pooled[d10] - pooled[d3])}
+    out[f"pooled_{nrep}_replicates"] = {"R_3.84": B.ci(pooled[d3]), "R_10.24": B.ci(pooled[d10]), "J": B.ci(pooled[d10] - pooled[d3])}
     out["new_replicates_only"] = {"R_3.84": B.ci(np.mean(diff[d3][1:], 0)), "R_10.24": B.ci(np.mean(diff[d10][1:], 0)), "J": B.ci(np.mean(J[1:], 0))}
     out["J_new_minus_J_r0"] = B.ci(np.mean(J[1:], 0) - J[0])
     within = {}
@@ -276,13 +281,13 @@ def verdict_e2(PA, Re):
             vw = float(np.mean(np.var(M, axis=1, ddof=1)))             # seed variance inside a prompt, unbiased
             vt = float(np.var(np.mean(M, axis=1), ddof=1))             # variance of the 3-seed prompt means
             within[f"{name}__{d}"] = {"sd_within_prompt": vw ** 0.5, "sd_between_prompts_of_mean": vt ** 0.5,
-                                      "sd_between_prompts_corrected": max(0.0, vt - vw / 3) ** 0.5}
+                                      "sd_between_prompts_corrected": max(0.0, vt - vw / nrep) ** 0.5}
     out["variability"] = within
     JM = np.stack(J, 1)                                                # (n, 3) per-prompt J by seed
     out["variability"]["J_per_prompt_sd_within_seed_replicates"] = float(np.mean(np.std(JM, axis=1, ddof=1)))
     for k, v in (("J_r0", J[0]), ("R_3.84_r0", diff[d3][0]), ("R_10.24_r0", diff[d10][0])):
         out["r0_" + k] = B.ci(v)
-    Js = [out["per_seed"][f"r{r}"]["J"] for r in range(3)]
+    Js = [out["per_seed"][f"r{r}"]["J"] for r in range(nrep)]
     out["J_by_seed_signs"] = {"point": [j["point"] for j in Js], "all_lo95_gt_0": all(j["lo"] > 0 for j in Js),
                               "any_seed_contradicts_sign": any(j["point"] <= 0 for j in Js)}
     return out
@@ -360,8 +365,10 @@ def main():
             out = {"artifact": "rebuttal_7536_e1", **meta, "protocol": "docs/rebuttal_7536_e1_raw_baseline.md",
                    "score_provenance": provenance(cells), **verdict_e1(P, Rr, Re, PA, safe("pruned2_B"), safe("dense"))}
         else:
-            g = lambda s, c: [frozen(s, c), vec(RG.cell_name(s, c, 1)), vec(RG.cell_name(s, c, 2))]
-            cells = [RG.cell_name(s, c, r) for s in ("pruned2_A", "recovered2") for c in CTX.values() for r in range(3)]
+            # r2 enters only if all four r2 cells are scored on this host; otherwise the pre-registered (r0, r1) analysis
+            reps = (1, 2) if all(scored(RG.cell_name(s, c, 2)) for s in ("pruned2_A", "recovered2") for c in CTX.values()) else (1,)
+            g = lambda s, c: [frozen(s, c)] + [vec(RG.cell_name(s, c, r)) for r in reps]
+            cells = [RG.cell_name(s, c, r) for s in ("pruned2_A", "recovered2") for c in CTX.values() for r in (0,) + reps]
             out = {"artifact": "rebuttal_7536_e2", **meta, "protocol": "docs/rebuttal_7536_e2_seed_robustness.md",
                    "score_provenance": provenance(cells),
                    **verdict_e2({d: g("pruned2_A", c) for d, c in CTX.items()}, {d: g("recovered2", c) for d, c in CTX.items()})}

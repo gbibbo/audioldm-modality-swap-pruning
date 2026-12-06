@@ -1,7 +1,8 @@
 # REBUTTAL-7536 — Amendment 3: CLAP text dropout, backend qualification, recovered frozen r0 (Gabriel, 2026-12-06)
 
-**Status: DRAFT for Gabriel's approval (2026-12-06 ≈ 20:05Z). No E1 or E2 clip and no score exist.** When approved it is frozen
-with a sidecar `docs/rebuttal_7536_amendment_3.md.sha256` before any E1/E2 job is queued. It amends the E1 and E2 protocols,
+**Status: FROZEN BEFORE ANY E1 OR E2 CLIP OR SCORE (2026-12-06 ≈ 20:3xZ).** Approved by Gabriel ("lanza inmediatamente los
+jobs", after an independent audit whose fixes are included: ledger REBUTTAL-7536-AMENDMENT-3-AUDIT). Sidecar
+`docs/rebuttal_7536_amendment_3.md.sha256`, committed before any E1/E2 job is queued. It amends the E1 and E2 protocols,
 the analysis addendum, Amendment 1 and Amendment 2, all unchanged. Estimands, readings, SESOI, scorer, bootstrap, seeds,
 sampler and tolerances are unchanged except where stated below.
 
@@ -27,11 +28,14 @@ sampler and tolerances are unchanged except where stated below.
    shard row (`clap_text_dropped`, `clap_text_dropout_p`, `clap_text_dropout_calls`) through a pass-through wrapper (the same
    `torch.rand` draw; the audio is unchanged).
 2. **Smoke gate 1 (compatibility), reading amended.** A backend is qualified when every reference clip is within 1 LSB of its
-   frozen reference whenever its dropout decision equals the reference's, and every other clip equals the alternative
-   (captioned or caption-less) waveform. Qualified on the evidence already recorded, without a new smoke: Colab Pro high-RAM T4
-   (probe-cond + probe-drop: 16/16), Kaggle T4 personal (`smoke-3`: 14/16 within 1 LSB, `recovered2`/`ac_short`/p64 at the
-   caption-less value 12 082, p56 at the captioned value 41 512), Kaggle T4 EAL (`smoke-eal-1`: 13/16 within 1 LSB,
-   `pruned2_A`/`ac_native`/p52 and p64 at their caption-less values 40 539 and 23 815, p56 at 41 512).
+   frozen reference whenever its dropout decision equals the reference's, and every other clip sits at the alternative
+   (captioned or caption-less) waveform's exact distance from the reference (max |diff| and number of differing samples).
+   Qualified on the evidence already recorded, without a new smoke: Colab Pro high-RAM T4 (probe-cond + probe-drop, decisions
+   traced: 16/16), Kaggle T4 personal (`smoke-3`: 14/16 within 1 LSB; `recovered2`/`ac_short`/p64 at 12 082 LSB over 57 979
+   samples, the traced caption-less distance; p56 at 41 512 LSB over 160 465 samples, the traced captioned distance), Kaggle T4
+   EAL (`smoke-eal-1`: 13/16 within 1 LSB; `pruned2_A`/`ac_native`/p52 and p64 at 40 539 and 23 815 LSB, their traced
+   caption-less distances; p56 at 41 512). On the Kaggle backends the decision was not traced; the match is inferred from
+   these exact distances.
 3. **Smoke gate 2 (dummy-WAV independence), amended.** Byte identity is not attainable on these backends. The check runs at the
    start of each backend's stage e1a job (`scripts/research/rebuttal_dummy_check.py`): one clip, two loader dummies, the text
    dropout off for these two clips only; PASS iff max |diff| ≤ 1 LSB. A FAIL ends that job and blocks the backend's chain.
@@ -39,15 +43,25 @@ sampler and tolerances are unchanged except where stated below.
 5. **Generation commit.** The qualifying generation path is that of this amendment's commit; it differs from the smoked commits
    (`dfb4fe7`, `ae05338`, `54b0521`) only by item 1's recording and the dummy check. `SMOKED_SHA` is set to this commit.
 6. **Frozen r0 and dense: recovered, so e0 and e0d are not run** (Amendment 1's fallback is not triggered). The r0 per-prompt
-   scores of `pruned2_A`, `recovered2` and `dense` come from the recovered Lightning outputs (`frozen_ok`, committed sha256),
-   as the protocols intended. Stage order: e1a → e1b → e2r1 → e2r2.
+   scores of `pruned2_A`, `pruned2_B`, `recovered2` and `dense` come from the recovered Lightning outputs (`frozen_ok`,
+   committed sha256), as the protocols intended; a backup copy is kept on the GPUQ remote (`audioldm-7536/frozen/_score_tmp/`).
+   Stage order: e1a → e1b → e2r1 → e2r2.
+   **Scoring order:** `score-interim-e1a` is not run (its set has no `frozen__*` cell, so it cannot test the scorer gate).
+   `score-E1` runs as soon as e1a is complete (E1 may be reported from e1a alone, E1 §5), so the scorer gate is learned early,
+   and again after e1b on a new host for the full E1 set; `score-E2` runs after e2r2 (or after e2r1 if e2r2 cannot finish).
+   **E2 partial result:** if e2r2 does not finish, `--verdict E2` reports the pre-registered (r0, r1) analysis (E2 §4); the
+   verdict code takes the replicates that are fully scored on the host (2 or 3).
 7. **Scorer gate: route 1.** The recovered r0 clips are stored as `audioldm-7536/frozen/<system>__<context>__r0.{tar,json}` and
    scored on each verdict host as `frozen__*` cells; route 1 (per prompt, max |diff| ≤ 1e-5, both durations) decides. Route 2
    (regenerated r0 group means within 1e-4) is not attainable when r0 would be regenerated with a fresh dropout draw; it is not
    used. If route 1 FAILs, no verdict is issued (unchanged rule).
 8. **Reporting.** Every E1/E2 result states that both the frozen r0 and the new clips include the 10 % CLAP text dropout, and
    reports the traced number of caption-less clips per new cell (frozen r0 decisions are unknown). No reading depends on these
-   counts. How the dropout is described in the rebuttal or manuscript is Gabriel's decision.
+   counts. **What a replicate is:** in E2 a new replicate differs from r0 in x_T **and** in the conditioner's own dropout draw
+   (independent, 10 % per clip); E2 §0–1's "only x_T changes" is read accordingly, and the seed variance components and
+   `J(r1,r2) − J_r0` include the dropout's variance. Likewise E1's offsets pair fresh dropout draws with the unknown frozen
+   ones. The dropout is disclosed in the results file and must be disclosed in the rebuttal; its wording there is Gabriel's
+   decision.
 
 ## 2. Unchanged
 
