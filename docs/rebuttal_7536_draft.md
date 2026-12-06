@@ -1,0 +1,52 @@
+# ICASSP 2027 #7536 — rebuttal, first draft (for Arshdeep)
+
+Status: DRAFT in progress (2026-12-06). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
+verdicts exist; nothing here is a result until then. The reviewer-by-reviewer structure is added when the reviews are in hand.
+Length limit: {{to be confirmed}}.
+
+---
+
+## Response to the raw-weight baseline concern (E1)
+
+*Concern:* the pruned baseline P in the paper is reconstructed from the dense model's EMA weights, not the originally released
+raw-weight 83 % pruned checkpoint, so the recovery gains might reflect the baseline construction.
+
+*New evidence (pre-registered before any output; protocol, amendments and code are public in the repository):* we generated
+the released raw-weight 83 % pruned U-Net (`l1_audioldm-m-full_p1_dp1.ckpt`, loaded with its raw weights, hash-checked) on the
+same 192 AudioCaps prompts, both durations (3.84 s and 10.24 s), with the same initial noise as every frozen system (common
+random numbers), DDIM 50, guidance 2.5, and scored it with the frozen CLAP scorer, after confirming that the scoring host
+reproduces the frozen per-prompt scores (max |Δ| ≤ 1e-5).
+
+* Against the released raw pruned baseline, the duration interaction is J_rawP = {{J_rawP}} (95 % CI {{lo}}, {{hi}}; n = 192),
+  compared with J = 0.159 (0.131, 0.187) against the EMA reconstruction in the paper. {{Reading: holds / not confirmed}}.
+* Replacing the EMA reconstruction with the raw baseline changes J by ΔJ = {{ΔJ}} ({{lo}}, {{hi}}). {{Reading per E1 §5: shift
+  of stated sign / no difference detected (not evidence of equivalence) / within the ±0.025 SESOI}}.
+* {{Secondary, if e1b is in: both released files in their raw convention, J_raw2 = …}}
+
+## Response to the single-sample concern (E2)
+
+*Concern:* one generated sample per prompt and condition leaves variation across diffusion seeds unresolved.
+
+*New evidence (pre-registered):* two further replicates (r1, r2) of the pruned (P) and recovered models at 83 %, on the same
+192 prompts and both durations, changing only the generation randomness (initial noise and the conditioner's stochastic
+caption dropout, see the note below).
+
+* Per replicate: J_r0 = 0.159 (0.131, 0.187), J_r1 = {{…}}, J_r2 = {{…}}. Pooled over replicates: J̄ = {{…}} ({{lo}}, {{hi}}).
+  {{Reading: robust to generation seed (lo95(J̄) > 0 and every J_r > 0) / seed-sensitive}}.
+* The submitted draw vs the new draws: J(r1, r2) − J_r0 = {{…}} ({{lo}}, {{hi}}). {{Reading}}.
+* Within-prompt seed SD {{…}} vs between-prompt SD {{…}} (descriptive).
+
+## Disclosure: stochastic caption dropout at generation
+
+While re-running the generation we found that AudioLDM's CLAP conditioner keeps its training-time text dropout at inference in
+our pipeline: each clip has an independent 10 % chance of being generated with the empty-text embedding instead of its caption.
+This applied identically to every system and condition in the paper (same procedure, same rate), and the new runs keep it so
+that new clips are generated exactly as the clips they are compared with. It attenuates absolute CLAP levels and adds noise to
+paired differences; it does not favour any system. The new runs record the decision for every clip ({{n}} of {{N}} new clips
+caption-less). {{Gabriel to decide wording, and whether to add a dropout-free sensitivity in the camera-ready.}}
+
+---
+
+## Reviewer-by-reviewer responses
+
+{{Pending: reviews of #7536 and the length limit.}}
