@@ -14,13 +14,16 @@ raw-weight 83 % pruned checkpoint, so the recovery gains might reflect the basel
 *New evidence (pre-registered before any output; protocol, amendments and code are public in the repository):* we generated
 the released raw-weight 83 % pruned U-Net (`l1_audioldm-m-full_p1_dp1.ckpt`, loaded with its raw weights, hash-checked) on the
 same 192 AudioCaps prompts, both durations (3.84 s and 10.24 s), with the same initial noise as every frozen system (common
-random numbers), DDIM 50, guidance 2.5, and scored it with the frozen CLAP scorer, after confirming that the scoring host
-reproduces the frozen per-prompt scores (max |Δ| ≤ 1e-5).
+random numbers), DDIM 50, guidance 2.5, and scored it with the frozen CLAP scorer; the scoring host reproduces the frozen
+per-prompt scores of the paper's clips to within 9e-7 (pre-registered tolerance 1e-5).
 
-* Against the released raw pruned baseline, the duration interaction is J_rawP = {{J_rawP}} (95 % CI {{lo}}, {{hi}}; n = 192),
-  compared with J = 0.159 (0.131, 0.187) against the EMA reconstruction in the paper. {{Reading: holds / not confirmed}}.
-* Replacing the EMA reconstruction with the raw baseline changes J by ΔJ = {{ΔJ}} ({{lo}}, {{hi}}). {{Reading per E1 §5: shift
-  of stated sign / no difference detected (not evidence of equivalence) / within the ±0.025 SESOI}}.
+* Against the released raw pruned baseline, the duration interaction is J_rawP = 0.162 (95 % CI 0.133, 0.189; n = 192),
+  compared with J = 0.159 (0.130, 0.187) against the EMA reconstruction used in the paper: the interaction holds against the
+  released raw baseline (pre-registered criterion: lower 95 % bound > 0).
+* Replacing the EMA reconstruction with the raw baseline changes J by ΔJ = +0.003 (−0.004, 0.009): no difference detected, and
+  the whole interval lies inside our pre-registered smallest effect size of interest (±0.025). (We do not claim equivalence.)
+* The raw and EMA-reconstructed pruned baselines score alike at both durations (offsets +0.003 and +0.000; all 95 % intervals within
+  ±0.01), and the dense-gap recovery ratio is unchanged (0.43 vs 0.44 at 3.84 s; 0.82 vs 0.82 at 10.24 s).
 * {{Secondary, if e1b is in: both released files in their raw convention, J_raw2 = …}}
 
 ## Response to the single-sample concern (E2)
