@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-05 03:32Z (00:32 Montevideo). Colab Pro balance 92.77 units (12-04 23:43Z); Kaggle 29.76 h (01:03Z).
+Updated: 2026-12-06 20:45Z (17:45 Montevideo).
 
 ## Read first
 
@@ -46,7 +46,21 @@ T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledg
   way it is an amendment, which only Gabriel writes. Until then, no generation is queued on Colab. The Kaggle and EAL smokes
   stay queued as they are (path as is; a pass is about 2 % likely).
 
-## Queue (order = priority; `→` = depends on). Main line now: Colab Pro high-RAM T4
+## 2026-12-06 20:4xZ: running under Amendment 3 (frozen, sidecar `e40ac50e…`)
+
+Frozen r0 + dense scores and the 768 frozen r0 clips recovered from Lightning (ledger REBUTTAL-7536-FROZEN-RECOVERED); e0 and
+e0d are not run. All chains queued at `41543a8` (`SMOKED_SHA` = same):
+* Colab Pro (high-RAM, reverse): `e1a-colab-3` → `score-E1-colab-5` (CPU, the first scorer-gate test) ; `e1a-colab-3` →
+  `e1b-colab-2` → `e2r1-colab-2` → `e2r2-colab-2`.
+* Kaggle personal (forward): `e1a-2` → `e1b-2` → `e2r1-2` → `e2r2-2`.
+* Kaggle EAL (reverse; mirror with `rebuttal_mirror_eal.sh`): `e1a-eal-2` → `e1b-eal-2` → `e2r1-eal-2` → `e2r2-eal-2`.
+* Still to queue: `score-E1` after e1b (full E1 set) and `score-E2` after e2r2 (or after e2r1 if e2r2 cannot finish).
+  Each e1a job starts with the dummy-WAV check (`diag/<job>/dummy_check.json`). Shard rows carry `clap_text_dropped`.
+* Verdicts: `.venv/Scripts/python scripts/research/rebuttal_verdict.py --fetch-scores --validate-scorer`, then `--verdict E1`
+  / `--verdict E2` (OPENBLAS_CORETYPE=Haswell PYTHONIOENCODING=utf-8). Old chains (`*-colab-1/2`, `*-1`, `*-eal-1`) stay
+  blocked and unused.
+
+## Queue before 2026-12-06 (historical). Main line was: Colab Pro high-RAM T4
 
 Colab line (gpuq-personal, queued 18:0xZ at `54b0521`, `SMOKED_SHA` = that commit, `HIGH_MEM=1`, generation path identical to
 `dfb4fe7`): `smoke-colab-2` → `e1a-colab-2` → `score-interim-e1a-colab-2` (CPU) ; `e1a-colab-2` → `e1b-colab-1` → `e0-colab-1`
