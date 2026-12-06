@@ -34,7 +34,7 @@ ENVB="export REBUTTAL_BACKEND=$QUEUE/$PLATFORM &&"
 FETCH="$PY scripts/research/rebuttal_fetch_inputs.py"
 SETUP="bash scripts/research/rebuttal_setup_env.sh"
 REV=""; { [ "$PLATFORM" = colab ] || [ "$QUEUE" = gpuq-eal ]; } && REV=" --reverse"
-GENPATHS="scripts/research/rebuttal_gen.py scripts/research/rebuttal_smoke.py scripts/research/rebuttal_fetch_inputs.py
+GENPATHS="scripts/research/rebuttal_gen.py scripts/research/rebuttal_dummy_check.py scripts/research/rebuttal_smoke.py scripts/research/rebuttal_fetch_inputs.py
   scripts/research/rebuttal_setup_env.sh scripts/research/reversal_xsev_gen.py scripts/research/gate0_generator.py
   scripts/research/install_blas_fix.sh research_pruning audioldm audioldm_train pyproject.toml poetry.lock configs/research/xsev_audiocaps_manifest.json"
 case "$STAGE" in e1a|e1b|e0|e0d|e2r1|e2r2)
@@ -47,7 +47,9 @@ case "$STAGE" in
          ENVCHK="{ { bash scripts/research/rebuttal_setup_metrics_env.sh && .venv-metrics/bin/python -c \"import sys; sys.path.insert(0, 'scripts/research'); from gate0_clap_scorer import FusedClapScorer, _prov; s = FusedClapScorer(); print('SCORER ENV OK', s.text_embed(['a dog barks']).shape, _prov())\"; } || echo 'SCORER ENV FAIL'; }"
          CMD="$ENVB $FETCH --audit && $ENVCHK && for t in test_rebuttal_gen test_rebuttal_verdict test_rebuttal_score_job test_rebuttal_gpuq_order test_random_masks test_scenario_b_seam_transfer test_prunable_layer_set test_conditioning_paths; do $PY tests/research/\$t.py > /tmp/\$t.log 2>&1 && echo \"TEST PASS \$t\" || { echo \"TEST FAIL \$t\"; tail -5 /tmp/\$t.log; }; done" ;;
   smoke) GPU=T4; TMO=2;  CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage smoke" ;;
-  e1a|e1b) GPU=T4; TMO=4; CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage $STAGE$REV" ;;
+  e1a)   GPU=T4; TMO=4   # Amendment 3: the dummy-WAV check (smoke gate 2 as amended) runs before the first E1 clip
+         CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_dummy_check.py && $PY scripts/research/rebuttal_gen.py --stage e1a$REV" ;;
+  e1b)   GPU=T4; TMO=4; CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage e1b$REV" ;;
   e2r1|e2r2) GPU=T4; TMO=6; CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage $STAGE$REV" ;;
   e0)    GPU=T4; TMO=5;  CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage e0$REV" ;;
   probe-det) GPU=T4; TMO=2   # diagnostic only (Gabriel 2026-12-04): run-to-run repeatability, baseline vs deterministic settings

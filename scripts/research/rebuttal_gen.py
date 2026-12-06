@@ -149,6 +149,15 @@ class Generator:
         _ddim.DDIMSampler.__init__ = lambda s, m, schedule="linear", device=None, **k: _oi(s, m, schedule=schedule, device=dev, **k)
         self.cache = {}                                     # system -> loaded pipeline state
         self.cur = None
+        # Amendment 3 (2026-12-06): record the CLAP conditioner's own text-dropout decision of every clip. Pass-through
+        # wrapper: the original make_decision runs unchanged (same torch.rand draw), so the generated audio is unchanged.
+        import audioldm_train.conditional_models as _cm
+        _md, self._drops = _cm.CLAPAudioEmbeddingClassifierFreev2.make_decision, []
+        if not getattr(_md, "_rebuttal_trace", False):
+            def _traced(m, probability, _orig=_md, _log=self._drops):
+                r = _orig(m, probability); _log.append((float(probability), bool(r))); return r
+            _traced._rebuttal_trace = True
+            _cm.CLAPAudioEmbeddingClassifierFreev2.make_decision = _traced
 
     def ensure_dummy(self):
         """generate() reads one WAV through the dataset loader; conditioning is text only, so its content is unused
@@ -203,7 +212,9 @@ class Generator:
         C, F = pre.get("latent_c", 8), pre.get("latent_f_size", 16)
         x_T = XG.make_x_T(context, p["ytid"], rep, C, XG.CTX[context][2], F).to(self.dev)
         t0 = time.perf_counter()
+        self._drops.clear()
         w = np.asarray(self.G0.generate(self.model, p["caption"], x_T, 50, 2.5, 0.0)).squeeze().astype(np.float32)
+        drops = list(self._drops)
         sec = time.perf_counter() - t0
         path = os.path.join(outdir, f"{system}_{context}_p{p['prompt_index']}_r{rep}.wav")
         sf.write(path, w, 16000, subtype="PCM_16")
@@ -213,7 +224,9 @@ class Generator:
                 "seed": XG.gen_seed(context, p["ytid"], rep), "system": system, "context": context,
                 "checkpoint": self.ck, "ddim": 50, "guidance": 2.5, "eta": 0.0, "latent_t": XG.CTX[context][2],
                 "duration_s": XG.CTX[context][3], "n_samples": int(w.shape[-1]), "device": f"cuda:{self._gpu}",
-                "gen_seconds": round(sec, 3), "wav": os.path.basename(path), "wav_sha256": sha256(path)}, path
+                "gen_seconds": round(sec, 3), "wav": os.path.basename(path), "wav_sha256": sha256(path),
+                "clap_text_dropout_p": drops[0][0] if drops else None, "clap_text_dropout_calls": len(drops),
+                "clap_text_dropped": any(d for _p, d in drops)}, path
 
     def prov(self):
         t = self.torch
