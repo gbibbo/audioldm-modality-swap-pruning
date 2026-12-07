@@ -2806,3 +2806,8 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * The EAL dispatcher has also been silent since 01:29Z. Personal Kaggle is not used directly: its launcher kernel holds another project's queued job, and Kaggle still shows QUEUED (no T4).
   * 03:25Z: `aldm7536-e2r1-direct-2` (forward) was assigned a T4 high-RAM machine. Setup verified the frozen env: 3.10.20, torch 1.13.1+cu117, transformers 4.30.2, Tesla T4. The job started at 03:27Z. `aldm7536-e2r1-direct-1` (reverse) keeps asking.
   * Our queued Colab E2 jobs on gpuq-personal are cancelled, so a returning Pi does not duplicate them: `e2r1-colab-3`, `score-E2-colab-6`, `e2r2-colab-3`, `score-E2-colab-7`. The Kaggle personal and EAL chains stay queued; their shards are race-safe.
+  * Progress at 04:24Z (single session): `pruned2_A` r1 complete at both durations (16/16 shards; 3.84 s about 20 min, 10.24 s about 30 min). `recovered2` r1 expected around 05:15Z.
+  * The reverse e2r1 retry loop had no machine after 13 tries (03:19 to 04:24Z). It was stopped while idle (no session left) and replaced by `aldm7536-e2r2-direct-1` (e2r2, forward, same retry rule), so the next T4 high-RAM goes to the next replicate.
+  * Chained on the end of `e2r1-direct-2`:
+    * `aldm7536-score-E2-direct-1` (Colab CPU, frozen scorer env, `--set E2`), only if all 32 r1 shards are stored;
+    * `aldm7536-e2r2-direct-2` (e2r2, reverse).
