@@ -2869,3 +2869,4 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * The dropout disclosure is kept (Amendment 3 §1.8).
   * v1 is in history at `f40c04e`.
   * Pre-send checks are listed in `docs/rebuttal_7536_draft.md`.
+* 2026-12-07 (MVD 10:1x) | REBUTTAL-7536 response text v3 (alternative) | At Gabriel's request, an optional second draft was written from scratch, as a source of ideas for Arshdeep: new evidence first, then per reviewer, with fewer future-work promises. 395/400 words. It has the same numbers as v2, from the committed result files and the paper. It is stored in `docs/rebuttal_7536_draft.md` after v2.

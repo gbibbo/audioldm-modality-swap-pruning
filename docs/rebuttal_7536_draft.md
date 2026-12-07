@@ -103,3 +103,29 @@ Reviewer AAA3
 
 In future work, we will extend the study to other models, such as AudioLDM 2 and diffusion transformers, and conduct a controlled listening test; we make no perceptual claims here. We agree the training-duration pilot is preliminary (one run per condition, smaller budget) and will present it as such.
 ```
+
+## Alternative response text (v3, written from scratch; optional, a source of ideas; 395 of 400 words)
+
+Written independently of v2 at Gabriel's request, giving Arshdeep's advice less weight. Structure:
+* the new evidence first, since it is what 752C asked for and what a fourth reviewer weighs most;
+* the dropout disclosure next to that evidence;
+* then one paragraph per reviewer: 752C (agreement with the duration-response reading, the 65 % samples), 6696 (concede that
+  trimming works, turn it into a practical recommendation and restate the measurement claim with the 44/82/12 % spread, concrete
+  presentation fixes) and AAA3 (scope and exploratory pilot, without future-work promises).
+Every number is taken from the committed result files or from Gabriel's draft (paper numbers). The pre-send checks of v2 apply.
+
+```text
+We thank the reviewers. First, two new checks requested by 752C, both pre-registered (protocols and code in the repository); neither changes the main result.
+
+(1) Released checkpoint. With the released 83% pruned U-Net in its raw weights as the baseline (same 192 prompts, durations and noise), the duration interaction is J = 0.162 [0.133, 0.189], vs. 0.159 [0.131, 0.187] in the paper. With both released checkpoints raw, J = 0.167 [0.140, 0.194].
+
+(2) Seeds. Two further seeds for P and P+FT give J = 0.173 and 0.164 (submitted seed: 0.159), each 95% interval above zero; pooled over three seeds, J = 0.165 [0.144, 0.186].
+
+While rerunning, we found that AudioLDM's CLAP conditioner keeps its 10% training-time caption dropout at inference. It affected every system equally, in the paper and the new runs; we will report it.
+
+752C. We agree with your reading of the dense duration response. Of J = 0.159, 0.107 [0.076, 0.137] restores the duration response that pruning removed and 0.053 [0.017, 0.089] exceeds it; the revised Discussion will say so and connect it to the pilot. The two 65% samples differ in prompts, eligibility rules and seeds, so we present their gap as a caution on effect size, not as a second estimate.
+
+6696. We agree that trimming works: in our crop control, the first 3.84 s of a 10.24 s generation scores 0.191 vs. 0.100 for direct 3.84 s generation. We will give this as a practical recommendation, noting that it needs a 2.7 times longer latent, the cost pruning is meant to cut. Our claim is about measurement, not about which duration to request: the same checkpoints close 44% of the dense-pruned gap at 3.84 s, 82% at 10.24 s and 12% on hip-hop/rap prompts, so a recovery figure from one duration and one prompt set is not a property of the model. We evaluate the public checkpoints of [3] and do not propose a new model. We will rename Reconstructions A and B so they are not confused with Table 1's test configurations, define them before use, rewrite Sec. 2.1, and add a schematic of models and conditions.
+
+AAA3. Our claims are scoped to AudioLDM-M because it is, to our knowledge, the only public pruned and recovered text-to-audio pair, and we make no perceptual claims. The training-duration pilot (one run per condition, smaller budget) will be presented as exploratory.
+```
