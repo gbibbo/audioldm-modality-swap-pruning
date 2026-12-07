@@ -72,8 +72,9 @@ same remote, same job ref `8ac8d67`, setup and cmd; `REBUTTAL_BACKEND=gpuq-perso
   per-clip manifests, frozen reference scores), README.md updated (Rebuttal checks section), offline verdict reproduction byte
   for byte. Response texts v2, v3 and v4 (with titles) in `docs/rebuttal_7536_draft.md`. Left for Gabriel: choose the version and
   send it, the dropout wording, Arshdeep's two factual checks, whether new results are admitted.
-* 17:2xZ: Arshdeep chose v3 and asked for scientific interest, contributions and ICASSP fit; **v5** (v3 + those three paragraphs,
-  395/400 words) added to `docs/rebuttal_7536_draft.md`.
+* 17:2xZ: Arshdeep asked for scientific interest, contributions and ICASSP fit. v5 (v3 + those three paragraphs) was built on a
+  misreading: his "Version 3" is v4 here (Gabriel's email renumbered v2/v3/v4 as 1/2/3). **v6** = v4 + the three paragraphs,
+  397/400 words (17:3xZ), in `docs/rebuttal_7536_draft.md`; v5 kept as an alternative.
 
 ## 2026-12-06 20:4xZ: running under Amendment 3 (frozen, sidecar `e40ac50e…`)
 

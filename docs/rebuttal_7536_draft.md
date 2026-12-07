@@ -162,12 +162,13 @@ New evidence (752C). Reviewer 752C asked for two checks; we ran both, following 
 AAA3. Our conclusions are limited to AudioLDM-M because it is, to our knowledge, the only released pruned and fine-tuned text-to-audio pair, and we make no claims about perceived quality. The training-duration pilot will be presented as exploratory.
 ```
 
-## Response text v5 (v3 revised after Arshdeep's 2026-12-07 reply; 395 of 400 words)
+## Response text v5 (evidence-first v3 plus the three answers; built on a misreading of Arshdeep's choice; 395 of 400 words)
 
 **Title:** *The case first, then the evidence: why the result matters, what the paper contributes and why it fits ICASSP, followed by the new checks and an answer to each reviewer.*
 
-Arshdeep chose v3 and asked that the response also answer: why the paper is scientifically interesting, what the contributions are
-and why they matter, and why it fits ICASSP. Changes from v3:
+**Superseded by v6.** Arshdeep's reply chose "Version 3" of Gabriel's email, which is v4 here (see the numbering map before v6).
+v5 was built on v3 by mistake; it is kept as an alternative. Arshdeep also asked that the response answer three questions: why the
+paper is scientifically interesting, what the contributions are and why they matter, and why it fits ICASSP. Changes from v3:
 * Three new labelled paragraphs open the text: "Scientific interest", "Contributions" and "ICASSP fit". The 44/82/12 % spread
   moved there from the 6696 paragraph.
 * The contributions follow the submitted abstract:
@@ -206,4 +207,61 @@ New evidence (752C), pre-registered [9]; neither check changes the main result. 
 6696. We agree that trimming works (crop control: 0.191 vs. 0.100 for direct 3.84 s generation) and will recommend it, noting its 2.7 times longer latent, the cost pruning aims to cut. Our claim concerns measurement, not which duration to request. We evaluate the public checkpoints [3] rather than propose a model, and will rename and define Reconstructions A and B, rewrite Sec. 2.1, and add a schematic of models and conditions.
 
 AAA3. Claims are scoped to AudioLDM-M, to our knowledge the only public pruned and recovered pair; beyond Sec. 3.5's informal check, we make no perceptual claims. The pilot (one run per condition) will be labelled exploratory.
+```
+
+## Numbering in Gabriel's email of 2026-12-07 (11:43 MVD) to Arshdeep and Mark
+
+| email | this file | note |
+|---|---|---|
+| Version 1 | v2 | with Gabriel's own edits (e.g. "Our crop control shows trimming helps alignment: a cost-quality trade-off…"); the sent text is in the email, not here |
+| Version 2 | v3 | |
+| Version 3 | v4 | identical word for word (checked) |
+
+Arshdeep's reply (12:14 MVD) chose **Version 3**, the plain-language v4. He asked that the response also answer three questions:
+* why the paper is scientifically interesting;
+* what the contributions are and why they matter;
+* why it fits ICASSP.
+
+## Response text v6 (v4 plus the three answers; plain language, almost no numbers; 397 of 400 words)
+
+**Title:** *The plain-language version with the case made first: why the result is interesting, what we contribute and why it fits ICASSP, then the new checks and an answer to each reviewer.*
+
+v6 is v4 (email Version 3) with three opening paragraphs that answer Arshdeep's questions: "Scientific interest", "Contributions
+and why they matter" and "Why ICASSP".
+
+To make room:
+* "What the paper shows" became "Scientific interest";
+* "our own control experiment confirms this" and "We will state this and relate it to our training pilot" were dropped;
+* the Table 1 clause was dropped;
+* "favours none" was dropped;
+* several sentences were shortened.
+
+AAA3 now says "beyond an informal listening check", because the submitted paper has Sec. 3.5 "Informal listening observations".
+
+Words mapped to numbers. The v4 mappings still hold; the new ones are:
+* "the gap is not only a matter of scoring longer audio" = the crop control: cropped long generations keep a larger gain than direct
+  short ones (0.172 vs. 0.085), and the submitted abstract says "scored length alone does not explain this contrast";
+* "even short-clip fine-tuning improved long clips more" = the pilot fine-tuned on 3.84 s clips gains +0.075 [+0.053, +0.097] at
+  10.24 s vs. +0.009 [-0.006, +0.024] at 3.84 s (`configs/research/r2_EXT2x2_result.json`);
+* "report scores before and after recovery at the clip lengths and prompts the application needs" = the reporting practice in the
+  paper's Discussion.
+
+Word count: whitespace count, 397. The pre-send checks of v2 apply.
+
+```text
+We thank the reviewers.
+
+Scientific interest. Pruned text-to-audio models are fine-tuned to win back quality, a recovery usually reported as one number. We show it depends on how the model is used: for the same released models, fine-tuning recovers less than half of what pruning lost for short clips, more than four-fifths for long clips, and very little for hip-hop/rap prompts. Recovery is therefore not a fixed property of a model.
+
+Contributions and why they matter. First, a same-prompt comparison of released AudioLDM-M models across clip lengths and prompt types. Second, controls against simple explanations: the gap is not only a matter of scoring longer audio, and in a training pilot even short-clip fine-tuning improved long clips more. Third, a practical rule: report scores before and after recovery at the clip lengths and prompts the application needs. Otherwise a compressed model can look recovered when, for its real use, it is not.
+
+Why ICASSP. Audio generation, compression and evaluation are central ICASSP topics, and many uses need short sounds (sound effects, notifications), exactly where a long-clip score misleads most.
+
+New evidence (752C). We ran both requested checks, with a plan fixed before seeing results. Against the released pruned model instead of our reconstruction, the result is practically unchanged. With two new random seeds, every seed leads to the same clear conclusion. We also found that a training setting stays active in AudioLDM's code, so about one generation in ten receives an empty prompt; this affects all systems equally, and we will report it.
+
+752C suggested that fine-tuning mainly restores the full model's benefit from longer clips. We agree: about two-thirds of the effect is that, and the rest goes beyond it. The two 65% samples differ in several ways, so their disagreement is a warning about effect size.
+
+6696. We agree that generating a long clip and cutting it works, and will recommend it, but it costs almost three times the computation pruning aims to save. Our point concerns measurement, not which duration to use. We study released models and do not propose one. We will rewrite Section 2.1, rename the two reconstructions, and add a diagram of models and conditions.
+
+AAA3. Our conclusions are limited to AudioLDM-M, to our knowledge the only released pruned and fine-tuned pair; beyond an informal listening check, we make no claims about perceived quality. The training pilot will be labelled exploratory.
 ```

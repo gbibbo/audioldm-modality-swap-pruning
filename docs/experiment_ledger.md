@@ -2900,3 +2900,11 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Every number was rechecked against the submitted paper or the committed files, including the crop control: 0.1914 vs 0.0995 in `native_crop_analysis_result.json`.
   * References [3] and [9] were checked against the submitted PDF.
   * Stored in `docs/rebuttal_7536_draft.md` after v4.
+* 2026-12-07 (17:3xZ, MVD 14:3x) | REBUTTAL-7536 correction and response text v6 | Correction to the v5 entry above.
+  * In Gabriel's email to Arshdeep and Mark (11:43 MVD), the versions were renumbered:
+    * Version 1 = v2, with Gabriel's edits;
+    * Version 2 = v3;
+    * Version 3 = v4, identical word for word (checked).
+  * Arshdeep chose Version 3, which is the plain-language v4, not v3. v5 was built on v3 by mistake; it is relabelled in the draft and kept as an alternative.
+  * **v6** = v4 with three plain-language opening paragraphs that answer Arshdeep's three questions: "Scientific interest", "Contributions and why they matter" and "Why ICASSP". 397/400 words.
+  * Each verbal claim is mapped to its number in the draft. The new mappings are the crop control (0.172 vs. 0.085) and the short-trained pilot (+0.075 at 10.24 s vs. +0.009 at 3.84 s, from `r2_EXT2x2_result.json`).
