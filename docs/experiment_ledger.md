@@ -2784,7 +2784,7 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * `e1b-colab-2` wrote shards until 01:38Z and then stopped. `recovered2_raw` is complete at 10.24 s (8/8 shards) but has 3/8 shards at 3.84 s.
   * Nothing runs on gpuq-personal until the Pi is back. Both Kaggle kernels are still QUEUED at Kaggle.
   * Queue restructured (our jobs only), so that E2 does not depend on e1b and gets an early (r0, r1) scoring: cancelled `e2r1-colab-2`, `e2r2-colab-2` and `score-E2-colab-5`; queued `e2r1-colab-3` → `score-E2-colab-6` and `e2r1-colab-3` → `e2r2-colab-3` → `score-E2-colab-7`, at `8ac8d67`. `score-E1-colab-6` stays bound to `e1b-colab-2`; requeue e1b if it fails.
-* 2026-12-07 (03:40Z, MVD 00:40) | REBUTTAL-7536 Colab Pro driven directly (Pi offline) | Gabriel cannot restore the Pi today. The same Colab Pro account (the gpuq-personal one) will be driven from this workstation instead.
+* 2026-12-07 (03:15Z, MVD 00:15) | REBUTTAL-7536 Colab Pro driven directly (Pi offline) | Gabriel cannot restore the Pi today. The same Colab Pro account (the gpuq-personal one) will be driven from this workstation instead.
   * Setup: the official Colab CLI 0.7.4, the version gpuq pins, in WSL. It signs in through Google's remote copy-paste flow, which Gabriel completes from his own device.
   * Driver: `scripts/ops/rebuttal_colab_direct.py`. It runs one attempt the way the dispatcher's Colab lane does:
     * same worker code (gpuq `vm`/`vm_core` at `d9eb474`, the dispatcher's own commit);
@@ -2800,3 +2800,7 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
     * Then `score-E2` (Colab CPU, frozen env) gives the pre-registered (r0, r1) result.
     * Then e2r2 and a re-score on a new host if time allows, and e1b's 5 missing short shards if a session is free.
   * The queued colab E2 jobs on gpuq-personal are cancelled when the direct runs start, so a returning Pi does not duplicate them.
+  * 03:19Z: Gabriel signed in; balance 83.61 units. Attempt 1 of `aldm7536-e2r1-direct-1` (reverse) and `aldm7536-e2r1-direct-2` (forward), both at `8ac8d67`, ended at `colab new`. Colab answered `503 Service Unavailable` to the T4 high-RAM assignment (`shape=hm`), while a CPU session was assigned at once (probe, stopped). So no T4 high-RAM machine was free; this is the dispatcher's `no_gpu` case. (Entry time corrected from 03:40Z to 03:15Z.)
+  * The standard-RAM T4 (12.7 GB) is not used: it killed `smoke-colab-1` with signal 9. Other GPU types are not used either, because T4 is fixed by Amendment 3 §2.
+  * The launcher now keeps asking (`--wait-gpu-min`, `--retry-s 300`, like the dispatcher's no-GPU cooldown). Attempt 2 of both jobs started 03:4xZ with a 6 h wait.
+  * The EAL dispatcher has also been silent since 01:29Z. Personal Kaggle is not used directly: its launcher kernel holds another project's queued job, and Kaggle still shows QUEUED (no T4).

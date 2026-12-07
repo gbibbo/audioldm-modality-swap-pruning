@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-06 20:45Z (17:45 Montevideo).
+Updated: 2026-12-07 03:25Z (00:25 Montevideo).
 
 ## Read first
 
@@ -45,6 +45,19 @@ T4, their CPU lanes). **gpuq-eal authorised by Gabriel 2026-12-04 15:1xZ** (ledg
 * **Waiting for Gabriel:** generate with the dropout as is or off, and the smoke reading that goes with that choice. Either
   way it is an amendment, which only Gabriel writes. Until then, no generation is queued on Colab. The Kaggle and EAL smokes
   stay queued as they are (path as is; a pass is about 2 % likely).
+
+## 2026-12-07 03:20Z: Pi offline, Colab Pro driven directly from the workstation (ledger REBUTTAL-7536 Colab Pro driven directly)
+
+The gpuq-personal dispatcher (Pi) is down and cannot be restored today; Kaggle has no T4. The Colab CLI 0.7.4 (gpuq's pin) runs in
+WSL on the workstation, signed in to the gpuq-personal Colab Pro account by Gabriel (remote copy-paste flow, 2026-12-07 03:19Z).
+`scripts/ops/rebuttal_colab_direct.py` runs one attempt like the dispatcher's Colab lane (gpuq `vm_core` at `d9eb474`, T4 high-RAM,
+same remote, same job ref `8ac8d67`, setup and cmd; `REBUTTAL_BACKEND=gpuq-personal/colab-direct`). Logs:
+`artifacts/rebuttal_7536/direct/<job>/attempt-NN.log` (+ `.result.json`). Launch from Git Bash:
+`wsl.exe -d Ubuntu -- bash -lc 'cd /mnt/c/VS/audioldm && RCLONE_CONF_PATH=<rclone.conf> PYTHONPATH=/mnt/c/VS/gpuq-personal python3 -u scripts/ops/rebuttal_colab_direct.py --session <s> --job-id <id> --ref <sha> --gpu T4 --high-mem --setup "..." --cmd "..."'`.
+* Running: `aldm7536-e2r1-direct-1` (session e2r1rev, `--reverse`) and `aldm7536-e2r1-direct-2` (session e2r1fwd, forward).
+* Next: `aldm7536-score-E2-direct-1` (CPU, `rebuttal_setup_metrics_env.sh`, `rebuttal_score_job.py --set E2`) → verdict E2 (r0, r1);
+  then e2r2 on two sessions + re-score on a new host; e1b's 5 short shards if a session is free.
+* Colab balance 83.61 units at 03:19Z.
 
 ## 2026-12-06 20:4xZ: running under Amendment 3 (frozen, sidecar `e40ac50e…`)
 

@@ -67,6 +67,8 @@ def main():
     ap.add_argument("--high-mem", action="store_true")
     ap.add_argument("--timeout-h", type=float, default=6.0)
     ap.add_argument("--attempt", type=int, default=1)
+    ap.add_argument("--wait-gpu-min", type=float, default=0, help="keep asking for a machine this long (minutes)")
+    ap.add_argument("--retry-s", type=int, default=300)
     ap.add_argument("--remote", default="erclm:gpuq-test")
     ap.add_argument("--rclone-conf", default=os.environ.get("RCLONE_CONF_PATH"), required=not os.environ.get("RCLONE_CONF_PATH"),
                     help="rclone.conf holding the storage remote (env RCLONE_CONF_PATH)")
@@ -93,9 +95,19 @@ def main():
     gpu = [] if a.gpu.upper() == "CPU" else ["--gpu", a.gpu]
     if a.high_mem:
         gpu.append("--high-mem")
-    rc, out = colab("new", "-s", a.session, *gpu, timeout=900, log_path=log_path)
-    if rc != 0:
-        done("auth" if any(m in out.lower() for m in D.AUTH_MARKERS) else "no_gpu", out, 2)
+    waited_until = time.time() + a.wait_gpu_min * 60
+    while True:  # like the dispatcher's no-GPU cooldown: ask again until a machine is assigned or the wait ends
+        rc, out = colab("new", "-s", a.session, *gpu, timeout=900, log_path=log_path)
+        if rc == 0:
+            break
+        why = "auth" if any(m in out.lower() for m in D.AUTH_MARKERS) else "no_gpu"
+        colab("stop", "-s", a.session, timeout=180, log_path=log_path)
+        if why == "auth" or time.time() + a.retry_s > waited_until:
+            done(why, out, 2)
+        with open(log_path, "a", encoding="utf-8") as fh:
+            print(f"{stamp()} no machine assigned, asking again in {a.retry_s} s", file=fh)
+        print(f"[{stamp()}] {a.job_id}: no machine assigned, asking again in {a.retry_s} s", flush=True)
+        time.sleep(a.retry_s)
 
     p = vm.params(job, a.attempt, "colab", "", "", a.remote, vm.colab_paths())
     with tempfile.TemporaryDirectory() as td:
