@@ -1,6 +1,6 @@
 # REBUTTAL-7536 — results (living file until E2 is complete)
 
-Updated 2026-12-07 05:50Z (E2 two-replicate result added). Protocols: `docs/rebuttal_7536_e1_raw_baseline.md`, `docs/rebuttal_7536_e2_seed_robustness.md`,
+Updated 2026-12-07 07:55Z (E2 three-replicate result; supersedes the two-replicate one). Protocols: `docs/rebuttal_7536_e1_raw_baseline.md`, `docs/rebuttal_7536_e2_seed_robustness.md`,
 analysis addendum, Amendments 1–3 (all frozen, sidecars verified). Every number below is a supplementary rebuttal check; it
 cannot change any frozen result.
 
@@ -23,7 +23,10 @@ cannot change any frozen result.
 |---|---|---|---|
 | `aldm7536-score-E1-colab-5.a1` (Colab CPU) | PASS: max \|Δ\| 5.2e-7, 8.8e-7, 7.2e-7, 7.2e-7 (pruned2_A, recovered2 × 3.84, 10.24 s; n = 192 each) | not used (Amendment 3 §1.7) | **PASS** |
 
-File: `configs/research/rebuttal_7536_scorer_validation__aldm7536-score-E1-colab-5.a1.json`.
+| `aldm7536-score-E2-direct-1.a1` (Colab CPU; E2 (r0, r1), superseded) | PASS: max \|Δ\| 5.2e-7, 8.8e-7, 7.2e-7, 7.2e-7 | not used | **PASS** |
+| `aldm7536-score-E2-direct-2.a1` (Colab CPU; E2 three replicates) | PASS: max \|Δ\| 5.0e-7, 6.3e-7, 6.7e-7, 7.2e-7 | not used | **PASS** |
+
+Files: `configs/research/rebuttal_7536_scorer_validation__<host>.json`.
 
 ## E1 — released raw-weight 83 % pruned baseline (from e1a; e1b pending)
 
@@ -51,45 +54,54 @@ pruned2_B = 0.1615 [0.1323, 0.1890].
 
 Pending: e1b (`recovered2_raw`) → J_raw2 (secondary) and O_R; then the full E1 set on one scoring host.
 
-## E2 — generation-seed robustness: (r0, r1) analysis (e2r2 running)
+## E2 — generation-seed robustness: three replicates (primary, E2 §3)
 
-New replicate r1 of `pruned2_A` (P) and `recovered2` (R), 192 prompts × 2 durations. Job `aldm7536-e2r1-direct-2`: Colab Pro
-Tesla T4 high-RAM, `8ac8d67`, driven from the workstation while the GPUQ dispatcher was offline. Ran 03:27–05:14Z, 32/32 shards,
-U-Net hash unchanged in every shard. Traced caption-less clips: P 3.84 s 19/192, P 10.24 s 18/192, R 3.84 s 20/192,
-R 10.24 s 24/192 (81/768). r0 is the frozen submitted draw: frozen Lightning per-prompt scores, the sha256 committed.
+**New replicates.** r1 and r2 of `pruned2_A` (P) and `recovered2` (R), 192 prompts × 2 durations each.
+* r1: `aldm7536-e2r1-direct-2`, 03:27–05:14Z.
+* r2: `aldm7536-e2r2-direct-1`, 05:27–07:20Z.
+* Both ran on Colab Pro, Tesla T4 high-RAM, at `8ac8d67`. They were driven from the workstation while the GPUQ dispatcher was offline. Each has 32/32 shards, and the U-Net hash is unchanged in every shard.
+* r0 is the frozen submitted draw: the frozen Lightning per-prompt scores, sha256 as committed.
 
-Scoring host `aldm7536-score-E2-direct-1.a1` (Colab CPU, frozen scorer env). This host scored all 8 cells (4 r1, 4 frozen r0).
-**Scorer gate on this host: PASS by route 1**, max |Δ| 5.2e-7, 8.8e-7, 7.2e-7, 7.2e-7 (n = 192 each).
-File `configs/research/rebuttal_7536_scorer_validation__aldm7536-score-E2-direct-1.a1.json`. Result file
-`configs/research/rebuttal_7536_e2_result.json`.
+**Traced caption-less clips (p = 0.1 per clip):**
 
-**Status of this analysis:** e2r2 had not finished when this was computed (05:45Z), so this is the pre-registered two-replicate
-(r0, r1) result (E2 §4). e2r2 got a T4 high-RAM machine at about 05:27Z. If it completes, the three-replicate analysis is scored on a new host and
-replaces this table, whatever it shows.
+| | P 3.84 s | P 10.24 s | R 3.84 s | R 10.24 s | total |
+|---|---|---|---|---|---|
+| r1 | 19/192 | 18/192 | 20/192 | 24/192 | 81/768 |
+| r2 | 17/192 | 18/192 | 20/192 | 11/192 | 66/768 |
+
+**Scoring host** `aldm7536-score-E2-direct-2.a1` (Colab CPU, frozen scorer env). One host scored all 12 cells: 4 r1, 4 r2 and the 4 frozen r0.
+* **Scorer gate on this host: PASS by route 1.** max |Δ| 5.0e-7, 6.3e-7, 6.7e-7, 7.2e-7 (n = 192 each).
+* Validation file: `configs/research/rebuttal_7536_scorer_validation__aldm7536-score-E2-direct-2.a1.json`.
+* Result file: `configs/research/rebuttal_7536_e2_result.json`.
 
 | estimand | point | 95 % CI | n | reading (E2 §4) |
 |---|---|---|---|---|
 | J_r0 (submitted draw) | 0.1594 | [0.1313, 0.1875] | 192 | > 0 |
-| J_r1 (new draw) | 0.1726 | [0.1375, 0.2068] | 192 | > 0 |
-| **J̄ pooled (r0, r1)** (primary) | **0.1660** | [0.1424, 0.1895] | 192 | lo95 > 0 and every J_r > 0: **robust to generation seed** |
-| R̄(3.84) pooled | 0.0777 | [0.0608, 0.0950] | 192 | positive |
-| R̄(10.24) pooled | 0.2437 | [0.2176, 0.2693] | 192 | positive |
-| R_r0(3.84), R_r0(10.24) | 0.0849, 0.2443 | [0.0662, 0.1042], [0.2157, 0.2735] | 192 | |
-| R_r1(3.84), R_r1(10.24) | 0.0705, 0.2430 | [0.0494, 0.0918], [0.2095, 0.2756] | 192 | |
-| J_r1 − J_r0 (new draw minus submitted draw) | +0.0132 | [−0.0293, 0.0545] | 192 | no difference detected; CI not inside ±0.025, no equivalence claim |
+| J_r1 | 0.1726 | [0.1375, 0.2068] | 192 | > 0 |
+| J_r2 | 0.1643 | [0.1312, 0.1956] | 192 | > 0 |
+| **J̄ pooled (r0, r1, r2)** (primary) | **0.1654** | [0.1441, 0.1861] | 192 | lo95 > 0 and every J_r > 0: **robust to generation seed** |
+| R̄(3.84) pooled | 0.0790 | [0.0637, 0.0951] | 192 | positive |
+| R̄(10.24) pooled | 0.2445 | [0.2206, 0.2688] | 192 | positive |
+| R_r(3.84), r = 0, 1, 2 | 0.0849, 0.0705, 0.0818 | [0.0662, 0.1042], [0.0494, 0.0918], [0.0610, 0.1036] | 192 | |
+| R_r(10.24), r = 0, 1, 2 | 0.2443, 0.2430, 0.2461 | [0.2157, 0.2735], [0.2095, 0.2756], [0.2147, 0.2773] | 192 | |
+| J over the new draws only (r1, r2) | 0.1684 | [0.1430, 0.1935] | 192 | |
+| J(r1, r2) − J_r0 | +0.0090 | [−0.0245, 0.0422] | 192 | no difference detected. CI not inside ±0.025, so no equivalence claim |
 
-Variance components (descriptive). Each pair is within-prompt seed SD / between-prompt SD of the seed means, corrected for averaging:
+**Variance components (descriptive).** Within-prompt seed SD / between-prompt SD of the 3-seed means, corrected for averaging:
 
 | | 3.84 s | 10.24 s |
 |---|---|---|
-| P (`pruned2_A`) | 0.057 / 0.099 | 0.059 / 0.105 |
-| R (`recovered2`) | 0.102 / 0.066 | 0.173 / 0.055 |
+| P (`pruned2_A`) | 0.060 / 0.097 | 0.056 / 0.108 |
+| R (`recovered2`) | 0.103 / 0.066 | 0.167 / 0.074 |
 
-The within-prompt SD of the per-prompt J across seeds is 0.163. With two seeds, each within-prompt variance is estimated from
-two values. Every within-seed component includes the CLAP text dropout (Amendment 3 §1.8).
+The within-prompt SD of the per-prompt J across seeds is 0.181. Every within-seed component includes the CLAP text dropout
+(Amendment 3 §1.8).
 
-Bootstrap: namespace `REBUTTAL-7536|BOOTSTRAP|2026-12-03|E2`, B = 10 000. Paired over prompts, it gives J_r0 a CI slightly
-different from E1's J_A [0.1302, 0.1867]; the point estimate is identical.
+**Bootstrap.** Namespace `REBUTTAL-7536|BOOTSTRAP|2026-12-03|E2`, B = 10 000, paired over prompts.
+
+**Scorer reproducibility across hosts.** The r1 cells were scored on two hosts (`…-direct-1.a1` and `…-direct-2.a1`). J_r1 is the same to four decimals on both.
+
+**Superseded.** The two-replicate (r0, r1) result was computed at 05:45Z, before r2 finished. It gave J̄ = 0.1660 [0.1424, 0.1895], also robust. It is kept in `configs/research/rebuttal_7536_e2_result_r0r1.json`, scorer host `aldm7536-score-E2-direct-1.a1` (gate PASS route 1). By E2 §4, the three-replicate analysis is the reported result.
 
 ## Skipped or pending
 

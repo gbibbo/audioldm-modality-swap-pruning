@@ -2832,3 +2832,14 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * The four r2 cells are complete. Each manifest has prompt indices 0..191, a clean `8ac8d67`, torch 1.13.1+cu117 and a Tesla T4. The U-Net hash is unchanged in every shard, and each clip has one dropout call.
   * Traced caption-less clips: `pruned2_A` 3.84 s 17/192, 10.24 s 18/192; `recovered2` 3.84 s 20/192, 10.24 s 11/192; 66/768 in total.
   * Three-replicate scoring `aldm7536-score-E2-direct-2` started 07:19Z on a new Colab CPU host. Its verdict replaces the (r0, r1) result (E2 §4).
+* 2026-12-07 (07:55Z, MVD 04:55) | REBUTTAL-7536-E2-RESULT (three replicates; primary, supersedes the (r0, r1) entry) |
+  * Scoring: `aldm7536-score-E2-direct-2.a1`, a new Colab CPU host with the frozen env, 07:19–07:46Z. It scored 12 cells on one host: r1, r2 and the frozen r0.
+  * **Scorer gate PASS** by route 1: max |Δ| 5.0e-7, 6.3e-7, 6.7e-7, 7.2e-7.
+  * Verdict: `rebuttal_verdict.py --verdict E2 --host aldm7536-score-E2-direct-2.a1`, file `configs/research/rebuttal_7536_e2_result.json`. The (r0, r1) file is kept as `rebuttal_7536_e2_result_r0r1.json`.
+  * J_r0 = 0.1594 [0.1313, 0.1875]; J_r1 = 0.1726 [0.1375, 0.2068]; J_r2 = 0.1643 [0.1312, 0.1956].
+  * **J̄ = 0.1654 [0.1441, 0.1861], n = 192. Reading: robust to generation seed** (lo95 > 0 and every J_r > 0).
+  * R̄(3.84) = 0.0790 [0.0637, 0.0951]; R̄(10.24) = 0.2445 [0.2206, 0.2688].
+  * J(r1, r2) − J_r0 = +0.0090 [−0.0245, 0.0422]: no difference detected. The CI is not inside ±0.025, so no equivalence claim.
+  * Variance components (descriptive), within / corrected between: P 0.060/0.097 and 0.056/0.108; R 0.103/0.066 and 0.167/0.074. The per-prompt J within-seed SD is 0.181.
+  * J_r1 is identical to 4 decimals on the two E2 hosts.
+  * Results file and rebuttal draft updated. Traced caption-less clips across all new clips analysed: 188/1 920 (9.8 %).

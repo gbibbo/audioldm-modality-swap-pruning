@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-07 05:50Z (02:50 Montevideo).
+Updated: 2026-12-07 07:55Z (04:55 Montevideo).
 
 ## Read first
 
@@ -62,6 +62,9 @@ same remote, same job ref `8ac8d67`, setup and cmd; `REBUTTAL_BACKEND=gpuq-perso
   J̄ 0.166 [0.142, 0.190]). e2r2 running on `e2r2-direct-1` (forward, machine since ~05:27Z); `e2r2-direct-2` (reverse) retrying.
   When e2r2 is 32/32: score on a NEW host (`--set E2`, job `aldm7536-score-E2-direct-2`), then `--verdict E2 --host <that host>`
   (3 replicates, replaces the 2-replicate result).
+* 07:55Z: e2r2 done (32/32); score-E2 #2 on `aldm7536-score-E2-direct-2.a1`, gate PASS route 1; **E2 three-replicate result
+  in** (robust, J̄ 0.165 [0.144, 0.186]). E2 is complete. Optional left: e1b (5 short shards of `recovered2_raw`) → full score-E1
+  on a new host → J_raw2 (secondary). Rebuttal: reviewer-by-reviewer part waits for the reviews and the length limit.
 
 ## 2026-12-06 20:4xZ: running under Amendment 3 (frozen, sidecar `e40ac50e…`)
 

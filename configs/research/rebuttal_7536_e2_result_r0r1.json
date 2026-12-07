@@ -1,0 +1,280 @@
+{
+ "artifact": "rebuttal_7536_e2",
+ "namespace": "REBUTTAL-7536|BOOTSTRAP|2026-12-03",
+ "B": 10000,
+ "unit": "prompt (192, AudioCaps)",
+ "SESOI": 0.025,
+ "class": "pre-specified rebuttal follow-up; cannot change any frozen verdict",
+ "addendum": "docs/rebuttal_7536_analysis_addendum.md",
+ "frozen_r0_source": {
+  "pruned2_A": "frozen Lightning scores (sha256 = committed)",
+  "pruned2_B": "frozen Lightning scores (sha256 = committed)",
+  "recovered2": "frozen Lightning scores (sha256 = committed)",
+  "dense": "frozen Lightning scores (sha256 = committed)"
+ },
+ "scorer_validation": {
+  "status": "PASS",
+  "host": "aldm7536-score-E2-direct-1.a1",
+  "rule": "route 1 (frozen clips, per prompt, max |diff| <= 1e-5, both durations) OR route 2 (regenerated r0 pruned2_A + recovered2, 4 group means, |diff| <= 1e-4 vs xsev_result.json)",
+  "route1_frozen_clips": {
+   "state": "PASS",
+   "frozen_out_delivered_and_sha256_matches": true,
+   "cells": [
+    {
+     "cell": "frozen__pruned2_A__ac_short__r0",
+     "n": 192,
+     "max_abs_diff": 5.21540641784668e-07,
+     "pass": true
+    },
+    {
+     "cell": "frozen__pruned2_A__ac_native__r0",
+     "n": 192,
+     "max_abs_diff": 8.791685104370117e-07,
+     "pass": true
+    },
+    {
+     "cell": "frozen__recovered2__ac_short__r0",
+     "n": 192,
+     "max_abs_diff": 7.152557373046875e-07,
+     "pass": true
+    },
+    {
+     "cell": "frozen__recovered2__ac_native__r0",
+     "n": 192,
+     "max_abs_diff": 7.152557373046875e-07,
+     "pass": true
+    }
+   ]
+  },
+  "route2_e0_group_means": {
+   "state": "INCOMPLETE",
+   "cells": []
+  },
+  "dense_secondary_not_gating": [],
+  "scorer_env_by_cell": {
+   "frozen__pruned2_A__ac_short__r0": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "frozen__pruned2_A__ac_native__r0": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "frozen__recovered2__ac_short__r0": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "frozen__recovered2__ac_native__r0": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   }
+  }
+ },
+ "scoring_host": "aldm7536-score-E2-direct-1.a1",
+ "protocol": "docs/rebuttal_7536_e2_seed_robustness.md",
+ "score_provenance": {
+  "pruned2_A__ac_short__r1": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+   "job": "aldm7536-score-E2-direct-1",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "03f917ecb9d41a986b0b4f3b9d362d887a97914c2dcba8489936150b4ec6f739"
+  },
+  "pruned2_A__ac_native__r1": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+   "job": "aldm7536-score-E2-direct-1",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "f77bd3e04a94e083d0872749f42cba6ffec2d5a7d484d0163e0452d490ffcabb"
+  },
+  "recovered2__ac_short__r1": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+   "job": "aldm7536-score-E2-direct-1",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "405705d88810adc97b1e68358692ad2edd144f2532c5bae33ac2d7b609cb313a"
+  },
+  "recovered2__ac_native__r1": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+   "job": "aldm7536-score-E2-direct-1",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "a37d8728580ebddce7beb8b7a12282de42ab40ec2d3b14f2e8e8f044ab11e521"
+  }
+ },
+ "n_replicates": 2,
+ "per_seed": {
+  "r0": {
+   "R_3.84": {
+    "point": 0.08488791843895645,
+    "lo": 0.06618620278568414,
+    "hi": 0.10415604147480433,
+    "n": 192
+   },
+   "R_10.24": {
+    "point": 0.24428910286709046,
+    "lo": 0.21567248073806694,
+    "hi": 0.27354461311636746,
+    "n": 192
+   },
+   "J": {
+    "point": 0.159401184428134,
+    "lo": 0.13127952135061302,
+    "hi": 0.1875067418749192,
+    "n": 192
+   }
+  },
+  "r1": {
+   "R_3.84": {
+    "point": 0.07045260277178993,
+    "lo": 0.049420941758277576,
+    "hi": 0.09177909948884917,
+    "n": 192
+   },
+   "R_10.24": {
+    "point": 0.24301566387778925,
+    "lo": 0.20953138865503812,
+    "hi": 0.2756140219189547,
+    "n": 192
+   },
+   "J": {
+    "point": 0.1725630611059993,
+    "lo": 0.13751256593222932,
+    "hi": 0.2067682509500931,
+    "n": 192
+   }
+  }
+ },
+ "partial_note": "two-replicate analysis (r0, r1): e2r2 did not finish (E2 protocol \u00a74, pre-registered)",
+ "pooled_2_replicates": {
+  "R_3.84": {
+   "point": 0.07767026060537319,
+   "lo": 0.06080308822656662,
+   "hi": 0.09497972311255577,
+   "n": 192
+  },
+  "R_10.24": {
+   "point": 0.24365238337243986,
+   "lo": 0.21762573406109975,
+   "hi": 0.26929023852687045,
+   "n": 192
+  },
+  "J": {
+   "point": 0.16598212276706667,
+   "lo": 0.14240255341907565,
+   "hi": 0.18950048230832786,
+   "n": 192
+  }
+ },
+ "new_replicates_only": {
+  "R_3.84": {
+   "point": 0.07045260277178993,
+   "lo": 0.049420941758277576,
+   "hi": 0.09177909948884917,
+   "n": 192
+  },
+  "R_10.24": {
+   "point": 0.24301566387778925,
+   "lo": 0.20953138865503812,
+   "hi": 0.2756140219189547,
+   "n": 192
+  },
+  "J": {
+   "point": 0.1725630611059993,
+   "lo": 0.13751256593222932,
+   "hi": 0.2067682509500931,
+   "n": 192
+  }
+ },
+ "J_new_minus_J_r0": {
+  "point": 0.013161876677865317,
+  "lo": -0.029253764588975172,
+  "hi": 0.0544637362940193,
+  "n": 192
+ },
+ "variability": {
+  "pruned_A__3.84": {
+   "sd_within_prompt": 0.05701566143762305,
+   "sd_between_prompts_of_mean": 0.10687960392093275,
+   "sd_between_prompts_corrected": 0.09898412453373842
+  },
+  "pruned_A__10.24": {
+   "sd_within_prompt": 0.05920830905829095,
+   "sd_between_prompts_of_mean": 0.11336765894111024,
+   "sd_between_prompts_corrected": 0.10535375723255837
+  },
+  "recovered__3.84": {
+   "sd_within_prompt": 0.10231681716368099,
+   "sd_between_prompts_of_mean": 0.0979644469608792,
+   "sd_between_prompts_corrected": 0.06605049077105977
+  },
+  "recovered__10.24": {
+   "sd_within_prompt": 0.1733386321598015,
+   "sd_between_prompts_of_mean": 0.13449908810328606,
+   "sd_between_prompts_corrected": 0.05537927411134979
+  },
+  "J_per_prompt_sd_within_seed_replicates": 0.16346326448331394
+ },
+ "r0_J_r0": {
+  "point": 0.159401184428134,
+  "lo": 0.13127952135061302,
+  "hi": 0.1875067418749192,
+  "n": 192
+ },
+ "r0_R_3.84_r0": {
+  "point": 0.08488791843895645,
+  "lo": 0.06618620278568414,
+  "hi": 0.10415604147480433,
+  "n": 192
+ },
+ "r0_R_10.24_r0": {
+  "point": 0.24428910286709046,
+  "lo": 0.21567248073806694,
+  "hi": 0.27354461311636746,
+  "n": 192
+ },
+ "J_by_seed_signs": {
+  "point": [
+   0.159401184428134,
+   0.1725630611059993
+  ],
+  "all_lo95_gt_0": true,
+  "any_seed_contradicts_sign": false
+ }
+}

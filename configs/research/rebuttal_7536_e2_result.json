@@ -14,7 +14,7 @@
  },
  "scorer_validation": {
   "status": "PASS",
-  "host": "aldm7536-score-E2-direct-1.a1",
+  "host": "aldm7536-score-E2-direct-2.a1",
   "rule": "route 1 (frozen clips, per prompt, max |diff| <= 1e-5, both durations) OR route 2 (regenerated r0 pruned2_A + recovered2, 4 group means, |diff| <= 1e-4 vs xsev_result.json)",
   "route1_frozen_clips": {
    "state": "PASS",
@@ -23,19 +23,19 @@
     {
      "cell": "frozen__pruned2_A__ac_short__r0",
      "n": 192,
-     "max_abs_diff": 5.21540641784668e-07,
+     "max_abs_diff": 5.029141902923584e-07,
      "pass": true
     },
     {
      "cell": "frozen__pruned2_A__ac_native__r0",
      "n": 192,
-     "max_abs_diff": 8.791685104370117e-07,
+     "max_abs_diff": 6.258487701416016e-07,
      "pass": true
     },
     {
      "cell": "frozen__recovered2__ac_short__r0",
      "n": 192,
-     "max_abs_diff": 7.152557373046875e-07,
+     "max_abs_diff": 6.705522537231445e-07,
      "pass": true
     },
     {
@@ -82,7 +82,7 @@
    }
   }
  },
- "scoring_host": "aldm7536-score-E2-direct-1.a1",
+ "scoring_host": "aldm7536-score-E2-direct-2.a1",
  "protocol": "docs/rebuttal_7536_e2_seed_robustness.md",
  "score_provenance": {
   "pruned2_A__ac_short__r1": {
@@ -93,10 +93,23 @@
     "numpy": "1.26.4",
     "torch_threads": 1
    },
-   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
-   "job": "aldm7536-score-E2-direct-1",
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E2-direct-2",
    "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
    "wav_digest": "03f917ecb9d41a986b0b4f3b9d362d887a97914c2dcba8489936150b4ec6f739"
+  },
+  "pruned2_A__ac_short__r2": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E2-direct-2",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "fd445ae406a4243fd7d26874705c9223b08df250272bd60f4ab8b60438c63c8a"
   },
   "pruned2_A__ac_native__r1": {
    "env": {
@@ -106,10 +119,23 @@
     "numpy": "1.26.4",
     "torch_threads": 1
    },
-   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
-   "job": "aldm7536-score-E2-direct-1",
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E2-direct-2",
    "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
    "wav_digest": "f77bd3e04a94e083d0872749f42cba6ffec2d5a7d484d0163e0452d490ffcabb"
+  },
+  "pruned2_A__ac_native__r2": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E2-direct-2",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "8088b955ab99f654cd42c1fced794f82d04d07e3e4d430a1c4cbc132ece47b70"
   },
   "recovered2__ac_short__r1": {
    "env": {
@@ -119,10 +145,23 @@
     "numpy": "1.26.4",
     "torch_threads": 1
    },
-   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
-   "job": "aldm7536-score-E2-direct-1",
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E2-direct-2",
    "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
    "wav_digest": "405705d88810adc97b1e68358692ad2edd144f2532c5bae33ac2d7b609cb313a"
+  },
+  "recovered2__ac_short__r2": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E2-direct-2",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "cad396525cdcc94a4b5e194b0c64320bdfcddd838cb7220cfa2b897ad46568eb"
   },
   "recovered2__ac_native__r1": {
    "env": {
@@ -132,13 +171,26 @@
     "numpy": "1.26.4",
     "torch_threads": 1
    },
-   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
-   "job": "aldm7536-score-E2-direct-1",
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E2-direct-2",
    "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
    "wav_digest": "a37d8728580ebddce7beb8b7a12282de42ab40ec2d3b14f2e8e8f044ab11e521"
+  },
+  "recovered2__ac_native__r2": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E2-direct-2",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "7827aa37d0cd771a86e6db30452a4d9640c9e7d07972f164a5a3ef6416c6ec72"
   }
  },
- "n_replicates": 2,
+ "n_replicates": 3,
  "per_seed": {
   "r0": {
    "R_3.84": {
@@ -162,94 +214,113 @@
   },
   "r1": {
    "R_3.84": {
-    "point": 0.07045260277178993,
-    "lo": 0.049420941758277576,
-    "hi": 0.09177909948884917,
+    "point": 0.07045259736575342,
+    "lo": 0.049420940761168215,
+    "hi": 0.09177908862784534,
     "n": 192
    },
    "R_10.24": {
-    "point": 0.24301566387778925,
-    "lo": 0.20953138865503812,
-    "hi": 0.2756140219189547,
+    "point": 0.2430156548822803,
+    "lo": 0.20953138461027265,
+    "hi": 0.27561401484890663,
     "n": 192
    },
    "J": {
-    "point": 0.1725630611059993,
-    "lo": 0.13751256593222932,
-    "hi": 0.2067682509500931,
+    "point": 0.1725630575165269,
+    "lo": 0.13751255114045005,
+    "hi": 0.20676823725389112,
+    "n": 192
+   }
+  },
+  "r2": {
+   "R_3.84": {
+    "point": 0.08176410571225763,
+    "lo": 0.061024438762797215,
+    "hi": 0.10362176919037058,
+    "n": 192
+   },
+   "R_10.24": {
+    "point": 0.24609278625818357,
+    "lo": 0.21467643281612253,
+    "hi": 0.27734463880709276,
+    "n": 192
+   },
+   "J": {
+    "point": 0.16432868054592595,
+    "lo": 0.13115424387124222,
+    "hi": 0.19563271257811718,
     "n": 192
    }
   }
  },
- "partial_note": "two-replicate analysis (r0, r1): e2r2 did not finish (E2 protocol \u00a74, pre-registered)",
- "pooled_2_replicates": {
+ "pooled_3_replicates": {
   "R_3.84": {
-   "point": 0.07767026060537319,
-   "lo": 0.06080308822656662,
-   "hi": 0.09497972311255577,
+   "point": 0.07903487383898918,
+   "lo": 0.06365889834824985,
+   "hi": 0.09507472553046278,
    "n": 192
   },
   "R_10.24": {
-   "point": 0.24365238337243986,
-   "lo": 0.21762573406109975,
-   "hi": 0.26929023852687045,
+   "point": 0.24446584800251814,
+   "lo": 0.2205655009950836,
+   "hi": 0.26881208294455267,
    "n": 192
   },
   "J": {
-   "point": 0.16598212276706667,
-   "lo": 0.14240255341907565,
-   "hi": 0.18950048230832786,
+   "point": 0.16543097416352895,
+   "lo": 0.14412955169813763,
+   "hi": 0.18613398373258355,
    "n": 192
   }
  },
  "new_replicates_only": {
   "R_3.84": {
-   "point": 0.07045260277178993,
-   "lo": 0.049420941758277576,
-   "hi": 0.09177909948884917,
+   "point": 0.07610835153900553,
+   "lo": 0.05895543501798481,
+   "hi": 0.0937090707039412,
    "n": 192
   },
   "R_10.24": {
-   "point": 0.24301566387778925,
-   "lo": 0.20953138865503812,
-   "hi": 0.2756140219189547,
+   "point": 0.24455422057023193,
+   "lo": 0.21796532255226944,
+   "hi": 0.2717021031680512,
    "n": 192
   },
   "J": {
-   "point": 0.1725630611059993,
-   "lo": 0.13751256593222932,
-   "hi": 0.2067682509500931,
+   "point": 0.1684458690312264,
+   "lo": 0.14303592410900215,
+   "hi": 0.1934904109438624,
    "n": 192
   }
  },
  "J_new_minus_J_r0": {
-  "point": 0.013161876677865317,
-  "lo": -0.029253764588975172,
-  "hi": 0.0544637362940193,
+  "point": 0.009044684603092415,
+  "lo": -0.024474820910381823,
+  "hi": 0.04222294247768633,
   "n": 192
  },
  "variability": {
   "pruned_A__3.84": {
-   "sd_within_prompt": 0.05701566143762305,
-   "sd_between_prompts_of_mean": 0.10687960392093275,
-   "sd_between_prompts_corrected": 0.09898412453373842
+   "sd_within_prompt": 0.05968812780258347,
+   "sd_between_prompts_of_mean": 0.10269129674739881,
+   "sd_between_prompts_corrected": 0.09673647137525988
   },
   "pruned_A__10.24": {
-   "sd_within_prompt": 0.05920830905829095,
-   "sd_between_prompts_of_mean": 0.11336765894111024,
-   "sd_between_prompts_corrected": 0.10535375723255837
+   "sd_within_prompt": 0.056168105734956876,
+   "sd_between_prompts_of_mean": 0.11280610696038237,
+   "sd_between_prompts_corrected": 0.10804443098531022
   },
   "recovered__3.84": {
-   "sd_within_prompt": 0.10231681716368099,
-   "sd_between_prompts_of_mean": 0.0979644469608792,
-   "sd_between_prompts_corrected": 0.06605049077105977
+   "sd_within_prompt": 0.10301160657417782,
+   "sd_between_prompts_of_mean": 0.08845116151707842,
+   "sd_between_prompts_corrected": 0.06547119680227759
   },
   "recovered__10.24": {
-   "sd_within_prompt": 0.1733386321598015,
-   "sd_between_prompts_of_mean": 0.13449908810328606,
-   "sd_between_prompts_corrected": 0.05537927411134979
+   "sd_within_prompt": 0.1668692339672151,
+   "sd_between_prompts_of_mean": 0.12121028791824424,
+   "sd_between_prompts_corrected": 0.0735537455354152
   },
-  "J_per_prompt_sd_within_seed_replicates": 0.16346326448331394
+  "J_per_prompt_sd_within_seed_replicates": 0.1805659822333395
  },
  "r0_J_r0": {
   "point": 0.159401184428134,
@@ -272,7 +343,8 @@
  "J_by_seed_signs": {
   "point": [
    0.159401184428134,
-   0.1725630611059993
+   0.1725630575165269,
+   0.16432868054592595
   ],
   "all_lo95_gt_0": true,
   "any_seed_contradicts_sign": false
