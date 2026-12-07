@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-07 07:55Z (04:55 Montevideo).
+Updated: 2026-12-07 08:55Z (05:55 Montevideo).
 
 ## Read first
 
@@ -65,6 +65,9 @@ same remote, same job ref `8ac8d67`, setup and cmd; `REBUTTAL_BACKEND=gpuq-perso
 * 07:55Z: e2r2 done (32/32); score-E2 #2 on `aldm7536-score-E2-direct-2.a1`, gate PASS route 1; **E2 three-replicate result
   in** (robust, J̄ 0.165 [0.144, 0.186]). E2 is complete. Optional left: e1b (5 short shards of `recovered2_raw`) → full score-E1
   on a new host → J_raw2 (secondary). Rebuttal: reviewer-by-reviewer part waits for the reviews and the length limit.
+* 08:55Z: e1b done (16/16) and full score-E1 on `aldm7536-score-E1-direct-1.a1`, gate PASS route 1. **All E1 and E2 runs are
+  complete; no job is running and no Colab session is open** (balance 74.83). Left: the reviewer-by-reviewer rebuttal (needs the
+  reviews and the length limit) and Gabriel's wording of the dropout disclosure.
 
 ## 2026-12-06 20:4xZ: running under Amendment 3 (frozen, sidecar `e40ac50e…`)
 

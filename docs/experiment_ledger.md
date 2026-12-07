@@ -2847,3 +2847,12 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Cancelled on gpuq-personal (our own jobs): the stalled `e1b-colab-2` and its `score-E1-colab-6`.
   * Launched direct: `aldm7536-e1b-direct-1` (Colab Pro T4 high-RAM, `41543a8`, the same ref as the existing shards; it skips stored shards), then `aldm7536-score-E1-direct-1` (Colab CPU, `--set E1`, new host) for J_raw2 and O_R.
   * The primary E1 result (from e1a) stands as reported and does not depend on this.
+* 2026-12-07 (08:55Z, MVD 05:55) | REBUTTAL-7536-E1-RESULT full set (e1a + e1b) | `aldm7536-e1b-direct-1` (Colab Pro T4 high-RAM, `41543a8`) generated the 5 missing short shards of `recovered2_raw`, ending 08:20Z with outcome `done`: `STAGE e1b COMPLETE: 16 shards, 11 already stored`.
+  * All 16 shards: `41543a8` clean, Tesla T4, torch 1.13.1+cu117, U-Net hash `ef354629…` unchanged. Caption-less clips: 3.84 s 17/192, 10.24 s 22/192.
+  * Scoring: `aldm7536-score-E1-direct-1.a1`, a new Colab CPU host with the frozen env, scored the full E1 set on one host. **Scorer gate PASS** by route 1: max |Δ| 5.0e-7 to 7.2e-7.
+  * Verdict: `--verdict E1 --host aldm7536-score-E1-direct-1.a1`, file `configs/research/rebuttal_7536_e1_result.json`. The e1a-only file is kept as `rebuttal_7536_e1_result_e1a_only.json`.
+  * Primary unchanged to 4 decimals: J_rawP = 0.1619 [0.1332, 0.1890], ΔJ = +0.0025 [−0.0041, 0.0092], with the same offsets and ρ.
+  * **Secondary J_raw2 = 0.1669 [0.1399, 0.1937]** (positive). R_raw2(3.84) = 0.0568 [0.0392, 0.0747]; R_raw2(10.24) = 0.2237 [0.1960, 0.2509].
+  * O_R = recovered2_raw − recovered2: at 3.84 s **−0.0255 [−0.0380, −0.0135] (negative)**; at 10.24 s −0.0205 [−0.0478, 0.0071] (unresolved); duration difference +0.0050 [−0.0237, 0.0347] (unresolved).
+  * Results file and draft updated. New clips analysed in total: 2 304, of which 227 caption-less (9.9 %).
+  * Colab Pro balance 74.83 units at 08:5xZ, from 83.61 at 03:19Z: 8.78 units for e2r1, e2r2, e1b and three scoring jobs. No session is left.

@@ -1,6 +1,6 @@
 # ICASSP 2027 #7536 — rebuttal, first draft (for Arshdeep)
 
-Status: DRAFT in progress (2026-12-07 07:55Z: E1 and E2 (three replicates) filled). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
+Status: DRAFT in progress (2026-12-07 08:55Z: E1 (full, with J_raw2) and E2 (three replicates) filled). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
 verdicts exist; nothing here is a result until then. The reviewer-by-reviewer structure is added when the reviews are in hand.
 Length limit: {{to be confirmed}}.
 
@@ -24,7 +24,10 @@ per-prompt scores of the paper's clips to within 9e-7 (pre-registered tolerance 
   the whole interval lies inside our pre-registered smallest effect size of interest (±0.025). (We do not claim equivalence.)
 * The raw and EMA-reconstructed pruned baselines score alike at both durations (offsets +0.003 and +0.000; all 95 % intervals within
   ±0.01), and the dense-gap recovery ratio is unchanged (0.43 vs 0.44 at 3.84 s; 0.82 vs 0.82 at 10.24 s).
-* {{Secondary, if e1b is in: both released files in their raw convention, J_raw2 = …}}
+* Secondary: we also loaded the released recovered checkpoint with its raw weights, so both released files are in their raw
+  convention. The interaction is then J_raw2 = 0.167 (0.140, 0.194). With raw weights the recovered model scores somewhat lower
+  at 3.84 s than with the EMA weights used in the paper: −0.026 (−0.038, −0.014). At 10.24 s the difference is unresolved:
+  −0.021 (−0.048, 0.007). The interaction holds in both conventions.
 
 ## Response to the single-sample concern (E2)
 
@@ -52,8 +55,8 @@ While re-running the generation we found that AudioLDM's CLAP conditioner keeps 
 our pipeline: each clip has an independent 10 % chance of being generated with the empty-text embedding instead of its caption.
 This applied identically to every system and condition in the paper (same procedure, same rate), and the new runs keep it so
 that new clips are generated exactly as the clips they are compared with. It attenuates absolute CLAP levels and adds noise to
-paired differences; it does not favour any system. The new runs record the decision for every clip: 188 of the 1,920 new
-clips analysed here (9.8 %) were generated without their caption. {{Gabriel to decide wording, and whether to add a dropout-free sensitivity in the camera-ready.}}
+paired differences; it does not favour any system. The new runs record the decision for every clip: 227 of the 2,304 new
+clips analysed here (9.9 %) were generated without their caption. {{Gabriel to decide wording, and whether to add a dropout-free sensitivity in the camera-ready.}}
 
 ---
 

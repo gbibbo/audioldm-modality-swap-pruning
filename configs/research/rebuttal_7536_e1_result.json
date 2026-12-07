@@ -14,7 +14,7 @@
  },
  "scorer_validation": {
   "status": "PASS",
-  "host": "aldm7536-score-E1-colab-5.a1",
+  "host": "aldm7536-score-E1-direct-1.a1",
   "rule": "route 1 (frozen clips, per prompt, max |diff| <= 1e-5, both durations) OR route 2 (regenerated r0 pruned2_A + recovered2, 4 group means, |diff| <= 1e-4 vs xsev_result.json)",
   "route1_frozen_clips": {
    "state": "PASS",
@@ -23,19 +23,19 @@
     {
      "cell": "frozen__pruned2_A__ac_short__r0",
      "n": 192,
-     "max_abs_diff": 5.21540641784668e-07,
+     "max_abs_diff": 5.029141902923584e-07,
      "pass": true
     },
     {
      "cell": "frozen__pruned2_A__ac_native__r0",
      "n": 192,
-     "max_abs_diff": 8.791685104370117e-07,
+     "max_abs_diff": 6.258487701416016e-07,
      "pass": true
     },
     {
      "cell": "frozen__recovered2__ac_short__r0",
      "n": 192,
-     "max_abs_diff": 7.152557373046875e-07,
+     "max_abs_diff": 6.705522537231445e-07,
      "pass": true
     },
     {
@@ -82,7 +82,7 @@
    }
   }
  },
- "scoring_host": "aldm7536-score-E1-colab-5.a1",
+ "scoring_host": "aldm7536-score-E1-direct-1.a1",
  "protocol": "docs/rebuttal_7536_e1_raw_baseline.md",
  "score_provenance": {
   "pruned2_raw__ac_short__r0": {
@@ -93,9 +93,9 @@
     "numpy": "1.26.4",
     "torch_threads": 1
    },
-   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
-   "job": "aldm7536-score-E1-colab-5",
-   "code": "41543a82fd7f393a247e9cabc3746f14d71bc1aa",
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E1-direct-1",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
    "wav_digest": "5f0935fc36d7f0047fd6d9fa9153576f4e7b1ad82b363bed390760d79d017019"
   },
   "pruned2_raw__ac_native__r0": {
@@ -106,22 +106,50 @@
     "numpy": "1.26.4",
     "torch_threads": 1
    },
-   "host": "Intel(R) Xeon(R) CPU @ 2.20GHz",
-   "job": "aldm7536-score-E1-colab-5",
-   "code": "41543a82fd7f393a247e9cabc3746f14d71bc1aa",
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E1-direct-1",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
    "wav_digest": "5d9deeec09fa52ceda4a9329cd7e6c6a48b0016696b133f7f1d55ed20aa3272d"
+  },
+  "recovered2_raw__ac_short__r0": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E1-direct-1",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "fb63b0b3d96feb6751fe9374bccc037884ee2a57d5be71d133fe2a8c57d91d4f"
+  },
+  "recovered2_raw__ac_native__r0": {
+   "env": {
+    "torch": "2.2.2+cpu",
+    "transformers": "4.30.2",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "torch_threads": 1
+   },
+   "host": "AMD EPYC 7B12",
+   "job": "aldm7536-score-E1-direct-1",
+   "code": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+   "wav_digest": "8c7a14a73ee4af84e9693b0ed413206182deda453d0503b995b0f191a85d9d9b"
   }
  },
  "levels": {
   "3.84": {
-   "pruned_raw": 0.017262483129646473,
+   "pruned_raw": 0.017262475538397364,
+   "recovered_raw": 0.07401865435773895,
    "recovered_ema": 0.09952505419884498,
    "pruned_A_ema": 0.014637135759888528,
    "pruned_B_ema": 0.013580025067009652,
    "dense_ema": 0.20678750597774828
   },
   "10.24": {
-   "pruned_raw": 0.05496066657603175,
+   "pruned_raw": 0.054960657049377915,
+   "recovered_raw": 0.2786217953641123,
    "recovered_ema": 0.2991648926981725,
    "pruned_A_ema": 0.054875789831082024,
    "pruned_B_ema": 0.05176580177309612,
@@ -131,16 +159,32 @@
  "R": {
   "R_emaRec_vs_rawPruned": {
    "3.84": {
-    "point": 0.0822625710691985,
-    "lo": 0.06374936988171005,
-    "hi": 0.10181501048136851,
+    "point": 0.08226257866044762,
+    "lo": 0.06374937539682529,
+    "hi": 0.10181502022005588,
     "n": 192,
     "label": "POSITIVE (95% CI > 0)"
    },
    "10.24": {
-    "point": 0.24420422612214074,
-    "lo": 0.21524887714203944,
-    "hi": 0.2726546895150022,
+    "point": 0.24420423564879457,
+    "lo": 0.21524888147911647,
+    "hi": 0.2726546950908111,
+    "n": 192,
+    "label": "POSITIVE (95% CI > 0)"
+   }
+  },
+  "R_rawRec_vs_rawPruned": {
+   "3.84": {
+    "point": 0.056756178819341585,
+    "lo": 0.039158001837313355,
+    "hi": 0.074664405772819,
+    "n": 192,
+    "label": "POSITIVE (95% CI > 0)"
+   },
+   "10.24": {
+    "point": 0.22366113831473436,
+    "lo": 0.19596244874701368,
+    "hi": 0.25093848798424,
     "n": 192,
     "label": "POSITIVE (95% CI > 0)"
    }
@@ -180,9 +224,16 @@
  },
  "J": {
   "R_emaRec_vs_rawPruned": {
-   "point": 0.16194165505294222,
-   "lo": 0.13315385254172724,
-   "hi": 0.18901969203870975,
+   "point": 0.16194165698834695,
+   "lo": 0.13315384522829843,
+   "hi": 0.18901969153406145,
+   "n": 192,
+   "label": "POSITIVE (95% CI > 0)"
+  },
+  "R_rawRec_vs_rawPruned": {
+   "point": 0.16690495949539277,
+   "lo": 0.13985175097902053,
+   "hi": 0.1937399411114408,
    "n": 192,
    "label": "POSITIVE (95% CI > 0)"
   },
@@ -204,48 +255,71 @@
  "offsets": {
   "rawPruned_minus_prunedA": {
    "3.84": {
-    "point": 0.0026253473697579466,
-    "lo": -0.002365589751085887,
-    "hi": 0.0076294658529756495,
+    "point": 0.002625339778508836,
+    "lo": -0.0023655893779505276,
+    "hi": 0.007629454627688875,
     "n": 192,
     "label": "WITHIN +-SESOI"
    },
    "10.24": {
-    "point": 8.487674494972453e-05,
-    "lo": -0.005391682041651317,
-    "hi": 0.005708203019275966,
+    "point": 8.486721829588835e-05,
+    "lo": -0.005391693614061902,
+    "hi": 0.005708201401588057,
     "n": 192,
     "label": "WITHIN +-SESOI"
    },
    "delta_10.24_minus_3.84": {
-    "point": -0.002540470624808222,
-    "lo": -0.009191849009160554,
-    "hi": 0.004138482194563645,
+    "point": -0.0025404725602129474,
+    "lo": -0.009191848895655616,
+    "hi": 0.004138477903082579,
     "n": 192,
     "label": "WITHIN +-SESOI"
    }
   },
   "rawPruned_minus_prunedB": {
    "3.84": {
-    "point": 0.003682458062636821,
-    "lo": -0.0018352157650345664,
-    "hi": 0.009592959428664463,
+    "point": 0.0036824504713877104,
+    "lo": -0.0018352284250189163,
+    "hi": 0.009592954220352104,
     "n": 192,
     "label": "WITHIN +-SESOI"
    },
    "10.24": {
-    "point": 0.0031948648029356264,
-    "lo": -0.0025302474060784636,
-    "hi": 0.008859156801615123,
+    "point": 0.0031948552762817903,
+    "lo": -0.0025302565049059923,
+    "hi": 0.008859144584312159,
     "n": 192,
     "label": "WITHIN +-SESOI"
    },
    "delta_10.24_minus_3.84": {
-    "point": -0.0004875932597011949,
-    "lo": -0.00805342198600556,
-    "hi": 0.006883978509540607,
+    "point": -0.00048759519510592025,
+    "lo": -0.008053423883393406,
+    "hi": 0.006883971621330902,
     "n": 192,
     "label": "WITHIN +-SESOI"
+   }
+  },
+  "rawRec_minus_emaRec": {
+   "3.84": {
+    "point": -0.02550639984110603,
+    "lo": -0.03801818707300603,
+    "hi": -0.013473852589413585,
+    "n": 192,
+    "label": "NEGATIVE (95% CI < 0)"
+   },
+   "10.24": {
+    "point": -0.020543097334060196,
+    "lo": -0.04783794573158957,
+    "hi": 0.007070289841673594,
+    "n": 192,
+    "label": "UNRESOLVED (no equivalence claim)"
+   },
+   "delta_10.24_minus_3.84": {
+    "point": 0.004963302507045834,
+    "lo": -0.023701472329776152,
+    "hi": 0.034713702354686876,
+    "n": 192,
+    "label": "UNRESOLVED (no equivalence claim)"
    }
   }
  },
@@ -259,9 +333,9 @@
     "note": "ratio of means, dense gap may be small; read with the absolute scores"
    },
    "rawPruned_emaRec": {
-    "point": 0.434045963076492,
-    "lo": 0.350204287909549,
-    "hi": 0.5226308262430908,
+    "point": 0.4340459857452555,
+    "lo": 0.35020432633897886,
+    "hi": 0.5226308420033164,
     "n": 192,
     "note": "ratio of means, dense gap may be small; read with the absolute scores"
    }
@@ -275,9 +349,9 @@
     "note": "ratio of means, dense gap may be small; read with the absolute scores"
    },
    "rawPruned_emaRec": {
-    "point": 0.8170488361185788,
-    "lo": 0.7210715845332367,
-    "hi": 0.9237655324499304,
+    "point": 0.8170488419499459,
+    "lo": 0.7210715952455247,
+    "hi": 0.923765532943316,
     "n": 192,
     "note": "ratio of means, dense gap may be small; read with the absolute scores"
    }
@@ -285,9 +359,9 @@
  },
  "vs_original": {
   "J_rawPrunedBaseline_minus_J_original": {
-   "point": 0.002540470624808222,
-   "lo": -0.004138482194563645,
-   "hi": 0.009191849009160553,
+   "point": 0.0025404725602129474,
+   "lo": -0.004138477903082579,
+   "hi": 0.009191848895655615,
    "n": 192,
    "label": "WITHIN +-SESOI"
   }

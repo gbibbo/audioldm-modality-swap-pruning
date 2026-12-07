@@ -1,6 +1,6 @@
 # REBUTTAL-7536 — results (living file until E2 is complete)
 
-Updated 2026-12-07 07:55Z (E2 three-replicate result; supersedes the two-replicate one). Protocols: `docs/rebuttal_7536_e1_raw_baseline.md`, `docs/rebuttal_7536_e2_seed_robustness.md`,
+Updated 2026-12-07 08:55Z (E1 full set with e1b; E2 three replicates). Protocols: `docs/rebuttal_7536_e1_raw_baseline.md`, `docs/rebuttal_7536_e2_seed_robustness.md`,
 analysis addendum, Amendments 1–3 (all frozen, sidecars verified). Every number below is a supplementary rebuttal check; it
 cannot change any frozen result.
 
@@ -28,11 +28,20 @@ cannot change any frozen result.
 
 Files: `configs/research/rebuttal_7536_scorer_validation__<host>.json`.
 
-## E1 — released raw-weight 83 % pruned baseline (from e1a; e1b pending)
+## E1 — released raw-weight 83 % pruned baseline (full set: e1a + e1b)
 
 New cell: `pruned2_raw` (released `l1_audioldm-m-full_p1_dp1.ckpt`, raw weights, 688 tensors, hash-checked in memory before
 and after every shard), 192 prompts × 2 durations, job `aldm7536-e1a-colab-3` (Colab Pro T4). Caption-less clips (traced):
-3.84 s 18/192, 10.24 s 23/192. Result file `configs/research/rebuttal_7536_e1_result.json`.
+3.84 s 18/192, 10.24 s 23/192.
+Second new cell: `recovered2_raw` (released `l1_p1_dp1_finetuned_global_step_999999.ckpt`, raw weights, U-Net hash `ef354629…`
+unchanged in every shard), at `41543a8`: 11 shards from `aldm7536-e1b-colab-2` (stopped when the Pi went down) and the 5
+missing short shards from `aldm7536-e1b-direct-1` (Colab Pro T4 high-RAM, 2026-12-07). Caption-less clips (traced): 3.84 s
+17/192, 10.24 s 22/192.
+
+Scoring host for the full E1 set: `aldm7536-score-E1-direct-1.a1` (Colab CPU, frozen env). It scored all cells on one host,
+with scorer gate PASS by route 1 (max |Δ| 5.0e-7, 6.3e-7, 6.7e-7, 7.2e-7). Result file
+`configs/research/rebuttal_7536_e1_result.json`. The e1a-only result (host `aldm7536-score-E1-colab-5.a1`) is kept as
+`rebuttal_7536_e1_result_e1a_only.json`. Every primary number below is the same on both hosts to the digits shown.
 
 | estimand | point | 95 % CI | n | reading (E1 §5) |
 |---|---|---|---|---|
@@ -48,11 +57,17 @@ and after every shard), 192 prompts × 2 durations, job `aldm7536-e1a-colab-3` (
 | O_P^B duration difference | −0.0005 | [−0.0081, 0.0069] | 192 | unresolved; within SESOI |
 | ρ(3.84), P = pruned2_raw | 0.434 | [0.350, 0.523] | 192 | descriptive (paper's P: 0.442 [0.358, 0.530]) |
 | ρ(10.24), P = pruned2_raw | 0.817 | [0.721, 0.924] | 192 | descriptive (paper's P: 0.817 [0.721, 0.924]) |
+| J_raw2 (secondary) = R_raw2(10.24) − R_raw2(3.84), both released files raw | 0.1669 | [0.1399, 0.1937] | 192 | positive; secondary, does not replace J_rawP |
+| R_raw2(3.84) = recovered2_raw − pruned2_raw | 0.0568 | [0.0392, 0.0747] | 192 | positive |
+| R_raw2(10.24) | 0.2237 | [0.1960, 0.2509] | 192 | positive |
+| O_R(3.84) = recovered2_raw − recovered2 | −0.0255 | [−0.0380, −0.0135] | 192 | negative (raw recovered weights score lower than EMA at 3.84 s) |
+| O_R(10.24) | −0.0205 | [−0.0478, 0.0071] | 192 | unresolved |
+| O_R duration difference | +0.0050 | [−0.0237, 0.0347] | 192 | unresolved |
 
 Reference, recomputed on the same bootstrap: J_A (paper's EMA-reconstructed P) = 0.1594 [0.1302, 0.1867]; J against
 pruned2_B = 0.1615 [0.1323, 0.1890].
 
-Pending: e1b (`recovered2_raw`) → J_raw2 (secondary) and O_R; then the full E1 set on one scoring host.
+E1 is complete.
 
 ## E2 — generation-seed robustness: three replicates (primary, E2 §3)
 

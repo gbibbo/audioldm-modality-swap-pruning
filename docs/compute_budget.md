@@ -866,3 +866,4 @@ Colab GPU jobs on gpuq-personal also draw from the Pro balance now (standard sha
 project's `traktor-zve-8` and our `aldm7536-probe-cond-colab-1` (22 min). Measured smoke speed (ledger REBUTTAL-7536-SMOKE-COLAB2-FAIL):
 6.2 s/clip at 3.84 s, 9.0 s/clip at 10.24 s; the ≈ 3 450-clip chain is ≈ 7 T4-hours plus about 20 min setup per job, ≈ 10 to 14
 units. `aldm7536-probe-drop-colab-1` (diagnostic) adds ≈ 0.5 units.
+* 2026-12-07 | REBUTTAL-7536 Colab Pro (gpuq-personal account, driven directly while the Pi was offline) | balance 83.61 units at 03:19Z, 74.83 at 08:5xZ: **8.78 units**. Measured: e2r1 768 clips on one T4 high-RAM in 1 h 47 min; e2r2 768 clips in 1 h 51 min; e1b 5 short shards (120 clips) plus setup in about 25 min. Each E2/E1 scoring (8 to 12 cells × 192 clips, Colab CPU) took 25–27 min.

@@ -1,0 +1,70 @@
+{
+ "status": "PASS",
+ "host": "aldm7536-score-E1-direct-1.a1",
+ "rule": "route 1 (frozen clips, per prompt, max |diff| <= 1e-5, both durations) OR route 2 (regenerated r0 pruned2_A + recovered2, 4 group means, |diff| <= 1e-4 vs xsev_result.json)",
+ "route1_frozen_clips": {
+  "state": "PASS",
+  "frozen_out_delivered_and_sha256_matches": true,
+  "cells": [
+   {
+    "cell": "frozen__pruned2_A__ac_short__r0",
+    "n": 192,
+    "max_abs_diff": 5.029141902923584e-07,
+    "pass": true
+   },
+   {
+    "cell": "frozen__pruned2_A__ac_native__r0",
+    "n": 192,
+    "max_abs_diff": 6.258487701416016e-07,
+    "pass": true
+   },
+   {
+    "cell": "frozen__recovered2__ac_short__r0",
+    "n": 192,
+    "max_abs_diff": 6.705522537231445e-07,
+    "pass": true
+   },
+   {
+    "cell": "frozen__recovered2__ac_native__r0",
+    "n": 192,
+    "max_abs_diff": 7.152557373046875e-07,
+    "pass": true
+   }
+  ]
+ },
+ "route2_e0_group_means": {
+  "state": "INCOMPLETE",
+  "cells": []
+ },
+ "dense_secondary_not_gating": [],
+ "scorer_env_by_cell": {
+  "frozen__pruned2_A__ac_short__r0": {
+   "torch": "2.2.2+cpu",
+   "transformers": "4.30.2",
+   "librosa": "0.11.0",
+   "numpy": "1.26.4",
+   "torch_threads": 1
+  },
+  "frozen__pruned2_A__ac_native__r0": {
+   "torch": "2.2.2+cpu",
+   "transformers": "4.30.2",
+   "librosa": "0.11.0",
+   "numpy": "1.26.4",
+   "torch_threads": 1
+  },
+  "frozen__recovered2__ac_short__r0": {
+   "torch": "2.2.2+cpu",
+   "transformers": "4.30.2",
+   "librosa": "0.11.0",
+   "numpy": "1.26.4",
+   "torch_threads": 1
+  },
+  "frozen__recovered2__ac_native__r0": {
+   "torch": "2.2.2+cpu",
+   "transformers": "4.30.2",
+   "librosa": "0.11.0",
+   "numpy": "1.26.4",
+   "torch_threads": 1
+  }
+ }
+}
