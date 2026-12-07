@@ -1,6 +1,6 @@
 # ICASSP 2027 #7536 — rebuttal, first draft (for Arshdeep)
 
-Status: DRAFT in progress (2026-12-06). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
+Status: DRAFT in progress (2026-12-07 05:55Z: E1 and E2 (r0, r1) filled; e2r2 running). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
 verdicts exist; nothing here is a result until then. The reviewer-by-reviewer structure is added when the reviews are in hand.
 Length limit: {{to be confirmed}}.
 
@@ -30,14 +30,23 @@ per-prompt scores of the paper's clips to within 9e-7 (pre-registered tolerance 
 
 *Concern:* one generated sample per prompt and condition leaves variation across diffusion seeds unresolved.
 
-*New evidence (pre-registered):* two further replicates (r1, r2) of the pruned (P) and recovered models at 83 %, on the same
-192 prompts and both durations, changing only the generation randomness (initial noise and the conditioner's stochastic
-caption dropout, see the note below).
+*New evidence (pre-registered):* we drew a new replicate (r1) of the pruned (P) and recovered models at 83 %, with the same
+192 prompts and both durations. Only the generation randomness changed: the initial noise, and the conditioner's stochastic
+caption dropout (see the note below). The submitted clips are replicate r0. The new clips were scored by the frozen CLAP scorer
+on a host that reproduces the paper's per-prompt scores to within 9e-7 (tolerance 1e-5).
+{{If e2r2 finishes before submission, the three-replicate numbers replace these, whatever they show; the pre-registered rule
+is to report (r0, r1) only if r2 does not finish.}}
 
-* Per replicate: J_r0 = 0.159 (0.131, 0.187), J_r1 = {{…}}, J_r2 = {{…}}. Pooled over replicates: J̄ = {{…}} ({{lo}}, {{hi}}).
-  {{Reading: robust to generation seed (lo95(J̄) > 0 and every J_r > 0) / seed-sensitive}}.
-* The submitted draw vs the new draws: J(r1, r2) − J_r0 = {{…}} ({{lo}}, {{hi}}). {{Reading}}.
-* Within-prompt seed SD {{…}} vs between-prompt SD {{…}} (descriptive).
+* Per replicate: J_r0 = 0.159 (95 % CI 0.131, 0.187) and J_r1 = 0.173 (0.138, 0.207). Pooled over the two replicates,
+  J̄ = 0.166 (0.142, 0.190), n = 192 prompts. Under our pre-registered criterion (lower 95 % bound of J̄ > 0 and every J_r > 0),
+  the duration interaction is robust to the generation seed.
+* The recovery gain is positive at both durations in both draws. Pooled: R(3.84 s) = 0.078 (0.061, 0.095) and
+  R(10.24 s) = 0.244 (0.218, 0.269).
+* New draw against the submitted draw: J_r1 − J_r0 = +0.013 (−0.029, 0.055). No difference was detected, so the submitted
+  number is not an unusually favourable draw. (We do not claim equivalence.)
+* Across seeds, the recovered model's per-clip CLAP score varies more within a prompt than across prompts (descriptive; SD
+  0.10–0.17 vs 0.055–0.066). This is why every comparison in the paper is paired by prompt and bootstrapped over prompts; with that
+  design the interval for J stays well clear of zero.
 
 ## Disclosure: stochastic caption dropout at generation
 
@@ -45,8 +54,8 @@ While re-running the generation we found that AudioLDM's CLAP conditioner keeps 
 our pipeline: each clip has an independent 10 % chance of being generated with the empty-text embedding instead of its caption.
 This applied identically to every system and condition in the paper (same procedure, same rate), and the new runs keep it so
 that new clips are generated exactly as the clips they are compared with. It attenuates absolute CLAP levels and adds noise to
-paired differences; it does not favour any system. The new runs record the decision for every clip ({{n}} of {{N}} new clips
-caption-less). {{Gabriel to decide wording, and whether to add a dropout-free sensitivity in the camera-ready.}}
+paired differences; it does not favour any system. The new runs record the decision for every clip: 122 of the 1,152 new
+clips analysed here (10.6 %) were generated without their caption. {{Gabriel to decide wording, and whether to add a dropout-free sensitivity in the camera-ready.}}
 
 ---
 

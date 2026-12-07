@@ -2816,3 +2816,14 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Shard provenance: `git_dirty` False, torch 1.13.1+cu117, cuda 11.7, peak VRAM 4.16 GB, queue `gpuq-personal/colab-direct`. U-Net sha256 is identical before and after each shard.
   * Every clip has exactly one dropout call. Traced caption-less clips (p = 0.1): `pruned2_A` 3.84 s 19/192, 10.24 s 18/192; `recovered2` 3.84 s 20/192, 10.24 s 24/192; 81/768 in total.
   * Next, already running: `aldm7536-score-E2-direct-1` (Colab CPU, frozen scorer env), and e2r2 on two retry loops (forward `e2r2-direct-1`, reverse `e2r2-direct-2`).
+* 2026-12-07 (05:50Z, MVD 02:50) | REBUTTAL-7536-E2-RESULT (r0, r1) | e2r2 had not finished, so this is the pre-registered two-replicate analysis (E2 §4). e2r2 got a machine at about 05:27Z and is running. If it completes, the three-replicate analysis is scored on a new host and replaces this result, whatever it shows.
+  * Scoring: `aldm7536-score-E2-direct-1.a1` (Colab CPU, frozen env torch 2.2.2+cpu, transformers 4.30.2, librosa 0.11.0, numpy 1.26.4, 1 thread), 05:16–05:42Z, 8 cells on one host.
+  * **Scorer gate PASS** by route 1: max |Δ| 5.2e-7, 8.8e-7, 7.2e-7, 7.2e-7 on the 4 frozen r0 cells.
+  * Verdict: `rebuttal_verdict.py --verdict E2 --host aldm7536-score-E2-direct-1.a1`, file `configs/research/rebuttal_7536_e2_result.json`.
+  * J_r0 = 0.1594 [0.1313, 0.1875]; J_r1 = 0.1726 [0.1375, 0.2068].
+  * **J̄ (r0, r1) = 0.1660 [0.1424, 0.1895], n = 192. Reading: robust to generation seed** (lo95 > 0 and every J_r > 0).
+  * Pooled R̄(3.84) = 0.0777 [0.0608, 0.0950] and R̄(10.24) = 0.2437 [0.2176, 0.2693].
+  * J_r1 − J_r0 = +0.0132 [−0.0293, 0.0545]: no difference detected. The CI is not inside ±0.025, so no equivalence claim.
+  * Variance components (descriptive): within-prompt / corrected between-prompt SD is 0.057/0.099 and 0.059/0.105 for P, and 0.102/0.066 and 0.173/0.055 for R; the per-prompt J within-seed SD is 0.163. All include the CLAP text dropout.
+  * Results table and rebuttal draft updated.
+  * Side note: C: is at 160 MB free (05:45Z). Neither the WSL vhdx (unchanged) nor this work's artifacts (< 10 MB) caused the drop since 00:5x MVD. Nothing deleted.

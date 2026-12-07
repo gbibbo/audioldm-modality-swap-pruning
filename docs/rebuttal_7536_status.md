@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-07 03:25Z (00:25 Montevideo).
+Updated: 2026-12-07 05:50Z (02:50 Montevideo).
 
 ## Read first
 
@@ -58,6 +58,10 @@ same remote, same job ref `8ac8d67`, setup and cmd; `REBUTTAL_BACKEND=gpuq-perso
 * Next: `aldm7536-score-E2-direct-1` (CPU, `rebuttal_setup_metrics_env.sh`, `rebuttal_score_job.py --set E2`) → verdict E2 (r0, r1);
   then e2r2 on two sessions + re-score on a new host; e1b's 5 short shards if a session is free.
 * Colab balance 83.61 units at 03:19Z.
+* 05:50Z: e2r1 done (32/32); score-E2 done on `aldm7536-score-E2-direct-1.a1`, gate PASS route 1; **E2 (r0, r1) result in** (robust,
+  J̄ 0.166 [0.142, 0.190]). e2r2 running on `e2r2-direct-1` (forward, machine since ~05:27Z); `e2r2-direct-2` (reverse) retrying.
+  When e2r2 is 32/32: score on a NEW host (`--set E2`, job `aldm7536-score-E2-direct-2`), then `--verdict E2 --host <that host>`
+  (3 replicates, replaces the 2-replicate result).
 
 ## 2026-12-06 20:4xZ: running under Amendment 3 (frozen, sidecar `e40ac50e…`)
 
