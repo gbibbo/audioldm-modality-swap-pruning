@@ -2802,5 +2802,5 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * The queued colab E2 jobs on gpuq-personal are cancelled when the direct runs start, so a returning Pi does not duplicate them.
   * 03:19Z: Gabriel signed in; balance 83.61 units. Attempt 1 of `aldm7536-e2r1-direct-1` (reverse) and `aldm7536-e2r1-direct-2` (forward), both at `8ac8d67`, ended at `colab new`. Colab answered `503 Service Unavailable` to the T4 high-RAM assignment (`shape=hm`), while a CPU session was assigned at once (probe, stopped). So no T4 high-RAM machine was free; this is the dispatcher's `no_gpu` case. (Entry time corrected from 03:40Z to 03:15Z.)
   * The standard-RAM T4 (12.7 GB) is not used: it killed `smoke-colab-1` with signal 9. Other GPU types are not used either, because T4 is fixed by Amendment 3 §2.
-  * The launcher now keeps asking (`--wait-gpu-min`, `--retry-s 300`, like the dispatcher's no-GPU cooldown). Attempt 2 of both jobs started 03:4xZ with a 6 h wait.
+  * The launcher now keeps asking (`--wait-gpu-min`, `--retry-s 300`, like the dispatcher's no-GPU cooldown). Attempt 2 of both jobs started 03:2xZ with a 6 h wait.
   * The EAL dispatcher has also been silent since 01:29Z. Personal Kaggle is not used directly: its launcher kernel holds another project's queued job, and Kaggle still shows QUEUED (no T4).
