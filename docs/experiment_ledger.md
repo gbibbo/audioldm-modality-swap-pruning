@@ -2827,3 +2827,8 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Variance components (descriptive): within-prompt / corrected between-prompt SD is 0.057/0.099 and 0.059/0.105 for P, and 0.102/0.066 and 0.173/0.055 for R; the per-prompt J within-seed SD is 0.163. All include the CLAP text dropout.
   * Results table and rebuttal draft updated.
   * Side note: C: is at 160 MB free (05:45Z). Neither the WSL vhdx (unchanged) nor this work's artifacts (< 10 MB) caused the drop since 00:5x MVD. Nothing deleted.
+* 2026-12-07 (07:25Z, MVD 04:25) | REBUTTAL-7536 e2r2 complete | `aldm7536-e2r2-direct-1` (Colab Pro, Tesla T4 high-RAM, `8ac8d67`) got a machine at about 05:27Z and ended 07:20Z with outcome `done`: `STAGE e2r2 COMPLETE: 32 shards, 0 already stored`.
+  * The reverse loop `e2r2-direct-2` never got a machine. It was stopped while idle at 07:19Z, with no session left.
+  * The four r2 cells are complete. Each manifest has prompt indices 0..191, a clean `8ac8d67`, torch 1.13.1+cu117 and a Tesla T4. The U-Net hash is unchanged in every shard, and each clip has one dropout call.
+  * Traced caption-less clips: `pruned2_A` 3.84 s 17/192, 10.24 s 18/192; `recovered2` 3.84 s 20/192, 10.24 s 11/192; 66/768 in total.
+  * Three-replicate scoring `aldm7536-score-E2-direct-2` started 07:19Z on a new Colab CPU host. Its verdict replaces the (r0, r1) result (E2 §4).
