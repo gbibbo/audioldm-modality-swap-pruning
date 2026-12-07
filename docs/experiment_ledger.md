@@ -2804,3 +2804,5 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * The standard-RAM T4 (12.7 GB) is not used: it killed `smoke-colab-1` with signal 9. Other GPU types are not used either, because T4 is fixed by Amendment 3 §2.
   * The launcher now keeps asking (`--wait-gpu-min`, `--retry-s 300`, like the dispatcher's no-GPU cooldown). Attempt 2 of both jobs started 03:2xZ with a 6 h wait.
   * The EAL dispatcher has also been silent since 01:29Z. Personal Kaggle is not used directly: its launcher kernel holds another project's queued job, and Kaggle still shows QUEUED (no T4).
+  * 03:25Z: `aldm7536-e2r1-direct-2` (forward) was assigned a T4 high-RAM machine. Setup verified the frozen env: 3.10.20, torch 1.13.1+cu117, transformers 4.30.2, Tesla T4. The job started at 03:27Z. `aldm7536-e2r1-direct-1` (reverse) keeps asking.
+  * Our queued Colab E2 jobs on gpuq-personal are cancelled, so a returning Pi does not duplicate them: `e2r1-colab-3`, `score-E2-colab-6`, `e2r2-colab-3`, `score-E2-colab-7`. The Kaggle personal and EAL chains stay queued; their shards are race-safe.
