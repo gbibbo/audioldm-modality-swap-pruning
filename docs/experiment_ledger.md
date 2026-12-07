@@ -2856,3 +2856,11 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * O_R = recovered2_raw − recovered2: at 3.84 s **−0.0255 [−0.0380, −0.0135] (negative)**; at 10.24 s −0.0205 [−0.0478, 0.0071] (unresolved); duration difference +0.0050 [−0.0237, 0.0347] (unresolved).
   * Results file and draft updated. New clips analysed in total: 2 304, of which 227 caption-less (9.9 %).
   * Colab Pro balance 74.83 units at 08:5xZ, from 83.61 at 03:19Z: 8.78 units for e2r1, e2r2, e1b and three scoring jobs. No session is left.
+* 2026-12-07 (09:2xZ, MVD 06:2x) | REBUTTAL-7536 response text drafted | Gabriel supplied the three reviews (6696, 752C, AAA3), the 400-word text-only limit, and his 2026-12-03 draft (359 words, with slots [E1] and [E2]).
+  * The response text in `docs/rebuttal_7536_draft.md` fills the slots with the pre-registered results:
+    * E1: J_rawP, ΔJ, gains against the released pruned U-Net, and J_raw2;
+    * E2: J per seed and pooled.
+  * Added: one pre-registration and caption-dropout disclosure sentence, required by Amendment 3 §1.8; its wording is Gabriel's decision.
+  * Removed: two sentences superseded by E1 and E2.
+  * Length: 396/400 words (whitespace count). Every number was checked against the committed result files.
+  * Before sending: Arshdeep's two factual checks, the co-authors' agreement on the ethics sentence, whether new results are admitted, and the dropout wording. The reviews themselves are not stored in the repository.

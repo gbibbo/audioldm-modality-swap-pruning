@@ -1,8 +1,8 @@
 # ICASSP 2027 #7536 — rebuttal, first draft (for Arshdeep)
 
-Status: DRAFT in progress (2026-12-07 08:55Z: E1 (full, with J_raw2) and E2 (three replicates) filled). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
+Status: DRAFT ready for co-author review (2026-12-07: E1 full, E2 three replicates, response text 396/400 words). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
 verdicts exist; nothing here is a result until then. The reviewer-by-reviewer structure is added when the reviews are in hand.
-Length limit: {{to be confirmed}}.
+Length limit: 400 words, text only (ICASSP 2027 author-response box).
 
 ---
 
@@ -60,6 +60,41 @@ clips analysed here (9.9 %) were generated without their caption. {{Gabriel to d
 
 ---
 
-## Reviewer-by-reviewer responses
+## Response text for the submission box (396 of 400 words, text only)
 
-{{Pending: reviews of #7536 and the length limit.}}
+Built from Gabriel's draft of 2026-12-03 (359 words with two slots). Changes:
+* The [E1] and [E2] slots are filled with the pre-registered results above.
+* Two sentences are removed to fit: the indirect baseline checks (J = 0.161 with EMA weights; dense raw vs EMA at most 0.02),
+  now superseded by the direct E1 result, and "our intervals reflect prompt and seed variation jointly", superseded by E2.
+* One sentence on pre-registration and the caption-dropout disclosure is added (Amendment 3 §1.8 requires the disclosure;
+  its wording is Gabriel's decision).
+* Trims: "explicitly" and "Finally," dropped.
+
+Checks before sending:
+* (a) Arshdeep: the 83 % file has no usable pruned EMA weights.
+* (b) Arshdeep: this is the only public pruned and recovered pair.
+* (c) Arshdeep and Mark: they are comfortable with the ethics-approval sentence.
+* (d) The rebuttal admits new results. If it does not, the E1 and E2 sentences become commitments to add them to Table 1.
+* (e) Gabriel's wording of the dropout sentence.
+
+```text
+Reviewer 752C
+
+Baseline. We rebuilt P from dense EMA weights because AudioLDM generates with EMA weights and the released pruned checkpoint lacks usable pruned EMA weights. We ran the released pruned U-Net with raw weights (same prompts, durations, noise). Gains against it are 0.082 (3.84 s) and 0.244 (10.24 s); J = 0.162 [0.133, 0.189] vs. 0.159 (difference +0.003 [-0.004, 0.009]). With both released checkpoints raw, J = 0.167 [0.140, 0.194].
+
+Duration response. We agree with your reading. Of J = 0.159, 0.107 [0.076, 0.137] is the part of the dense duration response that pruning removed and fine-tuning restored, while 0.053 [0.017, 0.089] goes beyond the dense response. This aligns with our pilot, where both fine-tunes gained mainly at 10.24 s, even the one trained only on 3.84 s clips. We will state this in the Discussion.
+
+Stability. Two more seeds give J = 0.173 and 0.164 (submitted: 0.159), each 95% interval excluding zero; pooled J = 0.165 [0.144, 0.186]. The 65% samples differ in prompts, eligibility rules and seeds, so we report their disagreement as a caution on effect size.
+
+Both checks were pre-registered (protocols in the repository). Rerunning generation revealed that AudioLDM's CLAP conditioner keeps its 10% caption dropout at inference, equally for all systems; we will disclose this.
+
+Reviewer 6696
+
+Trimming. Our crop control tests this directly. The first 3.84 s of a 10.24 s generation scores 0.191 for the recovered model vs. 0.100 for direct generation, with a gain over P of 0.172 [0.150, 0.194] vs. 0.085. Trimming improves alignment here at a higher generation cost, and we will report both. Our claim is about measurement. The gap closed spans 44% to 82% across durations and drops to 12% on hip-hop/rap prompts, which a single score at one duration would hide. We evaluate the public checkpoints of [3] rather than proposing a new model.
+
+Presentation. We will rename Reconstructions A and B and define them before use, rewrite Sec. 2.1, and add a schematic of the models and evaluation conditions.
+
+Reviewer AAA3
+
+Our claims are scoped to AudioLDM-M, the only public pruned and recovered pair we know of. We make no perceptual claims because a controlled listening test requires ethics approval we did not have. The abstract will label the pilot as such and frame its opposite-sign contrast as an observation at this budget, since it has only one run per condition.
+```
