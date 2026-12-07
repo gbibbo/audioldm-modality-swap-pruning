@@ -2811,3 +2811,8 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Chained on the end of `e2r1-direct-2`:
     * `aldm7536-score-E2-direct-1` (Colab CPU, frozen scorer env, `--set E2`), only if all 32 r1 shards are stored;
     * `aldm7536-e2r2-direct-2` (e2r2, reverse).
+* 2026-12-07 (05:16Z, MVD 02:16) | REBUTTAL-7536 e2r1 complete | `aldm7536-e2r1-direct-2` ran on Colab Pro, Tesla T4 high-RAM, at `8ac8d67`, from 03:27 to 05:14Z, outcome `done`: `STAGE e2r1 COMPLETE: 32 shards, 0 already stored`.
+  * The four r1 cells (`pruned2_A`, `recovered2` × `ac_short`, `ac_native`) are complete on the project remote. Each manifest has prompt indices 0..191.
+  * Shard provenance: `git_dirty` False, torch 1.13.1+cu117, cuda 11.7, peak VRAM 4.16 GB, queue `gpuq-personal/colab-direct`. U-Net sha256 is identical before and after each shard.
+  * Every clip has exactly one dropout call. Traced caption-less clips (p = 0.1): `pruned2_A` 3.84 s 19/192, 10.24 s 18/192; `recovered2` 3.84 s 20/192, 10.24 s 24/192; 81/768 in total.
+  * Next, already running: `aldm7536-score-E2-direct-1` (Colab CPU, frozen scorer env), and e2r2 on two retry loops (forward `e2r2-direct-1`, reverse `e2r2-direct-2`).
