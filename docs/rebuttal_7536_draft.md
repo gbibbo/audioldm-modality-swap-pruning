@@ -62,6 +62,8 @@ clips analysed here (9.9 %) were generated without their caption. {{Gabriel to d
 
 ## Response text for the submission box (v2, 395 of 400 words, text only)
 
+**Title:** *Why it matters, then what we will change: a reviewer-by-reviewer response led by motivation and ICASSP relevance.*
+
 v2 (2026-12-07) follows Arshdeep's advice from the meeting with Gabriel: motivation before numbers, ICASSP fit, revision and
 future-work commitments, and a text a fourth reviewer can read on its own. v1 (396 words, closer to Gabriel's 2026-12-03 draft)
 is in git history (commit f40c04e). Changes from v1:
@@ -106,6 +108,8 @@ In future work, we will extend the study to other models, such as AudioLDM 2 and
 
 ## Alternative response text (v3, written from scratch; optional, a source of ideas; 395 of 400 words)
 
+**Title:** *Evidence first: two pre-registered checks confirm the result, followed by a candid answer to each reviewer.*
+
 Written independently of v2 at Gabriel's request, giving Arshdeep's advice less weight. Structure:
 * the new evidence first, since it is what 752C asked for and what a fourth reviewer weighs most;
 * the dropout disclosure next to that evidence;
@@ -128,4 +132,32 @@ While rerunning, we found that AudioLDM's CLAP conditioner keeps its 10% trainin
 6696. We agree that trimming works: in our crop control, the first 3.84 s of a 10.24 s generation scores 0.191 vs. 0.100 for direct 3.84 s generation. We will give this as a practical recommendation, noting that it needs a 2.7 times longer latent, the cost pruning is meant to cut. Our claim is about measurement, not about which duration to request: the same checkpoints close 44% of the dense-pruned gap at 3.84 s, 82% at 10.24 s and 12% on hip-hop/rap prompts, so a recovery figure from one duration and one prompt set is not a property of the model. We evaluate the public checkpoints of [3] and do not propose a new model. We will rename Reconstructions A and B so they are not confused with Table 1's test configurations, define them before use, rewrite Sec. 2.1, and add a schematic of models and conditions.
 
 AAA3. Our claims are scoped to AudioLDM-M because it is, to our knowledge, the only public pruned and recovered text-to-audio pair, and we make no perceptual claims. The training-duration pilot (one run per condition, smaller budget) will be presented as exploratory.
+```
+
+## Alternative response text (v4, plain language, almost no numbers; 396 of 400 words)
+
+**Title:** *The same story in plain words: what the paper shows and why the new checks confirm it, with almost no numbers.*
+
+For a reader who follows explanations rather than figures. Same evidence as v2 and v3, in words. Mappings:
+* "less than half / more than four-fifths / very little" = 44 % / 82 % / 12 % of the dense-pruned gap closed.
+* "practically unchanged" = J_rawP 0.162 vs 0.159.
+* "every seed leads to the same clear conclusion" = J_r 0.159, 0.173, 0.164, all lo95 > 0; pooled 0.165 [0.144, 0.186].
+* "about two-thirds" = 0.107 of 0.159.
+* "almost three times the computation" = a 2.67 times longer latent (10.24 s / 3.84 s).
+* "about one in ten generations" = CLAP text dropout p = 0.1.
+
+The pre-send checks of v2 apply.
+
+```text
+We thank the reviewers.
+
+What the paper shows. A pruned text-to-audio model is usually fine-tuned to recover, and the recovery is reported as a single number. We show that this number depends strongly on how long the requested audio is and on which prompts are used. For the same released models, fine-tuning recovers less than half of what pruning lost for short clips, more than four-fifths for long clips, and very little for hip-hop/rap prompts. A single number hides this.
+
+New evidence (752C). Reviewer 752C asked for two checks; we ran both, following a plan fixed before seeing any result. First, we repeated the main comparison against the released pruned model instead of our reconstruction: the result is practically unchanged. Second, we generated every clip again with two new random seeds: every seed leads to the same clear conclusion. While rerunning, we found that a setting inherited from training stays active in the AudioLDM code we used, so in about one in ten generations the model receives an empty prompt instead of the text. This affects all systems equally and favours none; we will report it.
+
+752C also suggested that fine-tuning may mainly restore the full model's ability to benefit from longer durations. We agree: about two-thirds of the effect is exactly that, and the rest goes beyond it. We will state this and relate it to our training pilot. The two 65% prompt samples differ in several ways, so we treat their disagreement as a warning about the size of the effect.
+
+6696. We agree that generating a long clip and cutting it works; our own control experiment confirms this, and we will recommend it. However, it needs almost three times the computation, the very cost pruning aims to cut. Our main point is about measurement, not about which duration to use: a recovery figure taken at one duration and on one prompt set describes the evaluation, not the model. We study released models and do not propose one. We will rewrite Section 2.1, rename the two reconstructions so they are not confused with the test conditions of Table 1, and add a diagram of models and conditions.
+
+AAA3. Our conclusions are limited to AudioLDM-M because it is, to our knowledge, the only released pruned and fine-tuned text-to-audio pair, and we make no claims about perceived quality. The training-duration pilot will be presented as exploratory.
 ```

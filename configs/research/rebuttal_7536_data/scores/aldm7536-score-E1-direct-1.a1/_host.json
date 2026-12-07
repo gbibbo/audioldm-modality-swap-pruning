@@ -1,0 +1,30 @@
+{
+ "cells": [
+  "pruned2_raw__ac_short__r0",
+  "pruned2_raw__ac_native__r0",
+  "recovered2_raw__ac_short__r0",
+  "recovered2_raw__ac_native__r0",
+  "frozen__pruned2_A__ac_short__r0",
+  "frozen__pruned2_A__ac_native__r0",
+  "frozen__recovered2__ac_short__r0",
+  "frozen__recovered2__ac_native__r0"
+ ],
+ "env": null,
+ "finished_utc": "2026-12-07T08:40:06Z",
+ "host": "aldm7536-score-E1-direct-1.a1",
+ "host_info": {
+  "GPUQ_ATTEMPT": "1",
+  "GPUQ_CODE_SHA": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+  "GPUQ_JOB_ID": "aldm7536-score-E1-direct-1",
+  "GPUQ_PLATFORM": "colab",
+  "OPENBLAS_CORETYPE": "Haswell",
+  "avx2": true,
+  "avx512f": false,
+  "cpu_count": 2,
+  "cpu_model": "AMD EPYC 7B12",
+  "machine": "x86_64",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.10.20"
+ },
+ "set": "E1"
+}

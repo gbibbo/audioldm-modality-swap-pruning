@@ -1,6 +1,6 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-07 08:55Z (05:55 Montevideo).
+Updated: 2026-12-07 13:35Z (10:35 Montevideo).
 
 ## Read first
 
@@ -68,6 +68,10 @@ same remote, same job ref `8ac8d67`, setup and cmd; `REBUTTAL_BACKEND=gpuq-perso
 * 08:55Z: e1b done (16/16) and full score-E1 on `aldm7536-score-E1-direct-1.a1`, gate PASS route 1. **All E1 and E2 runs are
   complete; no job is running and no Colab session is open** (balance 74.83). Left: the reviewer-by-reviewer rebuttal (needs the
   reviews and the length limit) and Gabriel's wording of the dropout disclosure.
+* 13:35Z: everything is recorded in the repository: raw data in `configs/research/rebuttal_7536_data/` (scores of every host,
+  per-clip manifests, frozen reference scores), README.md updated (Rebuttal checks section), offline verdict reproduction byte
+  for byte. Response texts v2, v3 and v4 (with titles) in `docs/rebuttal_7536_draft.md`. Left for Gabriel: choose the version and
+  send it, the dropout wording, Arshdeep's two factual checks, whether new results are admitted.
 
 ## 2026-12-06 20:4xZ: running under Amendment 3 (frozen, sidecar `e40ac50e…`)
 

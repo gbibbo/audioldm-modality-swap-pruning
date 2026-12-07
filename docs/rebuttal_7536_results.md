@@ -1,4 +1,4 @@
-# REBUTTAL-7536 — results (living file until E2 is complete)
+# REBUTTAL-7536 — results (E1 and E2 complete)
 
 Updated 2026-12-07 08:55Z (E1 full set with e1b; E2 three replicates). Protocols: `docs/rebuttal_7536_e1_raw_baseline.md`, `docs/rebuttal_7536_e2_seed_robustness.md`,
 analysis addendum, Amendments 1–3 (all frozen, sidecars verified). Every number below is a supplementary rebuttal check; it
@@ -21,8 +21,8 @@ cannot change any frozen result.
 
 | host | route 1 (frozen clips vs frozen per-prompt scores, tol 1e-5) | route 2 | status |
 |---|---|---|---|
-| `aldm7536-score-E1-colab-5.a1` (Colab CPU) | PASS: max \|Δ\| 5.2e-7, 8.8e-7, 7.2e-7, 7.2e-7 (pruned2_A, recovered2 × 3.84, 10.24 s; n = 192 each) | not used (Amendment 3 §1.7) | **PASS** |
-
+| `aldm7536-score-E1-colab-5.a1` (Colab CPU; E1 e1a only, superseded) | PASS: max \|Δ\| 5.2e-7, 8.8e-7, 7.2e-7, 7.2e-7 (pruned2_A, recovered2 × 3.84, 10.24 s; n = 192 each) | not used (Amendment 3 §1.7) | **PASS** |
+| `aldm7536-score-E1-direct-1.a1` (Colab CPU; E1 full set) | PASS: max \|Δ\| 5.0e-7, 6.3e-7, 6.7e-7, 7.2e-7 | not used | **PASS** |
 | `aldm7536-score-E2-direct-1.a1` (Colab CPU; E2 (r0, r1), superseded) | PASS: max \|Δ\| 5.2e-7, 8.8e-7, 7.2e-7, 7.2e-7 | not used | **PASS** |
 | `aldm7536-score-E2-direct-2.a1` (Colab CPU; E2 three replicates) | PASS: max \|Δ\| 5.0e-7, 6.3e-7, 6.7e-7, 7.2e-7 | not used | **PASS** |
 

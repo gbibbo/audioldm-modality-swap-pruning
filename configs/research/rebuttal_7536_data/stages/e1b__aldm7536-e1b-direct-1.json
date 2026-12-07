@@ -1,0 +1,39 @@
+{
+  "backend": {
+    "attempt": "1",
+    "gpu": "Tesla T4",
+    "job": "aldm7536-e1b-direct-1",
+    "platform": "colab",
+    "queue": "gpuq-personal/colab-direct"
+  },
+  "finished_utc": "2026-12-07T08:19:47Z",
+  "provenance": {
+    "backend": {
+      "attempt": "1",
+      "gpu": "Tesla T4",
+      "job": "aldm7536-e1b-direct-1",
+      "platform": "colab",
+      "queue": "gpuq-personal/colab-direct"
+    },
+    "cuda": "11.7",
+    "cudnn": 8500,
+    "device": "cuda",
+    "git_dirty": false,
+    "git_sha": "41543a82fd7f393a247e9cabc3746f14d71bc1aa",
+    "gpu": "Tesla T4",
+    "gpu_name": "Tesla T4",
+    "gpuq_attempt": "1",
+    "gpuq_code_sha": "41543a82fd7f393a247e9cabc3746f14d71bc1aa",
+    "gpuq_job": "aldm7536-e1b-direct-1",
+    "manifest_sha256": "2b97b417d00d0609b040824d43b0c07bf0ff65b6fb333a2c8390b5c8ced71a37",
+    "peak_vram_gb": 3.939,
+    "platform": "colab",
+    "python": "3.10.20",
+    "torch": "1.13.1+cu117",
+    "unet_sha256_before": "ef354629c45b9a2f1722ef63fdc3272e23e13f001afdf88bf445bd8faae43a22"
+  },
+  "reverse": false,
+  "shards": 16,
+  "skipped_on_this_attempt": 11,
+  "stage": "e1b"
+}

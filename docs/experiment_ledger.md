@@ -2870,3 +2870,27 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * v1 is in history at `f40c04e`.
   * Pre-send checks are listed in `docs/rebuttal_7536_draft.md`.
 * 2026-12-07 (MVD 10:1x) | REBUTTAL-7536 response text v3 (alternative) | At Gabriel's request, an optional second draft was written from scratch, as a source of ideas for Arshdeep: new evidence first, then per reviewer, with fewer future-work promises. 395/400 words. It has the same numbers as v2, from the committed result files and the paper. It is stored in `docs/rebuttal_7536_draft.md` after v2.
+* 2026-12-07 (MVD 10:3x) | REBUTTAL-7536 response text v4 (plain language) | At Gabriel's request: a third alternative for a reader who follows explanations rather than figures.
+  * 396/400 words, almost no numbers. Each verbal claim is mapped to its number in `docs/rebuttal_7536_draft.md`.
+  * Same evidence as v2 and v3.
+  * Each of v2, v3 and v4 now carries a one-line title in the draft.
+* 2026-12-07 (13:3xZ, MVD 10:3x) | REBUTTAL-7536 repository update (records only; no new run, no new compute) | At Gabriel's request.
+  * **Raw data.** The E1 and E2 per-clip records are committed in `configs/research/rebuttal_7536_data/`: 141 JSON files, 3.0 MB, README inside.
+    * the per-prompt scores of the four scoring hosts;
+    * 96 shard manifests for 12 cells, with per-clip seed, `clap_text_dropped` and WAV sha256;
+    * four stage records;
+    * byte-identical copies of the two frozen Lightning per-prompt score files. Their sha256 (`6235857f…`, `e8029325…`) equals the values committed in `xsev_dense_192_control_result.json`.
+    * No WAV, checkpoint or credential; the secret scan is clean.
+  * **Offline reproduction check** (workstation CPU):
+    * The local scores are identical to the committed copies.
+    * `rebuttal_verdict.py --validate-scorer` and `--verdict E1` / `--verdict E2`, on hosts `aldm7536-score-E1-direct-1.a1` and `aldm7536-score-E2-direct-2.a1`, rewrote both result files and both validation files byte for byte.
+    * Gate PASS on both hosts.
+  * **README.md:**
+    * title and abstract aligned with the submitted manuscript;
+    * findings added for the training-duration pilot, Clotho, the 15.36 s extension and the rebuttal checks;
+    * a new "Rebuttal checks" section;
+    * status as of 2026-12-07;
+    * reproduction commands.
+    * Every new number was checked against its committed artifact: `r2_E1c`, `r2_EXT2x2`, `r2_E5`, `r2_E7` and `r2_posthoc_pooled_anchors` (the Table 1C hip-hop intervals), plus the rebuttal result files.
+  * **`docs/rebuttal_7536_results.md`:** in the scorer-gate table, the missing `aldm7536-score-E1-direct-1.a1` row is added and a stray blank line that split the table is removed.
+  * **Note for Gabriel:** the GitHub repository is public, and so is this branch. The response drafts paraphrase the reviews.
