@@ -2784,3 +2784,19 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * `e1b-colab-2` wrote shards until 01:38Z and then stopped. `recovered2_raw` is complete at 10.24 s (8/8 shards) but has 3/8 shards at 3.84 s.
   * Nothing runs on gpuq-personal until the Pi is back. Both Kaggle kernels are still QUEUED at Kaggle.
   * Queue restructured (our jobs only), so that E2 does not depend on e1b and gets an early (r0, r1) scoring: cancelled `e2r1-colab-2`, `e2r2-colab-2` and `score-E2-colab-5`; queued `e2r1-colab-3` → `score-E2-colab-6` and `e2r1-colab-3` → `e2r2-colab-3` → `score-E2-colab-7`, at `8ac8d67`. `score-E1-colab-6` stays bound to `e1b-colab-2`; requeue e1b if it fails.
+* 2026-12-07 (03:40Z, MVD 00:40) | REBUTTAL-7536 Colab Pro driven directly (Pi offline) | Gabriel cannot restore the Pi today. The same Colab Pro account (the gpuq-personal one) will be driven from this workstation instead.
+  * Setup: the official Colab CLI 0.7.4, the version gpuq pins, in WSL. It signs in through Google's remote copy-paste flow, which Gabriel completes from his own device.
+  * Driver: `scripts/ops/rebuttal_colab_direct.py`. It runs one attempt the way the dispatcher's Colab lane does:
+    * same worker code (gpuq `vm`/`vm_core` at `d9eb474`, the dispatcher's own commit);
+    * same machine shape (T4, high-RAM);
+    * same remote and same job repo, ref, setup and cmd as the queued jobs (`8ac8d67`).
+  * Differences from the dispatcher:
+    * The gpuq package goes to the VM as a tarball of `d9eb474`, on PYTHONPATH.
+    * The credentials bundle holds only the storage remote's rclone section; vm_core deletes it after reading.
+    * Job ids are `*-direct-N` and `REBUTTAL_BACKEND=gpuq-personal/colab-direct`.
+  * Unchanged: the backend (Colab Pro high-RAM T4, qualified under Amendment 3 §1.2), generation code (no change since `41543a8`), seeds, sampler, estimands and scorer.
+  * Plan:
+    * e2r1 runs on two sessions at once, walking reverse and forward. Shards already stored are skipped.
+    * Then `score-E2` (Colab CPU, frozen env) gives the pre-registered (r0, r1) result.
+    * Then e2r2 and a re-score on a new host if time allows, and e1b's 5 missing short shards if a session is free.
+  * The queued colab E2 jobs on gpuq-personal are cancelled when the direct runs start, so a returning Pi does not duplicate them.
