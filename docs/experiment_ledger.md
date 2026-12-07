@@ -2843,3 +2843,7 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Variance components (descriptive), within / corrected between: P 0.060/0.097 and 0.056/0.108; R 0.103/0.066 and 0.167/0.074. The per-prompt J within-seed SD is 0.181.
   * J_r1 is identical to 4 decimals on the two E2 hosts.
   * Results file and rebuttal draft updated. Traced caption-less clips across all new clips analysed: 188/1 920 (9.8 %).
+* 2026-12-07 (08:00Z, MVD 05:00) | REBUTTAL-7536 e1b completion launched (secondary) | `recovered2_raw` has 8/8 native and 3/8 short shards, all from `e1b-colab-2` at `41543a8`, which stopped when the Pi went down.
+  * Cancelled on gpuq-personal (our own jobs): the stalled `e1b-colab-2` and its `score-E1-colab-6`.
+  * Launched direct: `aldm7536-e1b-direct-1` (Colab Pro T4 high-RAM, `41543a8`, the same ref as the existing shards; it skips stored shards), then `aldm7536-score-E1-direct-1` (Colab CPU, `--set E1`, new host) for J_raw2 and O_R.
+  * The primary E1 result (from e1a) stands as reported and does not depend on this.
