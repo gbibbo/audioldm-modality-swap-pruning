@@ -161,3 +161,49 @@ New evidence (752C). Reviewer 752C asked for two checks; we ran both, following 
 
 AAA3. Our conclusions are limited to AudioLDM-M because it is, to our knowledge, the only released pruned and fine-tuned text-to-audio pair, and we make no claims about perceived quality. The training-duration pilot will be presented as exploratory.
 ```
+
+## Response text v5 (v3 revised after Arshdeep's 2026-12-07 reply; 395 of 400 words)
+
+**Title:** *The case first, then the evidence: why the result matters, what the paper contributes and why it fits ICASSP, followed by the new checks and an answer to each reviewer.*
+
+Arshdeep chose v3 and asked that the response also answer: why the paper is scientifically interesting, what the contributions are
+and why they matter, and why it fits ICASSP. Changes from v3:
+* Three new labelled paragraphs open the text: "Scientific interest", "Contributions" and "ICASSP fit". The 44/82/12 % spread
+  moved there from the 6696 paragraph.
+* The contributions follow the submitted abstract:
+  * paired measurement anchored to the unpruned model;
+  * scored length alone does not explain the contrast;
+  * the training-duration pilot goes against the specialization prediction, worded as a pilot;
+  * a reporting practice.
+* To make room:
+  * J_raw2 and the paper's interval for J are dropped;
+  * the crop control is reduced to its two scores;
+  * the "not confused with Table 1" clause is dropped;
+  * several sentences are shortened.
+* AAA3: "beyond Sec. 3.5's informal check, we make no perceptual claims". The submitted paper has a Sec. 3.5 "Informal listening
+  observations", so a bare "no perceptual claims" could read as inconsistent.
+* References checked against the submitted PDF: [3] is Singh et al. and [9] is the companion repository.
+
+Number sources:
+* 44/82/12 % and the 752C decomposition (0.107, 0.053): the submitted paper.
+* E1 and E2: `configs/research/rebuttal_7536_e1_result.json` and `rebuttal_7536_e2_result.json`.
+* Crop control 0.191 vs. 0.100: `configs/research/native_crop_analysis_result.json` (crop_postft 0.1914, short_postft 0.0995).
+* Word count: whitespace count, 395. The pre-send checks of v2 apply.
+
+```text
+We thank the reviewers.
+
+Scientific interest. Pruning cuts the cost of text-to-audio models; fine-tuning afterwards ("recovery") restores quality and is usually judged by one score in one setting. We show this score is not a property of the model: on the only public pruned and recovered pair, the same checkpoints close 44% of the gap to the unpruned model at 3.84 s, 82% at 10.24 s, and 12% on hip-hop/rap prompts.
+
+Contributions. (i) Paired, per-prompt measurement of recovery across requested duration and prompt set, anchored to the unpruned model. (ii) Controls: scored length alone does not explain the contrast, and a training-duration pilot goes against the specialization prediction. (iii) A reporting practice needing only paired per-prompt scores: baseline, final score and gain at the durations and prompts of intended use.
+
+ICASSP fit. Audio generation, compression and evaluation are core ICASSP topics, and cost-driven deployments often need short clips (sound effects, notifications), where a 10.24 s score overstates recovery.
+
+New evidence (752C), pre-registered [9]; neither check changes the main result. (1) Against the released 83% pruned U-Net in raw weights (same prompts, durations, noise), J = 0.162 [0.133, 0.189], vs. 0.159 in the paper. (2) Two more seeds give J = 0.173 and 0.164 (submitted: 0.159), each interval above zero; pooled, J = 0.165 [0.144, 0.186]. Rerunning showed AudioLDM's CLAP conditioner keeps its 10% training caption dropout at inference, equally for all systems; we will report it.
+
+752C. We agree with your reading: of J = 0.159, 0.107 [0.076, 0.137] restores the dense duration response that pruning removed and 0.053 [0.017, 0.089] exceeds it; the Discussion will say so. The 65% samples differ in prompts, eligibility rules and seeds, so their gap is a caution on effect size.
+
+6696. We agree that trimming works (crop control: 0.191 vs. 0.100 for direct 3.84 s generation) and will recommend it, noting its 2.7 times longer latent, the cost pruning aims to cut. Our claim concerns measurement, not which duration to request. We evaluate the public checkpoints [3] rather than propose a model, and will rename and define Reconstructions A and B, rewrite Sec. 2.1, and add a schematic of models and conditions.
+
+AAA3. Claims are scoped to AudioLDM-M, to our knowledge the only public pruned and recovered pair; beyond Sec. 3.5's informal check, we make no perceptual claims. The pilot (one run per condition) will be labelled exploratory.
+```

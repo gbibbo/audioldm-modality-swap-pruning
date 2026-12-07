@@ -2894,3 +2894,9 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
     * Every new number was checked against its committed artifact: `r2_E1c`, `r2_EXT2x2`, `r2_E5`, `r2_E7` and `r2_posthoc_pooled_anchors` (the Table 1C hip-hop intervals), plus the rebuttal result files.
   * **`docs/rebuttal_7536_results.md`:** in the scorer-gate table, the missing `aldm7536-score-E1-direct-1.a1` row is added and a stray blank line that split the table is removed.
   * **Note for Gabriel:** the GitHub repository is public, and so is this branch. The response drafts paraphrase the reviews.
+* 2026-12-07 (17:2xZ, MVD 14:2x) | REBUTTAL-7536 response text v5 | Arshdeep (email, 12:14 MVD) chose v3 and asked that the response also answer three questions: why the paper is scientifically interesting, what the contributions are and why they matter, and why it fits ICASSP.
+  * v5 = v3 with three labelled opening paragraphs that answer them: "Scientific interest", "Contributions", "ICASSP fit". 395/400 words.
+  * AAA3 now says "beyond Sec. 3.5's informal check, we make no perceptual claims", because the submitted paper has an informal listening section.
+  * Every number was rechecked against the submitted paper or the committed files, including the crop control: 0.1914 vs 0.0995 in `native_crop_analysis_result.json`.
+  * References [3] and [9] were checked against the submitted PDF.
+  * Stored in `docs/rebuttal_7536_draft.md` after v4.
