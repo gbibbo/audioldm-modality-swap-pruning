@@ -1,6 +1,6 @@
 # ICASSP 2027 #7536 — rebuttal, first draft (for Arshdeep)
 
-Status: DRAFT ready for co-author review (2026-12-07: E1 full, E2 three replicates, response text 396/400 words). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
+Status: DRAFT ready for co-author review (2026-12-07: E1 full, E2 three replicates, response text v2 395/400 words). Numbers marked `{{…}}` are filled in from `docs/rebuttal_7536_results.md` once the
 verdicts exist; nothing here is a result until then. The reviewer-by-reviewer structure is added when the reviews are in hand.
 Length limit: 400 words, text only (ICASSP 2027 author-response box).
 
@@ -60,41 +60,46 @@ clips analysed here (9.9 %) were generated without their caption. {{Gabriel to d
 
 ---
 
-## Response text for the submission box (396 of 400 words, text only)
+## Response text for the submission box (v2, 395 of 400 words, text only)
 
-Built from Gabriel's draft of 2026-12-03 (359 words with two slots). Changes:
-* The [E1] and [E2] slots are filled with the pre-registered results above.
-* Two sentences are removed to fit: the indirect baseline checks (J = 0.161 with EMA weights; dense raw vs EMA at most 0.02),
-  now superseded by the direct E1 result, and "our intervals reflect prompt and seed variation jointly", superseded by E2.
-* One sentence on pre-registration and the caption-dropout disclosure is added (Amendment 3 §1.8 requires the disclosure;
-  its wording is Gabriel's decision).
-* Trims: "explicitly" and "Finally," dropped.
+v2 (2026-12-07) follows Arshdeep's advice from the meeting with Gabriel: motivation before numbers, ICASSP fit, revision and
+future-work commitments, and a text a fourth reviewer can read on its own. v1 (396 words, closer to Gabriel's 2026-12-03 draft)
+is in git history (commit f40c04e). Changes from v1:
+* New opening paragraph: the contribution in one sentence, the key spread (44 to 82 %, 12 % on hip-hop/rap), and the fact that
+  752C's two requested checks were run and confirm it.
+* 6696: a motivation for short clips (pruning exists to cut cost; trimming a 10.24 s generation needs a 2.7 times longer latent)
+  replaces the crop-score numbers. Added: we study the released models of [3], not a new one; the methodological insight and ICASSP
+  fit; the revision promises.
+* 752C: the same E1 and E2 results, shorter. ΔJ and the gains are left out (in the results file). The 65 % caution and the
+  dropout disclosure are kept (Amendment 3 §1.8).
+* AAA3: future work (other models incl. AudioLDM 2 and diffusion transformers; a controlled listening test) replaces the
+  ethics-approval sentence. The pilot is called preliminary instead of promising an abstract change.
 
 Checks before sending:
 * (a) Arshdeep: the 83 % file has no usable pruned EMA weights.
 * (b) Arshdeep: this is the only public pruned and recovered pair.
-* (c) Arshdeep and Mark: they are comfortable with the ethics-approval sentence.
-* (d) The rebuttal admits new results. If it does not, the E1 and E2 sentences become commitments to add them to Table 1.
-* (e) Gabriel's wording of the dropout sentence.
+* (c) The short-clip motivation (sound effects, notifications) matches what the paper's Introduction can support.
+* (d) AudioLDM 2's diffusion backbone is a U-Net (with GPT-2 and AudioMAE conditioning), so the text does not call it
+  transformer-based. "Diffusion transformers" covers DiT models.
+* (e) The rebuttal admits new results. If it does not, the E1 and E2 sentences become commitments.
+* (f) Gabriel's wording of the dropout sentence.
 
 ```text
-Reviewer 752C
-
-Baseline. We rebuilt P from dense EMA weights because AudioLDM generates with EMA weights and the released pruned checkpoint lacks usable pruned EMA weights. We ran the released pruned U-Net with raw weights (same prompts, durations, noise). Gains against it are 0.082 (3.84 s) and 0.244 (10.24 s); J = 0.162 [0.133, 0.189] vs. 0.159 (difference +0.003 [-0.004, 0.009]). With both released checkpoints raw, J = 0.167 [0.140, 0.194].
-
-Duration response. We agree with your reading. Of J = 0.159, 0.107 [0.076, 0.137] is the part of the dense duration response that pruning removed and fine-tuning restored, while 0.053 [0.017, 0.089] goes beyond the dense response. This aligns with our pilot, where both fine-tunes gained mainly at 10.24 s, even the one trained only on 3.84 s clips. We will state this in the Discussion.
-
-Stability. Two more seeds give J = 0.173 and 0.164 (submitted: 0.159), each 95% interval excluding zero; pooled J = 0.165 [0.144, 0.186]. The 65% samples differ in prompts, eligibility rules and seeds, so we report their disagreement as a caution on effect size.
-
-Both checks were pre-registered (protocols in the repository). Rerunning generation revealed that AudioLDM's CLAP conditioner keeps its 10% caption dropout at inference, equally for all systems; we will disclose this.
+We thank the reviewers. Pruned text-to-audio models are fine-tuned to recover quality, usually judged by one score at one duration. On the only public pruned and recovered pair (AudioLDM-M), the recovered share of the pruning gap ranges from 44% to 82% across requested durations and falls to 12% on hip-hop/rap prompts, so a single score misleads. Two pre-registered checks requested by 752C confirm this.
 
 Reviewer 6696
 
-Trimming. Our crop control tests this directly. The first 3.84 s of a 10.24 s generation scores 0.191 for the recovered model vs. 0.100 for direct generation, with a gain over P of 0.172 [0.150, 0.194] vs. 0.085. Trimming improves alignment here at a higher generation cost, and we will report both. Our claim is about measurement. The gap closed spans 44% to 82% across durations and drops to 12% on hip-hop/rap prompts, which a single score at one duration would hide. We evaluate the public checkpoints of [3] rather than proposing a new model.
+Motivation and fit. Pruning exists to cut generation cost, and many uses request short clips (sound effects, notifications). Generating 10.24 s and trimming needs a 2.7 times longer latent, offsetting the pruning saving. Our crop control shows trimming helps alignment: a cost-quality trade-off that a single-duration score hides. We study the released models of [3], not a new one; the insight is methodological: recovery of compressed generative models should be reported across durations and prompt sets, relevant to ICASSP as these models spread. In the revised manuscript, we will state this motivation, rewrite Sec. 2.1, define Reconstructions A and B before use, and add a schematic of models and conditions.
 
-Presentation. We will rename Reconstructions A and B and define them before use, rewrite Sec. 2.1, and add a schematic of the models and evaluation conditions.
+Reviewer 752C
+
+Baseline. We rebuilt P from dense EMA weights because AudioLDM generates with EMA weights and the released pruned checkpoint lacks usable pruned EMA weights. We evaluated the released pruned U-Net (raw weights; same prompts, durations, noise): J = 0.162 [0.133, 0.189] vs. 0.159 in the paper; with both released checkpoints raw, J = 0.167 [0.140, 0.194].
+
+Duration response. We agree with your reading: of J = 0.159, 0.107 [0.076, 0.137] restores the dense duration response that pruning removed, and 0.053 [0.017, 0.089] goes beyond it. We will discuss this, with the pilot, in the revised manuscript.
+
+Stability. Two more seeds give J = 0.173 and 0.164 (submitted: 0.159), each 95% interval above zero; pooled J = 0.165 [0.144, 0.186]. The 65% samples differ in prompts, eligibility rules and seeds, so we report their disagreement as a caution on effect size. We will add both experiments to the final manuscript and disclose that AudioLDM's CLAP conditioner keeps its 10% caption dropout at inference, equally for all systems.
 
 Reviewer AAA3
 
-Our claims are scoped to AudioLDM-M, the only public pruned and recovered pair we know of. We make no perceptual claims because a controlled listening test requires ethics approval we did not have. The abstract will label the pilot as such and frame its opposite-sign contrast as an observation at this budget, since it has only one run per condition.
+In future work, we will extend the study to other models, such as AudioLDM 2 and diffusion transformers, and conduct a controlled listening test; we make no perceptual claims here. We agree the training-duration pilot is preliminary (one run per condition, smaller budget) and will present it as such.
 ```

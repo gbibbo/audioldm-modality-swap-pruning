@@ -2864,3 +2864,8 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Removed: two sentences superseded by E1 and E2.
   * Length: 396/400 words (whitespace count). Every number was checked against the committed result files.
   * Before sending: Arshdeep's two factual checks, the co-authors' agreement on the ethics sentence, whether new results are admitted, and the dropout wording. The reviews themselves are not stored in the repository.
+* 2026-12-07 (MVD morning) | REBUTTAL-7536 response text v2 | After Gabriel's meeting with Arshdeep, the response was rewritten along his advice: motivation before numbers, ICASSP fit, revision and future-work commitments, and a text a fourth reviewer can read on its own. 395/400 words.
+  * The E1 and E2 numbers used are unchanged and taken from the committed result files.
+  * The dropout disclosure is kept (Amendment 3 §1.8).
+  * v1 is in history at `f40c04e`.
+  * Pre-send checks are listed in `docs/rebuttal_7536_draft.md`.
