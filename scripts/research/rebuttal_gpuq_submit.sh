@@ -34,6 +34,8 @@ ENVB="export REBUTTAL_BACKEND=$QUEUE/$PLATFORM &&"
 FETCH="$PY scripts/research/rebuttal_fetch_inputs.py"
 SETUP="bash scripts/research/rebuttal_setup_env.sh"
 REV=""; { [ "$PLATFORM" = colab ] || [ "$QUEUE" = gpuq-eal ]; } && REV=" --reverse"
+# WALK=forward|reverse overrides the default shard walk (2026-12-07: EAL joins E2 directly, forward, while Colab walks reverse)
+case "${WALK:-}" in forward) REV="" ;; reverse) REV=" --reverse" ;; "") ;; *) echo "REFUSED: WALK must be forward or reverse"; exit 1 ;; esac
 GENPATHS="scripts/research/rebuttal_gen.py scripts/research/rebuttal_dummy_check.py scripts/research/rebuttal_smoke.py scripts/research/rebuttal_fetch_inputs.py
   scripts/research/rebuttal_setup_env.sh scripts/research/reversal_xsev_gen.py scripts/research/gate0_generator.py
   scripts/research/install_blas_fix.sh research_pruning audioldm audioldm_train pyproject.toml poetry.lock configs/research/xsev_audiocaps_manifest.json"
@@ -50,7 +52,10 @@ case "$STAGE" in
   e1a)   GPU=T4; TMO=4   # Amendment 3: the dummy-WAV check (smoke gate 2 as amended) runs before the first E1 clip
          CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_dummy_check.py && $PY scripts/research/rebuttal_gen.py --stage e1a$REV" ;;
   e1b)   GPU=T4; TMO=4; CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage e1b$REV" ;;
-  e2r1|e2r2) GPU=T4; TMO=6; CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage $STAGE$REV" ;;
+  e2r1|e2r2) GPU=T4; TMO=6
+         # DUMMY_CHECK=1: Amendment 3 §1.3 dummy-WAV check first, for a backend whose first generation job is not e1a
+         DC=""; [ -n "${DUMMY_CHECK:-}" ] && DC="$PY scripts/research/rebuttal_dummy_check.py && "
+         CMD="$ENVB $FETCH && $DC$PY scripts/research/rebuttal_gen.py --stage $STAGE$REV" ;;
   e0)    GPU=T4; TMO=5;  CMD="$ENVB $FETCH && $PY scripts/research/rebuttal_gen.py --stage e0$REV" ;;
   probe-det) GPU=T4; TMO=2   # diagnostic only (Gabriel 2026-12-04): run-to-run repeatability, baseline vs deterministic settings
          PR="$PY scripts/research/rebuttal_determinism_probe.py"
