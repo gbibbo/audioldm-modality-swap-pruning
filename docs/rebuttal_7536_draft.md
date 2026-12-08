@@ -335,3 +335,42 @@ About two-thirds of the extra recovery on long clips corresponds to restoring th
 
 AAA3. Our conclusions concern measured alignment on AudioLDM-M. Section 3.5 describes informal listening. A controlled study would test perceived quality. We will label the training pilot exploratory because it used one run per training duration at a smaller budget.
 ```
+
+## Gabriel's version with persuasion changes (2026-12-08; 397 of 400 words)
+
+Gabriel asked whether his version maximises the chance of acceptance. Claude's view: it is the most accurate and defensible
+version, but it undersells the paper and leaves two concerns partly open. This proposal keeps his text and structure and makes
+these changes:
+1. The first line says that both requested checks leave the main result unchanged. That is the strongest point, and the track
+   chair reads it first.
+2. Paragraph 1 states the consequence: "A single recovery score does not describe the model."
+3. The pilot sentence names its comparator and its meaning.
+4. 752C stability no longer ends on "varied across draws". It now gives the evidence that the 83 % effect is consistent across
+   seeds (E2) and across prompt halves (0.159, 0.160; post-hoc, submitted Sec. 3.4), and states that the 65 % difference will
+   be reported as a caution.
+5. "We agree with your reading" acknowledges 752C's proposal.
+6. The dropout applies to "each clip and every system". "In all our experiments" means the submitted experiments plus the
+   checks; this was checked in the code.
+7. 6696: the reason the 2.7 times longer latent matters.
+8. AAA3: the reason for the single model, "to our knowledge the only public pruned and fine-tuned text-to-audio pair". This is
+   still pending Arshdeep's factual check.
+9. To make room: "We compared scores before and after fine-tuning on matched prompts" is dropped, and several clauses are
+   shortened.
+
+```text
+We thank the reviewers. Both checks requested by 752C leave the main result unchanged.
+
+Recovery of the same pruned AudioLDM-M model depended on requested duration and prompt set. At 83% U-Net pruning, it closed 44% of the CLAP alignment gap to the unpruned model at 3.84 s and 82% at 10.24 s on AudioCaps, but 12% on hip-hop/rap prompts at 10.24 s. A single recovery score does not describe the model.
+
+The larger gain for long generations persisted when we scored only their first 3.84 s. In a separate pilot, training on longer instead of shorter clips narrowed the long-minus-short difference, contrary to simple training-duration specialization.
+
+For ICASSP, this gives a way to assess compressed audio generators under their intended conditions: a score on long clips can overstate recovery for applications that need short sounds. We recommend reporting pruned and fine-tuned scores with the gain at the intended durations and prompts.
+
+752C. We specified both checks before running them. With the released pruned checkpoint's raw weights, the long-minus-short difference in recovery gain was 0.162, versus 0.159 with the reconstructed baseline. Two more seeds reproduced the larger gain at 10.24 s; across three seeds the difference was 0.165 (95% CI 0.144 to 0.186). In all our experiments, AudioLDM used an empty caption with 10% probability for each clip and every system; we will report this.
+
+We agree with your reading: about two-thirds of the extra long-clip recovery restores the unpruned model's increase in alignment with duration, and the remaining third exceeds it. At 83%, the effect is consistent across seeds and across prompt halves (0.159, 0.160). The two 65% samples, which differed in prompts, eligibility rules and seeds, gave different estimates; we will report this as a caution on effect size.
+
+6696. Generating 10.24 s and keeping the first 3.84 s improved the fine-tuned model's alignment over direct short generation. We will present trimming as an option whose latent sequence is 2.7 times as long, offsetting part of the computation pruning saves. We will rewrite Section 2.1, rename the baseline reconstructions to distinguish them from the conditions in Table 1, and add a diagram.
+
+AAA3. Our conclusions concern measured alignment on AudioLDM-M, to our knowledge the only public pruned and fine-tuned text-to-audio pair. Section 3.5 describes informal listening; a controlled study would test perceived quality. We will label the training pilot exploratory (one run per duration, smaller budget).
+```

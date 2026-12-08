@@ -2919,3 +2919,8 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
     * "conditions in Table 1" vs. the table's panel letters A to D;
     * Arshdeep's three questions are answered implicitly;
     * the text is more numeric than the plain-language v4 Arshdeep preferred.
+* 2026-12-08 (15:3xZ, MVD 12:3x) | REBUTTAL-7536 persuasion review of Gabriel's version | Gabriel asked whether his version maximises the chance of acceptance.
+  * Verdict: accurate and the most defensible, but it undersells the paper. Two concerns stay partly open: 752C stability ends on "varied across draws", and the AAA3 scope is accepted without a reason. Also, the strongest point (the requested checks confirm the result) is not first.
+  * A 397-word proposal that keeps his text with nine targeted changes is stored in `docs/rebuttal_7536_draft.md`.
+  * New claims and their sources: the 83 % consistency across seeds is E2; across prompt halves it is the submitted Sec. 3.4, post-hoc. "Only public pair" is still pending Arshdeep's check.
+  * ICASSP 2027 rules on new results in the author response: none found online. To be checked on the response page.
