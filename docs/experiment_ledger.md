@@ -2934,3 +2934,7 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
     * add "by a similar amount" for the seeds;
     * add the thanks line.
   * Gabriel reports that the ICASSP invitation allows additional information requested by the reviewers. Whether the authenticated form adds conditions is still to be checked.
+* 2026-12-08 (16:4xZ, MVD 13:4x) | REBUTTAL-7536 final response text | Gabriel's 385-word version plus the three optional edits (thanks line; 0.162 vs. 0.159 and "by a similar amount"; "post-hoc"). 397/400 words, plain ASCII.
+  * Diff against the verified version: only those edits. Every claim is covered by the earlier verification table.
+  * Stored as "FINAL response text" in `docs/rebuttal_7536_draft.md`.
+  * Still open: the authenticated form's conditions, and the actual submission (Gabriel).
