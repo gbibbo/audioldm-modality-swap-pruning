@@ -2908,3 +2908,14 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Arshdeep chose Version 3, which is the plain-language v4, not v3. v5 was built on v3 by mistake; it is relabelled in the draft and kept as an alternative.
   * **v6** = v4 with three plain-language opening paragraphs that answer Arshdeep's three questions: "Scientific interest", "Contributions and why they matter" and "Why ICASSP". 397/400 words.
   * Each verbal claim is mapped to its number in the draft. The new mappings are the crop control (0.172 vs. 0.085) and the short-trained pilot (+0.075 at 10.24 s vs. +0.009 at 3.84 s, from `r2_EXT2x2_result.json`).
+* 2026-12-08 (15:1xZ, MVD 12:1x) | REBUTTAL-7536 verification of Gabriel's own response text (CPU, no new run) | Gabriel's version (385 words) is stored verbatim in `docs/rebuttal_7536_draft.md`, with a claim-by-claim table.
+  * **Every factual claim is correct.** Sources: the submitted PDF (sha256 `ae012a12…`), the committed E1/E2 result files, `native_crop_analysis_result.json` and the code.
+  * The code check: the CLAP conditioner's caption dropout is drawn per clip on every call, regardless of mode, and no paper script overrides it. So "in the submitted experiments and these checks" holds.
+  * Suggested, not required: three minimal edits, giving 395 words:
+    * name the pilot's comparator and its meaning;
+    * "and every system" for the dropout;
+    * say why the 2.7 times longer latent matters.
+  * Noted:
+    * "conditions in Table 1" vs. the table's panel letters A to D;
+    * Arshdeep's three questions are answered implicitly;
+    * the text is more numeric than the plain-language v4 Arshdeep preferred.
