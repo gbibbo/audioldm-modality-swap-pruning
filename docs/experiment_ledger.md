@@ -2924,3 +2924,13 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * A 397-word proposal that keeps his text with nine targeted changes is stored in `docs/rebuttal_7536_draft.md`.
   * New claims and their sources: the 83 % consistency across seeds is E2; across prompt halves it is the submitted Sec. 3.4, post-hoc. "Only public pair" is still pending Arshdeep's check.
   * ICASSP 2027 rules on new results in the author response: none found online. To be checked on the response page.
+* 2026-12-08 (16:3xZ, MVD 13:3x) | REBUTTAL-7536 verification of Gabriel's updated response text (385 words) | CPU, no new run.
+  * The working file `ICASSP2027_7536_rebuttal.txt` (outside this repository) is stored verbatim in `docs/rebuttal_7536_draft.md`, with a claim-by-claim table.
+  * **Every claim is correct.** The ICASSP topic claim was checked against the 2027 call for papers ("Audio & Acoustic Signal Processing"; "Machine Learning & Generative AI").
+  * The text no longer relies on the unconfirmed "only public pair" or "no usable EMA weights".
+  * Optional:
+    * mark the 83 % split-half check as post-hoc;
+    * add 0.162 vs. 0.159;
+    * add "by a similar amount" for the seeds;
+    * add the thanks line.
+  * Gabriel reports that the ICASSP invitation allows additional information requested by the reviewers. Whether the authenticated form adds conditions is still to be checked.
