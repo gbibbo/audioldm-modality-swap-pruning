@@ -2938,3 +2938,7 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Diff against the verified version: only those edits. Every claim is covered by the earlier verification table.
   * Stored as "FINAL response text" in `docs/rebuttal_7536_draft.md`.
   * Still open: the authenticated form's conditions, and the actual submission (Gabriel).
+* 2026-12-08 (MVD afternoon) | REBUTTAL-7536 review of Gabriel's clarity rewrite (391 words) | Every statement is true.
+  * Precision lost: "gap" is used with two meanings (the dense gap and J); the "beyond the unpruned model" content is dropped; "planned in advance"; "at two lengths".
+  * Persuasion lost: no up-front 752C confirmation; the stability paragraph ends on the 65 % variation.
+  * A 394-word fixed version with seven minimal edits is stored in `docs/rebuttal_7536_draft.md`.

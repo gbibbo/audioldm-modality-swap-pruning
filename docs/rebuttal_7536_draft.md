@@ -446,3 +446,73 @@ About two-thirds of the extra gain on long clips restored the alignment benefit 
 
 AAA3. The released AudioLDM-M checkpoints let us compare the model before and after fine-tuning. Our results concern measured alignment. Section 3.5 reports informal listening. A controlled listening study would test perceived quality. The pilot used a smaller budget and one run per duration, and we will label it exploratory.
 ```
+
+## Gabriel's clarity rewrite (2026-12-08; 391 of 400 words) and its review
+
+Gabriel rewrote the final text for clarity and asked whether it is equally exact. It is stored verbatim:
+
+```text
+We thank the reviewers.
+
+Pruning makes audio generation cheaper. Fine-tuning can restore some lost alignment with text prompts. We ask how much it restores across clip lengths and prompt sets.
+
+We measured fine-tuning gains at two lengths using the same AudioCaps prompts. After 83% U-Net pruning, fine-tuning AudioLDM-M closed 44% of the CLAP alignment gap to the unpruned model at 3.84 s and 82% at 10.24 s. At 10.24 s, it closed 12% on hip-hop/rap prompts. The gain was still larger for long AudioCaps clips when we scored only their first 3.84 s.
+
+Testing only long clips can hide weaker recovery on short sounds. This is an evaluation problem for audio signal processing and generative AI at ICASSP. We recommend reporting scores before and after fine-tuning, with the gain, for the intended durations and prompts.
+
+752C. We planned both requested checks in advance. The gap between gains at the two durations was 0.162 with the released raw pruned checkpoint and 0.159 with our reconstructed baseline. All three seeds gave a larger gain at 10.24 s, with a similar gap. In the submitted experiments and both checks, every system had a 10% chance per clip of getting an empty caption during generation. We will report this setting.
+
+Pruning reduced the alignment benefit of generating longer clips. Restoring that benefit accounted for about two-thirds of the extra gain on long clips. Fine-tuning increased the benefit further, accounting for the rest. At 83%, both halves of the AudioCaps sample gave nearly the same estimate (post-hoc, Section 3.4). At 65%, estimates varied across samples with different prompts, eligibility rules and seeds.
+
+6696. After fine-tuning, generating 10.24 s and keeping the first 3.84 s improved alignment over generating 3.84 s directly. The longer clip needs a latent sequence 2.7 times as long, adding to the denoising cost pruning aims to cut. We will rewrite Section 2.1, rename and define the baseline reconstructions, and add a diagram.
+
+AAA3. The released AudioLDM-M checkpoints let us compare the model before and after fine-tuning. Our scores measure alignment with the prompt. Section 3.5 describes informal listening. A controlled listening study would test perceived quality. In the pilot, longer training clips narrowed the gap in gains. If fine-tuning helped most at the training length, that gap would have grown. We will label the pilot exploratory (one run per duration, smaller budget).
+```
+
+**Accuracy.** Every statement is true. The sources are the same as in the verification table above. The new decomposition
+wording also matches the paper's own numbers: dense response 0.147, P 0.040, P+FT 0.200.
+
+**Precision lost relative to the final text:**
+* "gap" is used with two meanings:
+  * the CLAP gap to the unpruned model;
+  * the long-minus-short difference in gains (four uses).
+  The two are different quantities.
+* "Fine-tuning increased the benefit further" drops the fact that P+FT exceeds the unpruned model's duration benefit
+  (0.200 vs. 0.147).
+* "planned in advance" is vaguer than "specified before running them".
+* "measured fine-tuning gains at two lengths" can read as if only two lengths were studied; the paper has a four-point sweep.
+
+**Persuasion lost:**
+* The up-front statement that both 752C checks confirm the result is gone.
+* The stability paragraph again ends on the 65 % variation.
+
+**Clearer:**
+* the opening question;
+* "the difference between gains at the two durations" as the definition of J;
+* the three-step decomposition;
+* the pilot moved to AAA3, which raised it.
+
+**Fixed version (394 words):**
+* "difference" for J;
+* "raised it beyond the unpruned model's";
+* 65 % before 83 %;
+* "specified … before running them";
+* "compared".
+
+```text
+We thank the reviewers.
+
+Pruning makes audio generation cheaper. Fine-tuning can restore some lost alignment with text prompts. We ask how much it restores across clip lengths and prompt sets.
+
+We compared fine-tuning gains at two lengths on the same AudioCaps prompts. After 83% U-Net pruning, fine-tuning AudioLDM-M closed 44% of the CLAP alignment gap to the unpruned model at 3.84 s and 82% at 10.24 s. At 10.24 s, it closed 12% on hip-hop/rap prompts. The gain was still larger for long AudioCaps clips when we scored only their first 3.84 s.
+
+Testing only long clips can hide weaker recovery on short sounds. This is an evaluation problem for audio signal processing and generative AI at ICASSP. We recommend reporting scores before and after fine-tuning, with the gain, for the intended durations and prompts.
+
+752C. We specified both requested checks before running them. The difference between gains at the two durations was 0.162 with the released raw pruned checkpoint and 0.159 with our reconstructed baseline. All three seeds gave a larger gain at 10.24 s, with a similar difference. In the submitted experiments and both checks, every system had a 10% chance per clip of getting an empty caption during generation. We will report this setting.
+
+Pruning reduced the alignment benefit of generating longer clips. Restoring that benefit accounted for about two-thirds of the extra gain on long clips. Fine-tuning raised it beyond the unpruned model's, accounting for the rest. At 65%, estimates varied across samples with different prompts, eligibility rules and seeds. At 83%, both halves of the AudioCaps sample gave nearly the same estimate (post-hoc, Section 3.4).
+
+6696. After fine-tuning, generating 10.24 s and keeping the first 3.84 s improved alignment over generating 3.84 s directly. The longer clip needs a latent sequence 2.7 times as long, adding to the denoising cost pruning aims to cut. We will rewrite Section 2.1, rename and define the baseline reconstructions, and add a diagram.
+
+AAA3. The released AudioLDM-M checkpoints let us compare the model before and after fine-tuning. Our scores measure alignment with the prompt. Section 3.5 describes informal listening. A controlled listening study would test perceived quality. In the pilot, longer training clips narrowed the difference in gains. If fine-tuning helped most at the training length, that difference would have grown. We will label the pilot exploratory (one run per duration, smaller budget).
+```
