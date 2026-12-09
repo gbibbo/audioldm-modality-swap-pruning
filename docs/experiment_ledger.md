@@ -2949,3 +2949,6 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
     * it is not said that the two checks are those 752C named;
     * 752C's pilot-discussion point is answered only under AAA3.
   * A 398-word reviewer-grouped proposal is stored in `docs/rebuttal_7536_draft.md`.
+* 2026-12-09 (MVD afternoon) | REBUTTAL-7536 review of Gabriel's scannable version 2 (399 words) | Every claim is correct (table in `docs/rebuttal_7536_draft.md`); the trimming sentence dropped "after fine-tuning" and still holds for both P and P+FT (`native_crop_analysis_result.json`).
+  * Every negative comment of the three reviews now has a labelled answer.
+  * One suggested edit (still 399 words): put the 82% AudioCaps contrast next to the 12% hip-hop/rap figure in the music answer.
