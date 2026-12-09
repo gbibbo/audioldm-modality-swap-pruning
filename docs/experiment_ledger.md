@@ -2942,3 +2942,10 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Precision lost: "gap" is used with two meanings (the dense gap and J); the "beyond the unpruned model" content is dropped; "planned in advance"; "at two lengths".
   * Persuasion lost: no up-front 752C confirmation; the stability paragraph ends on the 65 % variation.
   * A 394-word fixed version with seven minimal edits is stored in `docs/rebuttal_7536_draft.md`.
+* 2026-12-09 (15:xxZ, MVD 12:xx) | REBUTTAL-7536 review of Gabriel's scannable version (after Arshdeep's draft and Mark's "Area Chair scans" advice) | Gabriel's version (393 words): every claim is correct. Human-CLAP and PANNs were checked against the submitted Table 1B.
+  * Coverage against the three reviews (taken from the session transcript), with gaps:
+    * 6696's "music results far from usable" is unanswered;
+    * the "ICASSP fit" heading answers a scope question nobody raised (all three reviewers marked "clearly within scope"; 6696's "not fit" refers to clarity);
+    * it is not said that the two checks are those 752C named;
+    * 752C's pilot-discussion point is answered only under AAA3.
+  * A 398-word reviewer-grouped proposal is stored in `docs/rebuttal_7536_draft.md`.

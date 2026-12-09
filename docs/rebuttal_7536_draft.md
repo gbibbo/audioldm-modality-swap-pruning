@@ -516,3 +516,102 @@ Pruning reduced the alignment benefit of generating longer clips. Restoring that
 
 AAA3. The released AudioLDM-M checkpoints let us compare the model before and after fine-tuning. Our scores measure alignment with the prompt. Section 3.5 describes informal listening. A controlled listening study would test perceived quality. In the pilot, longer training clips narrowed the difference in gains. If fine-tuning helped most at the training length, that difference would have grown. We will label the pilot exploratory (one run per duration, smaller budget).
 ```
+
+## Scannable version after Arshdeep's and Mark's comments (2026-12-09)
+
+Arshdeep (2026-12-08 20:50) sent a reviewer-oriented draft with four sections: contribution, music quality, generation duration
+and clarity. Mark (2026-12-09 05:19) asked for a text the Area Chair can scan in about 5 minutes, with each negative comment
+visibly answered. Gabriel's scannable version (393 words) is stored verbatim:
+
+```text
+We thank the reviewers.
+
+6696. Contribution and ICASSP fit
+Pruning cuts generation cost. We ask how much alignment fine-tuning restores at different clip lengths and with different prompts.
+
+At 83% U-Net pruning, fine-tuning AudioLDM-M closed 44% of the CLAP gap to the unpruned model at 3.84 s and 82% at 10.24 s on AudioCaps. It closed 12% on hip-hop/rap prompts at 10.24 s.
+
+Human-CLAP and PANNs also showed larger gains at 10.24 s than at 3.84 s. Scoring only the first 3.84 s of longer clips still gave a larger CLAP gain than direct short generation (0.172 vs. 0.085).
+
+Long-clip scores can hide weaker recovery for short sounds. In audio signal processing and generative AI, we recommend reporting scores before and after fine-tuning, with the gain, for the intended durations and prompts.
+
+752C. Baseline and seeds
+We specified both checks before running them. The difference between gains at 10.24 s and 3.84 s was 0.162 with the released raw pruned checkpoint and 0.159 with our reconstruction. All three seeds showed a larger gain at 10.24 s.
+
+We will report the 10% chance per clip of an empty caption during generation for every system in the paper and both checks.
+
+752C. Interpretation and prompt samples
+About two-thirds of the extra gain on long clips restored the duration benefit that pruning removed. The rest took that benefit above the unpruned model's. At 65% pruning, estimates varied between samples with different prompts, eligibility rules and seeds. At 83%, both halves of the AudioCaps sample gave nearly the same estimate (post-hoc, Section 3.4).
+
+6696. Trimming
+Generating 10.24 s and keeping the first 3.84 s improved alignment over direct short generation. The longer generation needs a latent sequence 2.7 times as long, adding to the cost pruning aims to cut.
+
+6696. Reconstruction labels
+We will rewrite Section 2.1, distinguish the reconstruction names from the panels in Table 1, and add a diagram of the models and evaluation conditions.
+
+AAA3. Scope and listening
+The released checkpoints let us measure alignment on AudioLDM-M before and after fine-tuning. Section 3.5 describes informal listening. A controlled study would test perceived quality.
+
+AAA3. Training pilot
+Longer training clips narrowed the difference between gains at the two test lengths. If fine-tuning helped most at the training length, the difference would have grown. We will label the pilot exploratory (one run per duration, smaller budget).
+```
+
+**Accuracy.** Every claim is correct. The one new claim is "Human-CLAP and PANNs also showed larger gains at 10.24 s than at
+3.84 s", and it matches the submitted Table 1B. J for Human-CLAP is 0.185 [0.151, 0.220]. The two PANNs measures give KL
+1.56 [1.20, 1.92] and capture 0.67 [0.49, 0.85]. The other claims are covered by the earlier verification tables.
+
+**Coverage against the reviews.** The reviews are the text Gabriel pasted on 2026-12-07.
+
+| reviewer comment | answered in Gabriel's version? |
+|---|---|
+| 6696: limited contribution, low scientific interest | yes ("Contribution") |
+| 6696: music results far from usable | **no** |
+| 6696: trimming is trivial and the 10 s cost acceptable | yes ("Trimming") |
+| 6696: not fit for ICASSP because the text is confusing (Sec. 2.1, A/B vs. Table 1 A-C, no diagram) | yes ("Reconstruction labels"). But 6696, like the others, marked the work "clearly within scope", so the heading "ICASSP fit" answers a scope question nobody raised |
+| 752C: released raw pruned baseline; seeds ("would settle most of my concerns") | yes, but it does not say these are the two checks 752C named |
+| 752C: dense duration response; the pilot "mentioned but not really discussed" | the duration response yes; the pilot is answered only under AAA3, with no commitment to discuss it |
+| 752C: 65 % samples disagree | yes |
+| AAA3: one model family | yes (released checkpoints) |
+| AAA3: no controlled human evaluation | yes |
+| AAA3: pilot with one run and a small budget | yes |
+
+**Proposed version (398 words, ASCII).** It is grouped by reviewer: all 6696 items first, then 752C, then AAA3. It adds the
+missing music answer, states that the two checks are the ones 752C named, attaches the pilot to both 752C and AAA3, and renames
+the headings after the reviewers' own complaints. Every claim is either from the verified versions or is "they are far from
+usable" (agreement with the reviewer, no measurement).
+
+```text
+We thank the reviewers.
+
+6696. Significance
+We ask how much alignment fine-tuning restores across clip lengths and prompts.
+
+At 83% U-Net pruning, fine-tuning AudioLDM-M closed 44% of the CLAP gap to the unpruned model at 3.84 s and 82% at 10.24 s on AudioCaps. It closed 12% on hip-hop/rap prompts at 10.24 s.
+
+Human-CLAP and PANNs also showed the larger gain at 10.24 s. Scoring only the first 3.84 s of longer clips still gave a larger CLAP gain than direct short generation (0.172 vs. 0.085).
+
+Long-clip scores can hide weaker recovery for short sounds. We recommend reporting scores before and after fine-tuning, with the gain, for the intended durations and prompts.
+
+6696. Music outputs
+We agree they are far from usable and make no music-quality claim. The hip-hop/rap set tests whether recovery transfers beyond sound-event captions: it transferred much less (12%).
+
+6696. Trimming
+Trimming a 10.24 s generation improved alignment over direct 3.84 s generation, but needs a 2.7 times longer latent, adding to the cost pruning aims to cut.
+
+6696. Clarity
+We will rewrite Section 2.1, distinguish the reconstruction names from the panels in Table 1, and add a diagram of models and conditions.
+
+752C. Baseline and seeds
+We pre-specified both checks 752C said would settle most concerns. The difference between gains at 10.24 s and 3.84 s was 0.162 with the released raw pruned checkpoint and 0.159 with our reconstruction. All three seeds showed a larger gain at 10.24 s.
+
+We will report that every system, in the paper and both checks, had a 10% chance per clip of an empty caption.
+
+752C. Duration response and samples
+About two-thirds of the extra gain on long clips restored the duration benefit that pruning removed. The rest took that benefit above the unpruned model's. At 65%, estimates varied between samples with different prompts, eligibility rules and seeds. At 83%, both halves of the AudioCaps sample gave nearly the same estimate (post-hoc, Section 3.4).
+
+AAA3. Scope and listening
+The released checkpoints let us measure alignment on AudioLDM-M before and after fine-tuning. Section 3.5 describes informal listening. A controlled study would test perceived quality.
+
+AAA3, 752C. Training pilot
+Longer training clips narrowed the difference between the two gains. If fine-tuning helped most at the training length, the difference would have grown. We will discuss it with the duration response and label it exploratory (one run per duration, smaller budget).
+```
