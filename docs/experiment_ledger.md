@@ -2952,3 +2952,4 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
 * 2026-12-09 (MVD afternoon) | REBUTTAL-7536 review of Gabriel's scannable version 2 (399 words) | Every claim is correct (table in `docs/rebuttal_7536_draft.md`); the trimming sentence dropped "after fine-tuning" and still holds for both P and P+FT (`native_crop_analysis_result.json`).
   * Every negative comment of the three reviews now has a labelled answer.
   * One suggested edit (still 399 words): put the 82% AudioCaps contrast next to the 12% hip-hop/rap figure in the music answer.
+* 2026-12-09 (MVD afternoon) | REBUTTAL-7536 review of Gabriel's scannable version 3 (399 words) | Approved. Only the music answer changed: 12 % on hip-hop/rap vs 82 % on AudioCaps at 10.24 s (submitted Secs. 3.1, 3.3); the rest is version 2, already verified. Stored in `docs/rebuttal_7536_draft.md`.
