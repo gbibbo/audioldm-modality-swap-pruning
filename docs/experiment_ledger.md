@@ -2965,3 +2965,4 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
     * `sorted_indexes_dict.pkl` (public, fetched and md5-verified by `fetch_public_artifacts.sh`);
     * `.venv*`.
   * Lightning Studio not stopped by the agent: unreachable from this PC (CLI 410, SDK 403); Gabriel stops it from the web UI.
+* 2026-12-09 (MVD) | REPO-MERGE-MAIN | On Gabriel's go, `rebuttal/icassp2027-7536` was fast-forwarded into `main` (63 commits plus this record), so the GitHub front page shows the current README; no history was rewritten.
