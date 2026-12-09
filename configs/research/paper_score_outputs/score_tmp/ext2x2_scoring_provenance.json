@@ -1,0 +1,49 @@
+{
+ "longft": {
+  "checkpoint_sha256": "b4b1bddf81116cc4b78277671d78285d4ff14494efe98805de3564a649c5fec4",
+  "gen_commit": {
+   "sha": "5849339a67bb4fab61e7251de0cd34ac58ffbf1b",
+   "dirty": false
+  },
+  "sources": {
+   "ac_short": [
+    "/teamspace/jobs/r2-longft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_longft/gen"
+   ],
+   "ac_native": [
+    "/teamspace/jobs/r2-longft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_longft/gen"
+   ]
+  }
+ },
+ "denseft_n": {
+  "checkpoint_sha256": "deff115f5d16d57c568ae2ca8b8ac42d5bcab7518eb649f56d36471a37a6ccda",
+  "gen_commit": {
+   "sha": "5849339a67bb4fab61e7251de0cd34ac58ffbf1b",
+   "dirty": false
+  },
+  "sources": {
+   "ac_short": [
+    "/teamspace/jobs/r2-denseft-n/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_denseft_n/gen"
+   ],
+   "ac_native": [
+    "/teamspace/jobs/r2-denseft-n/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_denseft_n/gen"
+   ]
+  }
+ },
+ "denseft_s": {
+  "checkpoint_sha256": "379d5d6da1eac71ef450f8e5669f744bf8c39bc9b303de76784da02a03173502",
+  "gen_commit": {
+   "sha": "5849339a67bb4fab61e7251de0cd34ac58ffbf1b",
+   "dirty": false
+  },
+  "sources": {
+   "ac_short": [
+    "/teamspace/jobs/r2-denseft-s/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_denseft_s/gen"
+   ],
+   "ac_native": [
+    "/teamspace/jobs/r2-denseft-s-tail2/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_denseft_s_tail/gen",
+    "/teamspace/jobs/r2-denseft-s-tail/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_denseft_s_tail/gen",
+    "/teamspace/jobs/r2-denseft-s/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_denseft_s/gen"
+   ]
+  }
+ }
+}

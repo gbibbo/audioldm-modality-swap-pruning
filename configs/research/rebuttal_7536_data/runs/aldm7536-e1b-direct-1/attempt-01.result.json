@@ -1,0 +1,11 @@
+{
+ "job": "aldm7536-e1b-direct-1",
+ "attempt": 1,
+ "session": "e1b",
+ "outcome": "done",
+ "finished_utc": "2026-12-07T08:20:29Z",
+ "ref": "41543a82fd7f393a247e9cabc3746f14d71bc1aa",
+ "ops_sha": "d9eb474d400be07c4c416f4d5396242d8bbb8713",
+ "gpu": "T4",
+ "high_mem": true
+}

@@ -1,0 +1,572 @@
+{
+ "groups": [
+  {
+   "name": "dense_short_sev1__armd80",
+   "items": [
+    {
+     "caption": "Wind and then a short ambulance siren repeats several times",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p29_r0.wav",
+     "ytid": "AFgGoY8Ihhg",
+     "v1_1_prompt_index": 29,
+     "src_sha256": "ac3590d659e9abe0ac1f41d06311e6cce6397d651a2e407954d1012521617353"
+    },
+    {
+     "caption": "Repeated ticking culminates in a sliding click",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p67_r0.wav",
+     "ytid": "Y3lNEe-ZGF0",
+     "v1_1_prompt_index": 67,
+     "src_sha256": "14c3a56c920a43bc22a993706215ec6b85fb024db953f5d58a497f1aa3d69c7e"
+    },
+    {
+     "caption": "A male speech and metal clanging.",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p77_r0.wav",
+     "ytid": "T32kii824pA",
+     "v1_1_prompt_index": 77,
+     "src_sha256": "221dca3f0966239cc9e0ab9f5fa537eec5521b21d74ecf392454aa48be50cb0a"
+    },
+    {
+     "caption": "A train honks horn and passes by",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p70_r0.wav",
+     "ytid": "JHhEjsAkZoc",
+     "v1_1_prompt_index": 70,
+     "src_sha256": "38ba2741a9bb2b463a4125572e2cc5b6127050fce1df2d26f07162d08330b758"
+    },
+    {
+     "caption": "An infant and a woman laughing followed by someone spits then a woman talking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p25_r0.wav",
+     "ytid": "mWqH2xwjkYA",
+     "v1_1_prompt_index": 25,
+     "src_sha256": "9768fb6e4e4d17a2722b9e4cc5fba6de3480f1e9f1914a5a4f48909eaf4f5a32"
+    },
+    {
+     "caption": "Water hissing followed by a man breathing aloud then a toilet flushing",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p15_r0.wav",
+     "ytid": "AagLJkfrFMk",
+     "v1_1_prompt_index": 15,
+     "src_sha256": "7ce89df5cdab1cf6de55a4c27c277f8b91d155b6333ac90f348f5ad1d81a0c36"
+    },
+    {
+     "caption": "A man and a woman talking followed by a bell ringing and a cat meowing as a crowd of people applaud",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p61_r0.wav",
+     "ytid": "fwhkCnOeyC0",
+     "v1_1_prompt_index": 61,
+     "src_sha256": "d02f36dc128d0a33b5e9c6f2525e6e898145e986ee03d496b31378817dad5af4"
+    },
+    {
+     "caption": "A vehicle engine running idle then revving as a crowd of people talk in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p44_r0.wav",
+     "ytid": "eUecAF626A8",
+     "v1_1_prompt_index": 44,
+     "src_sha256": "a1ea49cc54444bddeca6355ddfbc6e7479bb08f136e16adc6f6fe0bf17b271be"
+    },
+    {
+     "caption": "A vehicle motor running idle followed by a car horn honking then a group of men groaning",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p45_r0.wav",
+     "ytid": "0UJtGcoPYa0",
+     "v1_1_prompt_index": 45,
+     "src_sha256": "56035890af48e352152b2763e8af4b4a241c2e6039ec08e14f3e78c53563dacc"
+    },
+    {
+     "caption": "A gun cocking then firing as metal clanks on a hard surface followed by a man talking during an electronic laser effect as gunshots and explosions go off in the distance",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p5_r0.wav",
+     "ytid": "-NrFeH-kBSM",
+     "v1_1_prompt_index": 5,
+     "src_sha256": "86c57c29b3630de1df6968f5b216bf18c5b67b36c4e20a2ec6f73b2007c1e04d"
+    },
+    {
+     "caption": "Clip-clop of horse with an engine idling in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p49_r0.wav",
+     "ytid": "7bO0AJI-ihs",
+     "v1_1_prompt_index": 49,
+     "src_sha256": "d51f79d70467fee618071d74229928f0578f0701340cac3fee0bc167b0620ae2"
+    },
+    {
+     "caption": "Race cars are racing and skidding tires",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p16_r0.wav",
+     "ytid": "LvhvAA11oxE",
+     "v1_1_prompt_index": 16,
+     "src_sha256": "71d81f3daa90b3e3c0391fd71df6df1be1f733d6b9fd5acac0f318233e0e5161"
+    },
+    {
+     "caption": "A man speaking followed by a crowd applauding and cheering",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p74_r0.wav",
+     "ytid": "L_CNz9Vrtkw",
+     "v1_1_prompt_index": 74,
+     "src_sha256": "52e998291f9fa49958c9787d9a647d75fe249a96d420afef68da810d961e516e"
+    },
+    {
+     "caption": "Water trickling with man speaking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p76_r0.wav",
+     "ytid": "sVYTOURVsQ0",
+     "v1_1_prompt_index": 76,
+     "src_sha256": "bb837acf6f0f2a4e912ed47783c06f4aa5bdab600a7d4cfce2db4953d089d345"
+    },
+    {
+     "caption": "Wood being scraped along with mechanical sounds",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p91_r0.wav",
+     "ytid": "Xz56Q2Q5j5c",
+     "v1_1_prompt_index": 91,
+     "src_sha256": "d350b88b26597f5e087d9dce5abb05b9b368a54531d11a0d2ee9dafdddc42551"
+    },
+    {
+     "caption": "A baby is crying and a person sneezes then another person speaks",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p10_r0.wav",
+     "ytid": "6aWnK1GyeJY",
+     "v1_1_prompt_index": 10,
+     "src_sha256": "82798b6df897552c0b54cc5c785e8409016810a768f5fd2f1b832a431b33b4a3"
+    },
+    {
+     "caption": "Rhythmic ticking is occurring",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p9_r0.wav",
+     "ytid": "3wV3ST-c4PE",
+     "v1_1_prompt_index": 9,
+     "src_sha256": "3c79cae9f1d2b9fa3916a252c6f0417db190ed188dbe4cfe41bc91c75294ca3b"
+    },
+    {
+     "caption": "An animal makes squeaking noises with buzzing background sounds, and a dog barks",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p58_r0.wav",
+     "ytid": "NwoBDrTlbTI",
+     "v1_1_prompt_index": 58,
+     "src_sha256": "68a1a1afe0a914076123e1bdf824ab7882d06bb615781c2304299cca65cf6f7e"
+    },
+    {
+     "caption": "An adult male speaks, a tapping sound occurs, and frogs croak",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p31_r0.wav",
+     "ytid": "2ABngPM3raQ",
+     "v1_1_prompt_index": 31,
+     "src_sha256": "67ab017bc7a49db9f320e73f6b9ba4cfead6fc7b013fdd09c8ba39d17c6868b0"
+    },
+    {
+     "caption": "An adult speaks over a telephone and then an adult male speaks, and this pattern repeats three times",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p4_r0.wav",
+     "ytid": "7QN3lwOzfdg",
+     "v1_1_prompt_index": 4,
+     "src_sha256": "efd79f1480b53c49411dce269543c0024efc187c78a743b1a338afea0e5c0023"
+    },
+    {
+     "caption": "Burping and laughing by girls with distant speaking of a television",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p28_r0.wav",
+     "ytid": "PMMdAKZxI_I",
+     "v1_1_prompt_index": 28,
+     "src_sha256": "127a18a577bf8237497c3c28bc4ae6dd38bfc6ecc941fa9a50b2ea4d6d54ac01"
+    },
+    {
+     "caption": "An aircraft taking off with some wind noises in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p32_r0.wav",
+     "ytid": "kF1KWybdRpM",
+     "v1_1_prompt_index": 32,
+     "src_sha256": "bf06e8923d8f052e5b3f3f22b6a426beea981daa9c136f0ef1c51d23ed45c6de"
+    },
+    {
+     "caption": "A man speaks with low speech in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p68_r0.wav",
+     "ytid": "-mhFGevxLUg",
+     "v1_1_prompt_index": 68,
+     "src_sha256": "11c09488c748a4162cd5ac1ab317e8f9c70ac740c44b9396419e7b48da748e58"
+    },
+    {
+     "caption": "A hum of a train engine passing with a blowing horn",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p54_r0.wav",
+     "ytid": "7JWHbs3gu1w",
+     "v1_1_prompt_index": 54,
+     "src_sha256": "d24a265383e1bd77acdfef3930263f69462ab8dd84c3627b4912b2ea153105c9"
+    },
+    {
+     "caption": "A maniacal laugh followed by a crying baby",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p34_r0.wav",
+     "ytid": "h0M4RS8p_mo",
+     "v1_1_prompt_index": 34,
+     "src_sha256": "f977d7576fb910620d31107b8b86745069036e028e4816816dab6288a97a35e7"
+    },
+    {
+     "caption": "A woman talking as a door closes shut followed by another woman talking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p36_r0.wav",
+     "ytid": "3IScngdQA4I",
+     "v1_1_prompt_index": 36,
+     "src_sha256": "8dba716a47982b84ea7c085ca5639cba4e97c304ca5da2d3b98a4404dff40ee3"
+    },
+    {
+     "caption": "The hiss of spraying",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p71_r0.wav",
+     "ytid": "IKnx3hJv1bs",
+     "v1_1_prompt_index": 71,
+     "src_sha256": "f24760ce208e745756328ddae16f45b07347be047e0d6b35eea2e62c83ecff18"
+    },
+    {
+     "caption": "A wind blows as a man speaks outside",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p0_r0.wav",
+     "ytid": "QTSKjweEWew",
+     "v1_1_prompt_index": 0,
+     "src_sha256": "e2402b387d83e328b0be5a8c752150fa06736fab14c3237b4a4d7142aa39a3a5"
+    },
+    {
+     "caption": "Mechanical humming with pigeons cooing and a person speaking briefly",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p24_r0.wav",
+     "ytid": "3VHpLxtd498",
+     "v1_1_prompt_index": 24,
+     "src_sha256": "5c4ad6089fd5c3d913b0b37b531f42decc9f3435db027d281ea73976a523bcab"
+    },
+    {
+     "caption": "A baby cries and a small child speaks",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p33_r0.wav",
+     "ytid": "bJMMp6PLKqM",
+     "v1_1_prompt_index": 33,
+     "src_sha256": "1a25946245457fadafd9db6af91f6273722d55cf48b3f5387614d18bab6996a4"
+    },
+    {
+     "caption": "A man talking followed by a camera muffling and footsteps shuffling then wood lightly clanking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p82_r0.wav",
+     "ytid": "3wrdPAeqjVI",
+     "v1_1_prompt_index": 82,
+     "src_sha256": "e3c692b6e29ed370105314fa304f7ed4bd6ca9589f84b9288f317385148ead4d"
+    },
+    {
+     "caption": "Several church bells ringing",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p66_r0.wav",
+     "ytid": "H7rd9bZtbgc",
+     "v1_1_prompt_index": 66,
+     "src_sha256": "faff580b8598333b45cb8db60155054d54f127289adeab055278b2f5bb455995"
+    },
+    {
+     "caption": "A bus engine running as several vehicles pass by and car horns honk in the distance",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p84_r0.wav",
+     "ytid": "HUwXtfYRFwk",
+     "v1_1_prompt_index": 84,
+     "src_sha256": "0c7a6bdcb55075099bc8c7bb115968a63bc725d4352c5886e0061f1d526d4c83"
+    },
+    {
+     "caption": "A faucet pouring water as a plastic container fills with liquid and scrubbing against a plastic surface while water trickles",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p7_r0.wav",
+     "ytid": "r2djvq1vc68",
+     "v1_1_prompt_index": 7,
+     "src_sha256": "b3188d15fd524670984d140ad59a0d433fba7fef3790956869ff5d2c664498ea"
+    },
+    {
+     "caption": "Explosion followed by man speaking a short bit of music at the end",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p60_r0.wav",
+     "ytid": "Ni3dIj90Oa4",
+     "v1_1_prompt_index": 60,
+     "src_sha256": "38e4fce6523be86a5e6ccacf25fbaf4ed8df0440501fbc25b95daf9dd6212ba3"
+    },
+    {
+     "caption": "An aircraft engine running as a crowd of people talk in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p92_r0.wav",
+     "ytid": "EUZaxaWqhwg",
+     "v1_1_prompt_index": 92,
+     "src_sha256": "0de63d85fea69a4128dd6232877f2a0eeb4ee1d4b2fe2889d072566dbeef96cf"
+    },
+    {
+     "caption": "A motorcycle engine running idle while two men communicate with each other",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p53_r0.wav",
+     "ytid": "JmWaRt8-u0s",
+     "v1_1_prompt_index": 53,
+     "src_sha256": "d5e7327ad141a48d1e1efeccc57b8932e8e427f4f8b4ce23dcff14f24782cc6f"
+    },
+    {
+     "caption": "Wood lightly shuffling as insects buzz and birds chirp in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p73_r0.wav",
+     "ytid": "g5l3Bz6lWnc",
+     "v1_1_prompt_index": 73,
+     "src_sha256": "ebab99539f1e6dc211fb63cc3ed82dc207995ce9592eed662d8d53f620b618ce"
+    },
+    {
+     "caption": "A duck quacking and a bird chirping followed by footsteps on a wooden surface then a man talking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p51_r0.wav",
+     "ytid": "bmEF-c-M174",
+     "v1_1_prompt_index": 51,
+     "src_sha256": "a3bf9839e549ae73904374831da76298edfe1a6dbdbd1c59a17ae7058f63d7eb"
+    },
+    {
+     "caption": "A man is speaking with the wind blowing in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p20_r0.wav",
+     "ytid": "fmEft49sPfE",
+     "v1_1_prompt_index": 20,
+     "src_sha256": "2ce1ae1338e95bb7a5661d9ca66e346b4313438bb2582d8af8a0b43ba66769bb"
+    },
+    {
+     "caption": "A man talking as a dog barks in the distance while wind blows into a microphone",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p87_r0.wav",
+     "ytid": "D2Xc_jZllDY",
+     "v1_1_prompt_index": 87,
+     "src_sha256": "10ae1e24f846015ac573ea8184f694eb90cfae9c96f8e5e29797a6fef477486b"
+    },
+    {
+     "caption": "Males speaking and then a clock ticks twice",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p94_r0.wav",
+     "ytid": "ArHiac57pVk",
+     "v1_1_prompt_index": 94,
+     "src_sha256": "f13c47d5c7c3db8c94ac52fda98a0a8a401192edbeacbbfa0a85c48b6455f336"
+    },
+    {
+     "caption": "A man talking then meowing and hissing",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p23_r0.wav",
+     "ytid": "PLHXGDnig4M",
+     "v1_1_prompt_index": 23,
+     "src_sha256": "54b2da773343afe9f1399662e997c8894703db6a456ad57a933ed08319969557"
+    },
+    {
+     "caption": "An adult male speaks, a bird chirps harshly, and then the adult male and an adult female speak",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p47_r0.wav",
+     "ytid": "y-RSojxgkDo",
+     "v1_1_prompt_index": 47,
+     "src_sha256": "73c532921218ae52fefbed68762de2df07cbdcc8d7aa3cab322cde017bb53c9b"
+    },
+    {
+     "caption": "A woman speaking then coughing as a river stream flows followed by a series of plastic clacking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p18_r0.wav",
+     "ytid": "zF3xXn6NTyU",
+     "v1_1_prompt_index": 18,
+     "src_sha256": "5929f18fea1d0a0de236c9bd2d8d5ca0f886176d062e3a5a59e2c15f10e38921"
+    },
+    {
+     "caption": "An idle helicopter engine running",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p83_r0.wav",
+     "ytid": "IhvXtS9-IxM",
+     "v1_1_prompt_index": 83,
+     "src_sha256": "39eb2b6e47b61bd7c04a1807be7fbad0e6266cd5e2dbfc7e49f0fa7215365ff5"
+    },
+    {
+     "caption": "A person sneezes and then speaks with clock ticking in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p27_r0.wav",
+     "ytid": "f8WPf5F22xI",
+     "v1_1_prompt_index": 27,
+     "src_sha256": "c13d2e4dfbae40466e814f9ff803cf770993337f3ff3ea0e908b407e07a00888"
+    },
+    {
+     "caption": "Eructation sounds in slow motion followed by speech in slow motion",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p8_r0.wav",
+     "ytid": "emGPabOePzA",
+     "v1_1_prompt_index": 8,
+     "src_sha256": "95a1a0c0fba107b480676c575f05cf86bd109386e8c61d542ac808a314fdca72"
+    },
+    {
+     "caption": "One long chime",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p19_r0.wav",
+     "ytid": "CMUuelJFJ7Q",
+     "v1_1_prompt_index": 19,
+     "src_sha256": "d8990b3d278839c85ee44d5336ac2db1a31109640530dcf05011411878977d7e"
+    },
+    {
+     "caption": "Metal clanking followed by plastic rattling and air spraying with a group of people talking faintly in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p64_r0.wav",
+     "ytid": "n-JyOqYSLQM",
+     "v1_1_prompt_index": 64,
+     "src_sha256": "6ead249add1882ad4d39bf86fe2583d5366ba4aa6b014cdb21c0f6bf4ac35ce6"
+    },
+    {
+     "caption": "A person is sawing wood and music is playing in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p43_r0.wav",
+     "ytid": "ZYWCwfCkBp4",
+     "v1_1_prompt_index": 43,
+     "src_sha256": "8205bb78e1d8f9802b58a0c04a6d4ef109e4bb96b5593b7f5498b7e73d621b67"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p12_r0.wav",
+     "ytid": "YIqpIjjee00",
+     "v1_1_prompt_index": 12,
+     "src_sha256": "b9aca7c74045075c474d232efb00b9f44e030ddcd3033cec340130924efd97a4"
+    },
+    {
+     "caption": "Hissing spray is occurring, and liquid is pattering on a surface",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p57_r0.wav",
+     "ytid": "Dc2WEiRk0rA",
+     "v1_1_prompt_index": 57,
+     "src_sha256": "cbfbcf76e96c5910477797acbde639658ceb51e8948ebc9e74f502dae8c1ab2e"
+    },
+    {
+     "caption": "A man is talking as water is running along with tapping noises",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p3_r0.wav",
+     "ytid": "LVvS3s9dFKw",
+     "v1_1_prompt_index": 3,
+     "src_sha256": "ac6e160a8f55e303004ea28c910bc7c741ccf92b6797a2e2c640f68557306e37"
+    },
+    {
+     "caption": "A man talking then another man talking followed by a group of people laughing then another man talking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p41_r0.wav",
+     "ytid": "bUTOsLXYyxg",
+     "v1_1_prompt_index": 41,
+     "src_sha256": "2fa2bb94b7a954cee7d1913bca3c0a3ebf33c570ad2e9dccb94dba84a80e71ac"
+    },
+    {
+     "caption": "Whimpering of several small dogs",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p26_r0.wav",
+     "ytid": "pHNMcX-9FDs",
+     "v1_1_prompt_index": 26,
+     "src_sha256": "fa063d3a2006fba59fae49b0597d40fd2dbd7497aada19c977db8f63987bf68f"
+    },
+    {
+     "caption": "Humming noise then sneezing and coughing",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p63_r0.wav",
+     "ytid": "TQr9v-PQOc4",
+     "v1_1_prompt_index": 63,
+     "src_sha256": "92eb79dc85697e78b9cbf6c965ac5af2b18deb67598b02fa9830350afa61fb3b"
+    },
+    {
+     "caption": "Digital beeping followed by rapid vibrations and humming",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p80_r0.wav",
+     "ytid": "A0E_UiD-fR4",
+     "v1_1_prompt_index": 80,
+     "src_sha256": "aeacec25499177981036836e27c53b470d52ef71b551e93cb49a03873fb5ddec"
+    },
+    {
+     "caption": "A domestic pet is making noises and a baby cries",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p1_r0.wav",
+     "ytid": "O90Qy2xG6oA",
+     "v1_1_prompt_index": 1,
+     "src_sha256": "20a56648979eff78043c36c2aa7af4e56f2a21c1bc4392d1d741274797fa9113"
+    },
+    {
+     "caption": "A man speaking as vehicles drive by and leaves rustling",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p46_r0.wav",
+     "ytid": "-SkjbQVgJ0M",
+     "v1_1_prompt_index": 46,
+     "src_sha256": "802f21bf92f0d770546149fc8f4c9632d257752e909cf751621edc04d4957517"
+    },
+    {
+     "caption": "Rustling and shaking followed by a horn and gusts of wind",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p37_r0.wav",
+     "ytid": "B8rdur4aams",
+     "v1_1_prompt_index": 37,
+     "src_sha256": "0c815a49efd6fbabeecf072ab1dc4649a73117fc04dfbb95c21e4da598f8e923"
+    },
+    {
+     "caption": "Paper is crinkling and crumpling, and thumping occurs",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p35_r0.wav",
+     "ytid": "pgq2KPX5_SA",
+     "v1_1_prompt_index": 35,
+     "src_sha256": "0f0ab92ec3adbf5c671b3e5aaddf6db675d1a81714a35a0859308923b5966439"
+    },
+    {
+     "caption": "Rapid gunfire with far away voice",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p65_r0.wav",
+     "ytid": "6NBPiArs2-w",
+     "v1_1_prompt_index": 65,
+     "src_sha256": "a6f4ddd6a88f825d523be1d7d8ab2f33a12fa55a312e77048054bd33683f3745"
+    },
+    {
+     "caption": "A man speaks with distant traffic passing and some nearby rattling",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p40_r0.wav",
+     "ytid": "Xf5LjaE_JQ0",
+     "v1_1_prompt_index": 40,
+     "src_sha256": "2a52a15f6eb417045f89ff7fc062a8b3062d853081b536ee1bf3d8f28dc5242b"
+    },
+    {
+     "caption": "Ocean waves crashing and water trickling",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p59_r0.wav",
+     "ytid": "fPqj3nnwQOI",
+     "v1_1_prompt_index": 59,
+     "src_sha256": "533130650714eba62a6ac25027dd8cc6f74cd97c1014b056960baa4ff0b8de3c"
+    },
+    {
+     "caption": "A mid-size motor vehicle engine is revving repeatedly, while people talk in the background",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p2_r0.wav",
+     "ytid": "_ezm-TpKj1w",
+     "v1_1_prompt_index": 2,
+     "src_sha256": "101c91ea73db48827c14bf32a784b47258f4c209cd7399389e09b543350163be"
+    },
+    {
+     "caption": "Waves and wind rake a shore",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p13_r0.wav",
+     "ytid": "1e98HeU9Vrg",
+     "v1_1_prompt_index": 13,
+     "src_sha256": "f29c9192d9df884b3b742893c60dace589b7e8ab56f93b98377b099c5985ea43"
+    },
+    {
+     "caption": "Rain falls, tapping on metal, a vehicle runs in the distance, the tapping sound fades as the rain continues",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p79_r0.wav",
+     "ytid": "bAqgL5dCQOE",
+     "v1_1_prompt_index": 79,
+     "src_sha256": "46663d646e45783c4d36e969736e6cc94f6dffb69924d70528f68f7f0b021966"
+    },
+    {
+     "caption": "A man speaks nearby and another speaks over the phone",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p62_r0.wav",
+     "ytid": "KnsKf9KoNds",
+     "v1_1_prompt_index": 62,
+     "src_sha256": "74bc98df702dca37f6d9aad06792c573840420cc4ef97c2e3e824cfc7cf3cce8"
+    },
+    {
+     "caption": "An idle vehicle engine running followed by a gear cranking then revving",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p90_r0.wav",
+     "ytid": "3fomsZXG3aM",
+     "v1_1_prompt_index": 90,
+     "src_sha256": "23cc61b95016a27fd6a741110a04a0414cbfb9958a473a837dd948bbcd524dc6"
+    },
+    {
+     "caption": "People are giggling, and a man speaks",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p42_r0.wav",
+     "ytid": "b1PXsfgQw5w",
+     "v1_1_prompt_index": 42,
+     "src_sha256": "ef8dd016400ad3e7a7047eee6ebfd29e9440db6916c0749717c5bfe4ab884eb9"
+    },
+    {
+     "caption": "U'A clock ticking followed by a cuckoo bird cooing then music playing.",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p39_r0.wav",
+     "ytid": "OxUVcZmeiyI",
+     "v1_1_prompt_index": 39,
+     "src_sha256": "1782844c3571c072742c5efc69e32d265888eda00494d6cc74e44ca86a71c0bd"
+    },
+    {
+     "caption": "A man speaking continuously",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p11_r0.wav",
+     "ytid": "C8kR19NvynA",
+     "v1_1_prompt_index": 11,
+     "src_sha256": "3c1b7855388997e65be89cb769d7ed58f8ecc2c2c5aa0796e24ded90b8778d14"
+    },
+    {
+     "caption": "Wind blowing followed by people speaking then a loud burst of thunder",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p69_r0.wav",
+     "ytid": "dxow2DcTrwk",
+     "v1_1_prompt_index": 69,
+     "src_sha256": "d5c09c5cc8a7462a3a56c7659d0d20c8622bcf0e990b430ecfe6c89bb44709ac"
+    },
+    {
+     "caption": "Birds chirping and then a dog barking and a duck quaking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p6_r0.wav",
+     "ytid": "a3GzZKxUTy8",
+     "v1_1_prompt_index": 6,
+     "src_sha256": "e1783ceff3daaaa7035876ad36d629771f2c39b849d9c82f67851f32f16460d7"
+    },
+    {
+     "caption": "Bells ringing with voices in background and wind blowing",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p75_r0.wav",
+     "ytid": "c0IggDOisOo",
+     "v1_1_prompt_index": 75,
+     "src_sha256": "ded7fd5d1a3453b439a0d99e27b9eb02aa95a1cfd5e70b10dd83561fed891eb0"
+    },
+    {
+     "caption": "A woman speaking",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p88_r0.wav",
+     "ytid": "7WkB6pflr6o",
+     "v1_1_prompt_index": 88,
+     "src_sha256": "3fa2c6a0b5fa7ab6e919489fa02de9fa90ba87d43613db854529c1fadf224810"
+    },
+    {
+     "caption": "A man shouting then laughing as wind blows heavily into a microphone",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p22_r0.wav",
+     "ytid": "twFypUcdgRc",
+     "v1_1_prompt_index": 22,
+     "src_sha256": "54dc087228eafd8405d239d39d4d9cfaa0a532646d83e1afb600c453e550fce9"
+    },
+    {
+     "caption": "Mid frequency of multiple people in the distance talking and yelling, followed by coughing",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p85_r0.wav",
+     "ytid": "A2mcp0N__7U",
+     "v1_1_prompt_index": 85,
+     "src_sha256": "50f89d8480cb7d0bcbe1399d0b0936dc858f4ec368a570774ed581691a1b0d2f"
+    },
+    {
+     "caption": "A man talking as footsteps run on concrete followed by a series of gunshots firing a gun cocking while another man talks in the background before a dog growls",
+     "wav": "/teamspace/jobs/reversal-v11-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_v1_1_gen/dense_noadapter_p30_r0.wav",
+     "ytid": "y93cZqNCtks",
+     "v1_1_prompt_index": 30,
+     "src_sha256": "585962cce6883fef4f00cf2da6c4b063f6917dec17c7febe4d76dccb70bd08d8"
+    }
+   ]
+  }
+ ],
+ "convention": "ONE seed-once 80-item fused-CLAP call, subset_prompt_index order 0..79 \u2014 identical to the Arm-D short/native groups and to the xsev dense-native group",
+ "source": "existing V1.1 dense r0 3.84 s WAVs (job reversal-v11-gen-1); no new generation",
+ "subset_sha256": "ce5fad11221ec0ab3302b7f31420dd34e9afc3b3315ade01261c6ad63e7cc25e"
+}

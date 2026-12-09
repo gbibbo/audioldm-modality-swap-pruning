@@ -1,6 +1,23 @@
 # REBUTTAL-7536 status (living file; a new agent can take over from this file alone)
 
-Updated: 2026-12-07 13:35Z (10:35 Montevideo).
+Updated: 2026-12-09 (Montevideo). **Closed: the author response was submitted by Gabriel on 2026-12-09.**
+
+## 2026-12-09: response submitted, hand-over
+
+* Response: submitted by Gabriel. The last text reviewed and approved is "Gabriel's scannable version 3" (399 words) in
+  `docs/rebuttal_7536_draft.md`; the exact submitted text is held in the ICASSP system.
+* Hand-over before the Windows working copy is deleted. Now versioned:
+  * the paper's per-prompt scorer outputs: `configs/research/paper_score_outputs/` (42 files plus 9 frozen generation
+    manifests, `SHA256SUMS`);
+  * the 4 frozen r0 cell manifests and the raw log of every direct Colab attempt:
+    `configs/research/rebuttal_7536_data/manifests_r0_frozen/` and `runs/`.
+* Kept out of Git by rule:
+  * WAVs: the paper clips are on the Lightning Studio and in `frozen_7536.tar` (sha256 `562a8e5a…`); the rebuttal clips
+    are on `erclm:gpuq-test/audioldm-7536/gen/`;
+  * checkpoints (`scripts/research/fetch_public_artifacts.sh`);
+  * environments.
+* Not done from this PC: stopping the Lightning Studio, because Lightning is unreachable here (CLI 410, SDK 403; see the
+  memory note of 2026-12-03). Gabriel stops it from the web UI.
 
 ## Read first
 

@@ -1,0 +1,1189 @@
+{
+ "groups": [
+  {
+   "name": "pruned2_A__ac_short_pub",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p0_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p1_r0.wav"
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p2_r0.wav"
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p3_r0.wav"
+    },
+    {
+     "caption": "Leaves rustling in the wind with dogs barking and birds chirping",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p4_r0.wav"
+    },
+    {
+     "caption": "Birds chirping in the foreground and background as a dog barks in the distance",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p5_r0.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p6_r0.wav"
+    },
+    {
+     "caption": "A woman is speaking as surface is scratched followed by ticktock sounds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p7_r0.wav"
+    },
+    {
+     "caption": "A toy helicopter flying followed by wind blowing into a microphone",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p8_r0.wav"
+    },
+    {
+     "caption": "Hissing and clinking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p9_r0.wav"
+    },
+    {
+     "caption": "Hissing with people speaking and some rattling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p10_r0.wav"
+    },
+    {
+     "caption": "Echoing male speech, laughter and applause",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p11_r0.wav"
+    },
+    {
+     "caption": "Wind blows and a man speaks followed by a goat bleating",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p12_r0.wav"
+    },
+    {
+     "caption": "Male voice speaking briefly followed by drilling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p13_r0.wav"
+    },
+    {
+     "caption": "Continuous rainfall",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p14_r0.wav"
+    },
+    {
+     "caption": "People speak with passing traffic",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p15_r0.wav"
+    },
+    {
+     "caption": "Food and oil sizzling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p16_r0.wav"
+    },
+    {
+     "caption": "A vehicle running idle then stuttering",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p17_r0.wav"
+    },
+    {
+     "caption": "An adult male is speaking and an audience is laughing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p18_r0.wav"
+    },
+    {
+     "caption": "An engine running with a male speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p19_r0.wav"
+    },
+    {
+     "caption": "An engine running and a horn",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p20_r0.wav"
+    },
+    {
+     "caption": "An engine idling consistently",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p21_r0.wav"
+    },
+    {
+     "caption": "A bird sings followed by drumming",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p22_r0.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a person blowing air then a man speaking as light rock music plays in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p23_r0.wav"
+    },
+    {
+     "caption": "A man talking as a kid yells followed by an aircraft flying in the distance as wind blows into a microphone",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p24_r0.wav"
+    },
+    {
+     "caption": "A man talking as another man speaks through a megaphone as wind blows into a microphone and a vehicle engine runs",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p25_r0.wav"
+    },
+    {
+     "caption": "An baby laughing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p26_r0.wav"
+    },
+    {
+     "caption": "A man speaking with intermittent metal scraping.",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p27_r0.wav"
+    },
+    {
+     "caption": "Oinking and squealing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p28_r0.wav"
+    },
+    {
+     "caption": "A car engine revs and then shuts off",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p29_r0.wav"
+    },
+    {
+     "caption": "High frequency humming slows down and stops then begins again",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p30_r0.wav"
+    },
+    {
+     "caption": "Several loud burps",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p31_r0.wav"
+    },
+    {
+     "caption": "Sheep bleat and a woman speaks",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p32_r0.wav"
+    },
+    {
+     "caption": "Rain noise on surface as men are speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p33_r0.wav"
+    },
+    {
+     "caption": "Motorboat motor and high winds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p34_r0.wav"
+    },
+    {
+     "caption": "A stream burbles while a man speaks",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p35_r0.wav"
+    },
+    {
+     "caption": "A man screaming followed by slamming against a metal object proceeded by a man talking cardboard tumbles on a hard surface as a truck engine runs idle in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p36_r0.wav"
+    },
+    {
+     "caption": "A person breathes heavily and sneezes",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p37_r0.wav"
+    },
+    {
+     "caption": "A vehicle accelerates and then slows down",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p38_r0.wav"
+    },
+    {
+     "caption": "A crowd applauds, and faint speech occurs",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p39_r0.wav"
+    },
+    {
+     "caption": "An adult male is speaking and a bus hisses",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p40_r0.wav"
+    },
+    {
+     "caption": "Sheep baaing with young female voice and wind gusts",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p41_r0.wav"
+    },
+    {
+     "caption": "An adult female is speaking and her voice is amplified",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p42_r0.wav"
+    },
+    {
+     "caption": "A girl speaking with plastic crinkling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p43_r0.wav"
+    },
+    {
+     "caption": "Distant humming followed by men speaking over a radio",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p44_r0.wav"
+    },
+    {
+     "caption": "Hissing of a steam engine train",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p45_r0.wav"
+    },
+    {
+     "caption": "A truck revs up and moves, then men talk",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p46_r0.wav"
+    },
+    {
+     "caption": "A man mimics goat bleating",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p47_r0.wav"
+    },
+    {
+     "caption": "An engine revs several times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p48_r0.wav"
+    },
+    {
+     "caption": "A man speaking on a microphone followed by a crowd of people laughing then applauding",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p49_r0.wav"
+    },
+    {
+     "caption": "A person briefly talks followed quickly by toilet flushing and another voice from another person",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p50_r0.wav"
+    },
+    {
+     "caption": "A car idling and revving",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p51_r0.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a large motor running as wood is being sawed",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p52_r0.wav"
+    },
+    {
+     "caption": "Wind blowing hard and waves crashing and splashing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p53_r0.wav"
+    },
+    {
+     "caption": "A train running on railroad tracks as a train horn blows and steam hisses",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p54_r0.wav"
+    },
+    {
+     "caption": "Cat meowing sadly",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p55_r0.wav"
+    },
+    {
+     "caption": "A loud engine idles followed by an increase and decrease in the engine sounds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p56_r0.wav"
+    },
+    {
+     "caption": "Several ducks quack and chirp as men speak and wind blows",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p57_r0.wav"
+    },
+    {
+     "caption": "A liquid gurgles as it drains",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p58_r0.wav"
+    },
+    {
+     "caption": "Rain lightly falling while water trickles and splashes followed by wind blowing into a microphone then thunder roaring in the distance",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p59_r0.wav"
+    },
+    {
+     "caption": "Vehicles driving by as people talk in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p60_r0.wav"
+    },
+    {
+     "caption": "People are whispering, and a horn sounds followed by laughter",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p61_r0.wav"
+    },
+    {
+     "caption": "A young boy talking as a baby is yelling with several slaps on a hard surface",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p62_r0.wav"
+    },
+    {
+     "caption": "Artillery cannons firing several times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_short_pub_p63_r0.wav"
+    }
+   ]
+  },
+  {
+   "name": "recovered2__ac_short_pub",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p0_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p1_r0.wav"
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p2_r0.wav"
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p3_r0.wav"
+    },
+    {
+     "caption": "Leaves rustling in the wind with dogs barking and birds chirping",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p4_r0.wav"
+    },
+    {
+     "caption": "Birds chirping in the foreground and background as a dog barks in the distance",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p5_r0.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p6_r0.wav"
+    },
+    {
+     "caption": "A woman is speaking as surface is scratched followed by ticktock sounds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p7_r0.wav"
+    },
+    {
+     "caption": "A toy helicopter flying followed by wind blowing into a microphone",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p8_r0.wav"
+    },
+    {
+     "caption": "Hissing and clinking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p9_r0.wav"
+    },
+    {
+     "caption": "Hissing with people speaking and some rattling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p10_r0.wav"
+    },
+    {
+     "caption": "Echoing male speech, laughter and applause",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p11_r0.wav"
+    },
+    {
+     "caption": "Wind blows and a man speaks followed by a goat bleating",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p12_r0.wav"
+    },
+    {
+     "caption": "Male voice speaking briefly followed by drilling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p13_r0.wav"
+    },
+    {
+     "caption": "Continuous rainfall",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p14_r0.wav"
+    },
+    {
+     "caption": "People speak with passing traffic",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p15_r0.wav"
+    },
+    {
+     "caption": "Food and oil sizzling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p16_r0.wav"
+    },
+    {
+     "caption": "A vehicle running idle then stuttering",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p17_r0.wav"
+    },
+    {
+     "caption": "An adult male is speaking and an audience is laughing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p18_r0.wav"
+    },
+    {
+     "caption": "An engine running with a male speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p19_r0.wav"
+    },
+    {
+     "caption": "An engine running and a horn",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p20_r0.wav"
+    },
+    {
+     "caption": "An engine idling consistently",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p21_r0.wav"
+    },
+    {
+     "caption": "A bird sings followed by drumming",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p22_r0.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a person blowing air then a man speaking as light rock music plays in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p23_r0.wav"
+    },
+    {
+     "caption": "A man talking as a kid yells followed by an aircraft flying in the distance as wind blows into a microphone",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p24_r0.wav"
+    },
+    {
+     "caption": "A man talking as another man speaks through a megaphone as wind blows into a microphone and a vehicle engine runs",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p25_r0.wav"
+    },
+    {
+     "caption": "An baby laughing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p26_r0.wav"
+    },
+    {
+     "caption": "A man speaking with intermittent metal scraping.",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p27_r0.wav"
+    },
+    {
+     "caption": "Oinking and squealing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p28_r0.wav"
+    },
+    {
+     "caption": "A car engine revs and then shuts off",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p29_r0.wav"
+    },
+    {
+     "caption": "High frequency humming slows down and stops then begins again",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p30_r0.wav"
+    },
+    {
+     "caption": "Several loud burps",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p31_r0.wav"
+    },
+    {
+     "caption": "Sheep bleat and a woman speaks",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p32_r0.wav"
+    },
+    {
+     "caption": "Rain noise on surface as men are speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p33_r0.wav"
+    },
+    {
+     "caption": "Motorboat motor and high winds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p34_r0.wav"
+    },
+    {
+     "caption": "A stream burbles while a man speaks",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p35_r0.wav"
+    },
+    {
+     "caption": "A man screaming followed by slamming against a metal object proceeded by a man talking cardboard tumbles on a hard surface as a truck engine runs idle in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p36_r0.wav"
+    },
+    {
+     "caption": "A person breathes heavily and sneezes",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p37_r0.wav"
+    },
+    {
+     "caption": "A vehicle accelerates and then slows down",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p38_r0.wav"
+    },
+    {
+     "caption": "A crowd applauds, and faint speech occurs",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p39_r0.wav"
+    },
+    {
+     "caption": "An adult male is speaking and a bus hisses",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p40_r0.wav"
+    },
+    {
+     "caption": "Sheep baaing with young female voice and wind gusts",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p41_r0.wav"
+    },
+    {
+     "caption": "An adult female is speaking and her voice is amplified",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p42_r0.wav"
+    },
+    {
+     "caption": "A girl speaking with plastic crinkling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p43_r0.wav"
+    },
+    {
+     "caption": "Distant humming followed by men speaking over a radio",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p44_r0.wav"
+    },
+    {
+     "caption": "Hissing of a steam engine train",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p45_r0.wav"
+    },
+    {
+     "caption": "A truck revs up and moves, then men talk",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p46_r0.wav"
+    },
+    {
+     "caption": "A man mimics goat bleating",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p47_r0.wav"
+    },
+    {
+     "caption": "An engine revs several times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p48_r0.wav"
+    },
+    {
+     "caption": "A man speaking on a microphone followed by a crowd of people laughing then applauding",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p49_r0.wav"
+    },
+    {
+     "caption": "A person briefly talks followed quickly by toilet flushing and another voice from another person",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p50_r0.wav"
+    },
+    {
+     "caption": "A car idling and revving",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p51_r0.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a large motor running as wood is being sawed",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p52_r0.wav"
+    },
+    {
+     "caption": "Wind blowing hard and waves crashing and splashing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p53_r0.wav"
+    },
+    {
+     "caption": "A train running on railroad tracks as a train horn blows and steam hisses",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p54_r0.wav"
+    },
+    {
+     "caption": "Cat meowing sadly",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p55_r0.wav"
+    },
+    {
+     "caption": "A loud engine idles followed by an increase and decrease in the engine sounds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p56_r0.wav"
+    },
+    {
+     "caption": "Several ducks quack and chirp as men speak and wind blows",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p57_r0.wav"
+    },
+    {
+     "caption": "A liquid gurgles as it drains",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p58_r0.wav"
+    },
+    {
+     "caption": "Rain lightly falling while water trickles and splashes followed by wind blowing into a microphone then thunder roaring in the distance",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p59_r0.wav"
+    },
+    {
+     "caption": "Vehicles driving by as people talk in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p60_r0.wav"
+    },
+    {
+     "caption": "People are whispering, and a horn sounds followed by laughter",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p61_r0.wav"
+    },
+    {
+     "caption": "A young boy talking as a baby is yelling with several slaps on a hard surface",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p62_r0.wav"
+    },
+    {
+     "caption": "Artillery cannons firing several times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_short_pub_p63_r0.wav"
+    }
+   ]
+  },
+  {
+   "name": "pruned2_A__ac_native_pub",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p0_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p1_r0.wav"
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p2_r0.wav"
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p3_r0.wav"
+    },
+    {
+     "caption": "Leaves rustling in the wind with dogs barking and birds chirping",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p4_r0.wav"
+    },
+    {
+     "caption": "Birds chirping in the foreground and background as a dog barks in the distance",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p5_r0.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p6_r0.wav"
+    },
+    {
+     "caption": "A woman is speaking as surface is scratched followed by ticktock sounds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p7_r0.wav"
+    },
+    {
+     "caption": "A toy helicopter flying followed by wind blowing into a microphone",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p8_r0.wav"
+    },
+    {
+     "caption": "Hissing and clinking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p9_r0.wav"
+    },
+    {
+     "caption": "Hissing with people speaking and some rattling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p10_r0.wav"
+    },
+    {
+     "caption": "Echoing male speech, laughter and applause",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p11_r0.wav"
+    },
+    {
+     "caption": "Wind blows and a man speaks followed by a goat bleating",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p12_r0.wav"
+    },
+    {
+     "caption": "Male voice speaking briefly followed by drilling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p13_r0.wav"
+    },
+    {
+     "caption": "Continuous rainfall",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p14_r0.wav"
+    },
+    {
+     "caption": "People speak with passing traffic",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p15_r0.wav"
+    },
+    {
+     "caption": "Food and oil sizzling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p16_r0.wav"
+    },
+    {
+     "caption": "A vehicle running idle then stuttering",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p17_r0.wav"
+    },
+    {
+     "caption": "An adult male is speaking and an audience is laughing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p18_r0.wav"
+    },
+    {
+     "caption": "An engine running with a male speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p19_r0.wav"
+    },
+    {
+     "caption": "An engine running and a horn",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p20_r0.wav"
+    },
+    {
+     "caption": "An engine idling consistently",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p21_r0.wav"
+    },
+    {
+     "caption": "A bird sings followed by drumming",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p22_r0.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a person blowing air then a man speaking as light rock music plays in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p23_r0.wav"
+    },
+    {
+     "caption": "A man talking as a kid yells followed by an aircraft flying in the distance as wind blows into a microphone",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p24_r0.wav"
+    },
+    {
+     "caption": "A man talking as another man speaks through a megaphone as wind blows into a microphone and a vehicle engine runs",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p25_r0.wav"
+    },
+    {
+     "caption": "An baby laughing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p26_r0.wav"
+    },
+    {
+     "caption": "A man speaking with intermittent metal scraping.",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p27_r0.wav"
+    },
+    {
+     "caption": "Oinking and squealing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p28_r0.wav"
+    },
+    {
+     "caption": "A car engine revs and then shuts off",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p29_r0.wav"
+    },
+    {
+     "caption": "High frequency humming slows down and stops then begins again",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p30_r0.wav"
+    },
+    {
+     "caption": "Several loud burps",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p31_r0.wav"
+    },
+    {
+     "caption": "Sheep bleat and a woman speaks",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p32_r0.wav"
+    },
+    {
+     "caption": "Rain noise on surface as men are speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p33_r0.wav"
+    },
+    {
+     "caption": "Motorboat motor and high winds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p34_r0.wav"
+    },
+    {
+     "caption": "A stream burbles while a man speaks",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p35_r0.wav"
+    },
+    {
+     "caption": "A man screaming followed by slamming against a metal object proceeded by a man talking cardboard tumbles on a hard surface as a truck engine runs idle in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p36_r0.wav"
+    },
+    {
+     "caption": "A person breathes heavily and sneezes",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p37_r0.wav"
+    },
+    {
+     "caption": "A vehicle accelerates and then slows down",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p38_r0.wav"
+    },
+    {
+     "caption": "A crowd applauds, and faint speech occurs",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p39_r0.wav"
+    },
+    {
+     "caption": "An adult male is speaking and a bus hisses",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p40_r0.wav"
+    },
+    {
+     "caption": "Sheep baaing with young female voice and wind gusts",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p41_r0.wav"
+    },
+    {
+     "caption": "An adult female is speaking and her voice is amplified",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p42_r0.wav"
+    },
+    {
+     "caption": "A girl speaking with plastic crinkling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p43_r0.wav"
+    },
+    {
+     "caption": "Distant humming followed by men speaking over a radio",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p44_r0.wav"
+    },
+    {
+     "caption": "Hissing of a steam engine train",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p45_r0.wav"
+    },
+    {
+     "caption": "A truck revs up and moves, then men talk",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p46_r0.wav"
+    },
+    {
+     "caption": "A man mimics goat bleating",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p47_r0.wav"
+    },
+    {
+     "caption": "An engine revs several times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p48_r0.wav"
+    },
+    {
+     "caption": "A man speaking on a microphone followed by a crowd of people laughing then applauding",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p49_r0.wav"
+    },
+    {
+     "caption": "A person briefly talks followed quickly by toilet flushing and another voice from another person",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p50_r0.wav"
+    },
+    {
+     "caption": "A car idling and revving",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p51_r0.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a large motor running as wood is being sawed",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p52_r0.wav"
+    },
+    {
+     "caption": "Wind blowing hard and waves crashing and splashing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p53_r0.wav"
+    },
+    {
+     "caption": "A train running on railroad tracks as a train horn blows and steam hisses",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p54_r0.wav"
+    },
+    {
+     "caption": "Cat meowing sadly",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p55_r0.wav"
+    },
+    {
+     "caption": "A loud engine idles followed by an increase and decrease in the engine sounds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p56_r0.wav"
+    },
+    {
+     "caption": "Several ducks quack and chirp as men speak and wind blows",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p57_r0.wav"
+    },
+    {
+     "caption": "A liquid gurgles as it drains",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p58_r0.wav"
+    },
+    {
+     "caption": "Rain lightly falling while water trickles and splashes followed by wind blowing into a microphone then thunder roaring in the distance",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p59_r0.wav"
+    },
+    {
+     "caption": "Vehicles driving by as people talk in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p60_r0.wav"
+    },
+    {
+     "caption": "People are whispering, and a horn sounds followed by laughter",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p61_r0.wav"
+    },
+    {
+     "caption": "A young boy talking as a baby is yelling with several slaps on a hard surface",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p62_r0.wav"
+    },
+    {
+     "caption": "Artillery cannons firing several times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/pruned2_A_ac_native_pub_p63_r0.wav"
+    }
+   ]
+  },
+  {
+   "name": "recovered2__ac_native_pub",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p0_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p1_r0.wav"
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p2_r0.wav"
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p3_r0.wav"
+    },
+    {
+     "caption": "Leaves rustling in the wind with dogs barking and birds chirping",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p4_r0.wav"
+    },
+    {
+     "caption": "Birds chirping in the foreground and background as a dog barks in the distance",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p5_r0.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p6_r0.wav"
+    },
+    {
+     "caption": "A woman is speaking as surface is scratched followed by ticktock sounds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p7_r0.wav"
+    },
+    {
+     "caption": "A toy helicopter flying followed by wind blowing into a microphone",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p8_r0.wav"
+    },
+    {
+     "caption": "Hissing and clinking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p9_r0.wav"
+    },
+    {
+     "caption": "Hissing with people speaking and some rattling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p10_r0.wav"
+    },
+    {
+     "caption": "Echoing male speech, laughter and applause",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p11_r0.wav"
+    },
+    {
+     "caption": "Wind blows and a man speaks followed by a goat bleating",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p12_r0.wav"
+    },
+    {
+     "caption": "Male voice speaking briefly followed by drilling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p13_r0.wav"
+    },
+    {
+     "caption": "Continuous rainfall",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p14_r0.wav"
+    },
+    {
+     "caption": "People speak with passing traffic",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p15_r0.wav"
+    },
+    {
+     "caption": "Food and oil sizzling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p16_r0.wav"
+    },
+    {
+     "caption": "A vehicle running idle then stuttering",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p17_r0.wav"
+    },
+    {
+     "caption": "An adult male is speaking and an audience is laughing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p18_r0.wav"
+    },
+    {
+     "caption": "An engine running with a male speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p19_r0.wav"
+    },
+    {
+     "caption": "An engine running and a horn",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p20_r0.wav"
+    },
+    {
+     "caption": "An engine idling consistently",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p21_r0.wav"
+    },
+    {
+     "caption": "A bird sings followed by drumming",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p22_r0.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a person blowing air then a man speaking as light rock music plays in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p23_r0.wav"
+    },
+    {
+     "caption": "A man talking as a kid yells followed by an aircraft flying in the distance as wind blows into a microphone",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p24_r0.wav"
+    },
+    {
+     "caption": "A man talking as another man speaks through a megaphone as wind blows into a microphone and a vehicle engine runs",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p25_r0.wav"
+    },
+    {
+     "caption": "An baby laughing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p26_r0.wav"
+    },
+    {
+     "caption": "A man speaking with intermittent metal scraping.",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p27_r0.wav"
+    },
+    {
+     "caption": "Oinking and squealing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p28_r0.wav"
+    },
+    {
+     "caption": "A car engine revs and then shuts off",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p29_r0.wav"
+    },
+    {
+     "caption": "High frequency humming slows down and stops then begins again",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p30_r0.wav"
+    },
+    {
+     "caption": "Several loud burps",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p31_r0.wav"
+    },
+    {
+     "caption": "Sheep bleat and a woman speaks",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p32_r0.wav"
+    },
+    {
+     "caption": "Rain noise on surface as men are speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p33_r0.wav"
+    },
+    {
+     "caption": "Motorboat motor and high winds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p34_r0.wav"
+    },
+    {
+     "caption": "A stream burbles while a man speaks",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p35_r0.wav"
+    },
+    {
+     "caption": "A man screaming followed by slamming against a metal object proceeded by a man talking cardboard tumbles on a hard surface as a truck engine runs idle in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p36_r0.wav"
+    },
+    {
+     "caption": "A person breathes heavily and sneezes",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p37_r0.wav"
+    },
+    {
+     "caption": "A vehicle accelerates and then slows down",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p38_r0.wav"
+    },
+    {
+     "caption": "A crowd applauds, and faint speech occurs",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p39_r0.wav"
+    },
+    {
+     "caption": "An adult male is speaking and a bus hisses",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p40_r0.wav"
+    },
+    {
+     "caption": "Sheep baaing with young female voice and wind gusts",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p41_r0.wav"
+    },
+    {
+     "caption": "An adult female is speaking and her voice is amplified",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p42_r0.wav"
+    },
+    {
+     "caption": "A girl speaking with plastic crinkling",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p43_r0.wav"
+    },
+    {
+     "caption": "Distant humming followed by men speaking over a radio",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p44_r0.wav"
+    },
+    {
+     "caption": "Hissing of a steam engine train",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p45_r0.wav"
+    },
+    {
+     "caption": "A truck revs up and moves, then men talk",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p46_r0.wav"
+    },
+    {
+     "caption": "A man mimics goat bleating",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p47_r0.wav"
+    },
+    {
+     "caption": "An engine revs several times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p48_r0.wav"
+    },
+    {
+     "caption": "A man speaking on a microphone followed by a crowd of people laughing then applauding",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p49_r0.wav"
+    },
+    {
+     "caption": "A person briefly talks followed quickly by toilet flushing and another voice from another person",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p50_r0.wav"
+    },
+    {
+     "caption": "A car idling and revving",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p51_r0.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a large motor running as wood is being sawed",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p52_r0.wav"
+    },
+    {
+     "caption": "Wind blowing hard and waves crashing and splashing",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p53_r0.wav"
+    },
+    {
+     "caption": "A train running on railroad tracks as a train horn blows and steam hisses",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p54_r0.wav"
+    },
+    {
+     "caption": "Cat meowing sadly",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p55_r0.wav"
+    },
+    {
+     "caption": "A loud engine idles followed by an increase and decrease in the engine sounds",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p56_r0.wav"
+    },
+    {
+     "caption": "Several ducks quack and chirp as men speak and wind blows",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p57_r0.wav"
+    },
+    {
+     "caption": "A liquid gurgles as it drains",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p58_r0.wav"
+    },
+    {
+     "caption": "Rain lightly falling while water trickles and splashes followed by wind blowing into a microphone then thunder roaring in the distance",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p59_r0.wav"
+    },
+    {
+     "caption": "Vehicles driving by as people talk in the background",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p60_r0.wav"
+    },
+    {
+     "caption": "People are whispering, and a horn sounds followed by laughter",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p61_r0.wav"
+    },
+    {
+     "caption": "A young boy talking as a baby is yelling with several slaps on a hard surface",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p62_r0.wav"
+    },
+    {
+     "caption": "Artillery cannons firing several times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/recovered2_ac_native_pub_p63_r0.wav"
+    }
+   ]
+  },
+  {
+   "name": "device_check__new",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/device_check/pruned2_A_ac_native_p0_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/device_check/pruned2_A_ac_native_p1_r0.wav"
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/device_check/pruned2_A_ac_native_p2_r0.wav"
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "/teamspace/jobs/draft5-pubrecipe-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/draft5_pubrecipe_gen/device_check/pruned2_A_ac_native_p3_r0.wav"
+    }
+   ]
+  },
+  {
+   "name": "device_check__frozen",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/pruned2_A_ac_native_p0_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/pruned2_A_ac_native_p1_r0.wav"
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/pruned2_A_ac_native_p2_r0.wav"
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/pruned2_A_ac_native_p3_r0.wav"
+    }
+   ]
+  }
+ ],
+ "generation_provenance": {
+  "pruned2_A__ac_short_pub": {
+   "gen_manifest_sha256": "1db247253e5daa7d3bca0311fe9e646d0e42203ed47e6b9158534584c3e5e731",
+   "n": 64,
+   "devices": [
+    "cuda"
+   ],
+   "git_sha": "fb5829b4ce110460d08d5aaee0f5ff8eede940b1",
+   "checkpoint": "pruneA(dense_ema)[1,2,1,1]",
+   "recipe": {
+    "name": "published",
+    "ddim": 200,
+    "guidance": 3.5,
+    "eta": 0.0,
+    "latent_t": 96,
+    "duration_s": 3.84,
+    "reps": 1,
+    "gen_salt": "RECOVERY-CROSS-SEVERITY-REP-1|GENERATION|2026-08-30",
+    "weight_convention": "ema",
+    "first_n": 64,
+    "tag": "_pub"
+   }
+  },
+  "recovered2__ac_short_pub": {
+   "gen_manifest_sha256": "bb21d6c176e0be8ddc2876c700d5c8b5a972c9381db25fb0a40d113f4a98f1a0",
+   "n": 64,
+   "devices": [
+    "cuda"
+   ],
+   "git_sha": "fb5829b4ce110460d08d5aaee0f5ff8eede940b1",
+   "checkpoint": "recovered2_dp1_ema",
+   "recipe": {
+    "name": "published",
+    "ddim": 200,
+    "guidance": 3.5,
+    "eta": 0.0,
+    "latent_t": 96,
+    "duration_s": 3.84,
+    "reps": 1,
+    "gen_salt": "RECOVERY-CROSS-SEVERITY-REP-1|GENERATION|2026-08-30",
+    "weight_convention": "ema",
+    "first_n": 64,
+    "tag": "_pub"
+   }
+  },
+  "pruned2_A__ac_native_pub": {
+   "gen_manifest_sha256": "f23def9a5f017f21eee7f4e6bcba3a327c3fe3d1ee792e5c9dd2512536d7e10d",
+   "n": 64,
+   "devices": [
+    "cuda"
+   ],
+   "git_sha": "fb5829b4ce110460d08d5aaee0f5ff8eede940b1",
+   "checkpoint": "pruneA(dense_ema)[1,2,1,1]",
+   "recipe": {
+    "name": "published",
+    "ddim": 200,
+    "guidance": 3.5,
+    "eta": 0.0,
+    "latent_t": 256,
+    "duration_s": 10.24,
+    "reps": 1,
+    "gen_salt": "RECOVERY-CROSS-SEVERITY-REP-1|GENERATION|2026-08-30",
+    "weight_convention": "ema",
+    "first_n": 64,
+    "tag": "_pub"
+   }
+  },
+  "recovered2__ac_native_pub": {
+   "gen_manifest_sha256": "34ccffc128f6c2b05c645df5d58d0631785da883d039e44ecb7979bf4716f12c",
+   "n": 64,
+   "devices": [
+    "cuda"
+   ],
+   "git_sha": "fb5829b4ce110460d08d5aaee0f5ff8eede940b1",
+   "checkpoint": "recovered2_dp1_ema",
+   "recipe": {
+    "name": "published",
+    "ddim": 200,
+    "guidance": 3.5,
+    "eta": 0.0,
+    "latent_t": 256,
+    "duration_s": 10.24,
+    "reps": 1,
+    "gen_salt": "RECOVERY-CROSS-SEVERITY-REP-1|GENERATION|2026-08-30",
+    "weight_convention": "ema",
+    "first_n": 64,
+    "tag": "_pub"
+   }
+  },
+  "device_check_sha_equal": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "protocol_doc_sha256": "e83eb6bda0ddd10edfdd7f0f9102639c185a93ed204c8065d8f1125db38a56be",
+ "experiment": "pubrecipe",
+ "convention": "each group = ONE seed-once fused-CLAP call in prompt_index order (rev 365dea6e); floors are shuffled captions from the same embeddings"
+}

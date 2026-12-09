@@ -1,0 +1,541 @@
+{
+ "groups": [
+  {
+   "name": "recovered2__music_native",
+   "items": [
+    {
+     "caption": "This is a hip-hop dance music piece. There is a male vocalist who is singing in a flamboyant manner. There is an electric guitar playing the melody joined by a strong bass sound. There is a groovy, urban atmosphere. This piece can be used as an accompaniment piece in modern dancing courses.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p0_r0.wav"
+    },
+    {
+     "caption": "The recording contains two parts. One being a song with digital drums  with a sub bass on the kick and a finger snapping sound used as a snare. A steeldrum sample is playing a repeating melody while a male voice is rapping in a higher pitch along to backing vocals creating a cheerful atmosphere. Then the song stops and you can hear mobile phones ringing. Two male voices are talking to each other. Then the recording stops with a beeping sound. This recording may be playing in a movie scene.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p1_r0.wav"
+    },
+    {
+     "caption": "A digital drum with a strong snare that sounds like a slap is playing along with an e-bass that is being slapped, playing a funky bassline. A e-guitar is strumming two funky chords along. A female voice is rapping with a lot of confidence in the attitude and then another female voice is singing accompanied by female backing voices. The file is of poorer audio-quality. This song may be playing in a disco.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p2_r0.wav"
+    },
+    {
+     "caption": "This is an amateur recording of a latin dance music piece. The audio quality is not that great. There is a male vocalist singing loudly. A bass guitar is playing a groovy bass line while an electric guitar is strumming chords in a syncopated manner. The rhythmic background is provided by a barely heard latin acoustic drum beat. The atmosphere is cheerful. This piece could be sampled for use in the making of a latin influenced hip-hop beat.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p3_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a mellow arpeggiated piano melody played over sustained strings melody, chime bell and filtered male vocal in the first half of the loop. In the second half the beat drops and it consists of a punchy kick and snare hits, shimmering hi hats and passionate female vocals singing over. It sounds passionate, groovy and emotional.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p4_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop instrumental that consists of punchy kick, claps, repetitive synth chords, addictive plucked strings melody and tinny wooden percussive elements. It sounds groovy and very addictive, due to that string melody.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p5_r0.wav"
+    },
+    {
+     "caption": "This hip-hop song features programmed percussion playing a hip-hop beat. The bass follows the root notes of the chords. Synth strings play chords. The sound of an object being thrown can be heard. The sound of shattering glass is also heard. This song appears in a game.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p6_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features an electro song played on a device that produces the mono sound only. The song features a flat male vocal rapping, after which there is a drop that consists of punchy kick and snare hits, shimmering cymbals and synth lead melody. It sounds exciting and energetic, while the recording is noisy and in mono.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p7_r0.wav"
+    },
+    {
+     "caption": "The music contains an energetic female voice which is sharp and clear. It is between rapping and singing. In the background are electronic music effects, at medium to high pitch. The atmosphere is smooth and confident. A drum kit plays a mid tempo pattern and It is very digital sounding.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p8_r0.wav"
+    },
+    {
+     "caption": "A nostalgic feeling trip hop song with an off kilter, Dilla inspired drum beat, a jazz piano playing complex chords and a male rapper.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p9_r0.wav"
+    },
+    {
+     "caption": "Male vocalist sings this upbeat Hip-Hop song. The tempo is fast with minimal instrumentation of a lively infectious, punchy drumming and enthusiastic vocal backup and incessant, vigorous vocalisation. The song is buoyant, catchy, punchy, funky, youthful,groovy, engaging, vibrant and vivacious. This song is contemporary Hip-Hop/Rap.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p10_r0.wav"
+    },
+    {
+     "caption": "This rap song features a male voice rapping in a foreign language. This is accompanied by programmed percussion playing a simple beat. The bass plays the root note of the chord in sets of 3 strokes. The same note is played through the song in sets of three. A repetitive plucked synth sound is played in loop. Quirky sounds are heard in the background. This song has a defiant mood. This song can be played in a gangster movie.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p11_r0.wav"
+    },
+    {
+     "caption": "This is an electronic music piece. The female vocalist is singing in a rap-like repetitive manner and is occasionally joined by a male vocalist. There is a repeating one-note hollering female vocal sample in the background. A keyboard plays a simple tune. There is a loud electronic drum beat in the rhythmic background. The atmosphere is energetic and danceable. This piece can be played in nightclubs and bars in Thailand. It could also be used in dancing courses as an accompaniment piece.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p12_r0.wav"
+    },
+    {
+     "caption": "This audio features a drum machine playing different beats. It starts off with a phrase using seven strokes on the kick and one hand clap. This is followed by another sequence of seven strokes on another percussive instrument and one stroke on a different part of the instrument. This is followed by a hip-hop beat using booming kick sounds. This is a demonstration of a drum machine.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p13_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features wide scratching effects of an uptempo hip hop song that contains repetitive male vocal, wooden percussive elements, siren sound effect and energetic drums. It sounds energetic, muffled and a bit harsh due to loud scratchings.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p14_r0.wav"
+    },
+    {
+     "caption": "This is a hip-hop piece. There is a male vocal rapping at the forefront while other male vocals can be heard singing ad-libs. A repeated theme is being played by a keyboard. A synth bass with low-to-mid characteristics can be heard playing in the background. The rhythmic background consists of a hard-hitting electronic drum beat. The atmosphere is groovy. This piece could be played at nightclubs. It would also suit well with a sports venue setting.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p15_r0.wav"
+    },
+    {
+     "caption": "This is an r&b/hip-hop music piece. There is a male vocal rapping and a female vocal singing in a rap-like manner. The beat consists of a piano playing the chords of the tune with an electronic drum backing. The atmosphere of the piece is playful and energetic. This piece could be used in the soundtrack of a high school drama movie/TV show. It could also be played at birthday parties or beach parties.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p16_r0.wav"
+    },
+    {
+     "caption": "A digital drum is playing a simple groove with a digital bass. An e-piano is playing 2 chords to add some color to the song. A male voice is rapping with light adults in the background. In the background a female voice sample is coming in singing a little melody. This song may be playing in a car slowly riding down the streets.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p17_r0.wav"
+    },
+    {
+     "caption": "This song has a typical reggaeton drumbeat that just sounds a little softer and not so much in the foreground. A synthetic bass is supporting the drums with a simple bassline. A processed guitar-like sound is panned to the left side of the speakers. Some gameboy coinlike sound is popping up here and there. A male voice is rapping while getting backing voices from another male voice. This song may be playing at a latin barber shop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p18_r0.wav"
+    },
+    {
+     "caption": "This folk song features a kora being played in waltz time. This starts off with the strings being plucked in waltz time followed by a descending run. The waltz plucking is played twice more followed by another descending run. There are no other instruments in this song. There are no voices in this song. This is an instrumental song. This song can be sampled and played in a hip-hop song.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p19_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of flat male vocals, alongside background male ad libs, rapping over boomy bass, punchy kick, slap snare, shimmering hi hats, tinny percussive elements and weird, funny and repetitive percussion. It sounds groovy and boomy, but also muddy and poorly mixed.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p20_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this Rap. The tempo is slow with enthusiastic drumming, syncopated piano harmony, digital beats ,keyboard arrangements with vocal backup and a catchy vocal riff. The rap is catchy, youthful, insightful, enthusiastic, intense, passionate, emotional and persuasive. This song is contemporary Rap/Hip-Hop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p21_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this trippy Electronic song. The tempo is slow with synthesiser arrangement, digital drums and electronically articulated music. The song is catchy, youthful, enthusiastic, trippy, psychedelic , new age, and groovy. This song is an Electro -Hop/ Hip-Hop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p22_r0.wav"
+    },
+    {
+     "caption": "This song contains digital drums playing along with a raw synth bass sound playing a melody while a male voice is rapping in a higher key. Then a female voice takes over singing a melody along to the bass. This song may be playing loud when at home alone.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p23_r0.wav"
+    },
+    {
+     "caption": "This hip-hop song features a male voice singing the main melody. There are other quirky voices singing in the background. This is accompanied by programmed percussion playing deep kick and snare hits. Hand claps are played on alternate counts of the bar. This song can be played in a club.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p24_r0.wav"
+    },
+    {
+     "caption": "This is a K-pop music piece performed by a boy band. Initially, a male vocalist is singing in a rap-like manner. Then, it switches to another male vocal that is singing more melodically. The melody is being played by a crisp synth sound. The rhythmic background consists of an energetic electronic drum beat. There is a danceable feel to it. This piece could be playing at Korean nightclubs and dance clubs.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p25_r0.wav"
+    },
+    {
+     "caption": "This music is two separate tracks of two Turkish Rap/Hip-Hop artists. The male and female artists sing a fast tempo, energetic, enthusiastic, spirited and youthful Rap. This is contemporary Turkish Hip-Hop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p26_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song where a fruity male vocal is rapping over punchy kick and snare hits, shimmering hi hats, groovy bass and brass melody. It sounds bouncy, groovy and upbeat.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p27_r0.wav"
+    },
+    {
+     "caption": "A digital drum is playing a simple groove along with a melodic short sample. A saxophone sample is playing a long note in the background. A male voice is rapping with a lot of energetic/aggressive energy. In the background you can hear a male voice shouting for a moment. This song may be playing in a car.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p28_r0.wav"
+    },
+    {
+     "caption": "This is an indie rap/hip-hop music piece. There is male voice rapping rapidly over a beat. The beat has a plucked strings sample for the melody. The rhythmic background is a normal tempo hip-hop beat played on the acoustic drums. There is also a speech sample used in the beat. The atmosphere is groovy and crisp. This piece would fit perfectly in the soundtrack of a crime movie/TV series that takes place in the big city. It could also be used in the soundtrack of a crime/shootout video game. It could be playing at sports venues as well.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p29_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this enthusiastic Electro Hop. The tempo is fast with synthesiser articulation, Dj mixer and digital drum beats. The song has emphatic, insistent vocals, punchy, youthful, buoyant, funky,strong,psychedelic,  persuasive, groovy and untiring. This song is a contemporary Electronic HIp-Hop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p30_r0.wav"
+    },
+    {
+     "caption": "This is an instrumental hip-hop music piece. It is meant to be used as a rap beat. There is a fuzzy synth bass playing a groovy bass line with a mellow sounding keyboard playing alongside it. There is a loud electronic drum beat in the rhythmic background. This piece has a crisp and urban atmosphere. It could either be used as a rap beat or it could take place in the soundtrack of a crime movie/TV show with a modern city setting.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p31_r0.wav"
+    },
+    {
+     "caption": "A male singer sings this melody with a backup singer singing rapping vocals. The song is medium tempo, with a steady drumming rhythm, groovy bass line and keyboard accompaniment. The song is groovy and exciting. The song is a retro reggae song but has a poor audio quality.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p32_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of harmonizing male vocals, alongside background male vocals in the left channel and rough, repetitive male vocals in the right channel of the stereo image, singing over addictive synth lead melody, straight synth piano chords, boomy 808 bass and snaps. Right before the bass drops, there is a short snare roll. It sounds groovy and addictive, like something you would hear in clubs a lot.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p33_r0.wav"
+    },
+    {
+     "caption": "This is a hip-hop music piece. There is a male vocal rapping in the lead. The beat has a brass sample and a female voice sample. There is a strong bass sound. The rhythmic background is composed of a hip-hop electronic drum beat. There is an urban atmosphere. This piece could be playing in the soundtrack of a car street-racing video game.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p34_r0.wav"
+    },
+    {
+     "caption": "This is a British hip-hop music piece. There is a male vocal rapping in the lead. The beat in the background has its main melody being played by the acoustic guitar. A faint bass sound can be heard in the background. The rhythm is provided by an electronic drum beat. The atmosphere is hip and the sound is urban. This piece could be used in the soundtrack of a teenage drama movie that takes place in Great Britain.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p35_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song played on a speaker that features groovy piano melody, synth lead melody, strings power chords, punchy snare, shimmering shakers, claps and punchy kick hits. It sounds noisy and thin as it lacks bass frequencies.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p36_r0.wav"
+    },
+    {
+     "caption": "Someone is playing a melody on a clean e-guitar, then another e-guitar comes in with a different processed tone, adding some notes to the melody. An acoustic drum is playing a simple groove with a round and soft sounding bass. A male voice is singing/rapping on top with backing voices singing along. This song may be playing in a car on a road trip with friends.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p37_r0.wav"
+    },
+    {
+     "caption": "This is a hip-hop/dancehall music piece. There is a repeating female vocal sample in the lead. The piano is playing the chords of the song. There is a groovy bass guitar in the background. The rhythm is provided by an acoustic drum beat with a lot of rhythmic sound effects applied to give it more of a swing feel. The atmosphere of the piece is chill and urban. This piece could be the opening theme of a sit-com taking place in the big city.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p38_r0.wav"
+    },
+    {
+     "caption": "Someone is playing acoustic drums with a lot of fill-ins before breaking into the next part of the song. A e-guitar and e-bass are playing the same melody/chords to elevate the energy. Female voices are singing in harmony before a male voice starts to scream in a higher register and then starts rapping. The e-guitar then is playing, almost clean sound, melody. This song may be playing with headphones while skating.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p39_r0.wav"
+    },
+    {
+     "caption": "This audio is of a low quality recording. It is a hip-hop song featuring a male voice singing the main melody. This is accompanied by a female voice singing vocals in an angelic voice in the background. Programmed percussion plays a simple beat with the hi-hat being struck at every count. The bass plays the root notes of the chords. The bass notes are allowed to ring. This song has a slow tempo. This song can be played in a club.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p40_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this spirited hip-hop. The tempo is fast with synthesiser articulation, digital drum arrangements and vocal backup. The music is a youthful , enthusiastic, bouncy, punchy rhythmic patter with a dance groove. This song is contemporary Hip-Hop/ Rap.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p41_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a trap song that consists flat male vocal, alongside widely spread male ad libs, rapping over arpeggiated, echoing synth melody, sustained and distorted synth melody, boomy 808 bass, punchy snare, soft kick hits, bouncy hi hats and shimmering open hats. There is a short snare roll at the end of the first part of the loop. It sounds quiet, but still energetic and exciting.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p42_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists doubled, cool male vocals, alongside background male ad libs, rapping over jazzy piano chords, groovy kick, shimmering hi hats and soft snare hits all located in the right channel of the stereo image, making it unbalanced. The recording is noisy.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p43_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features an afrobeats song that consists flat male vocal, alongside wide harmonizing male vocals, rapping over sustained synth lead melody, short synth melody, groovy bass, soft kick hits, punchy snare, shimmering shakers and syncopated toms. The mix is bad, thus it sounds kind of unprofessional, but still energetic.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p44_r0.wav"
+    },
+    {
+     "caption": "This song contains digital drums playing a ragga groove with a light pitch shifting sub bass on the kick and snare. A soft synth pad is creating an atmosphere. A deep male voice is singing/rapping over the instrumental. This song may be playing in an urban club.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p45_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this energetic rap. The tempo is fast with electronic music and synthesiser arrangements with digital drum rhythm and boomy bass. The song is upbeat, energetic, buoyant, punchy and youthful with a bright dance groove. This song is an EDM/Synth pop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p46_r0.wav"
+    },
+    {
+     "caption": "This funk pop song features a male voice singing at a high pitch. The style of singing is rapping in this section. This is accompanied by a kick drum. The kick drum plays on every count of the bar for two bars followed by doubling the beat for the next two bars. In the gaps of the lines, a voice sings vocables. After two bars, the bass plays an ascending run. A siren sound is played in the background ascending along with the bass. This song can be played in a club.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p47_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a DJ scratching the vinyl of a hip hop song. There is a crowd talking in the background. The recording sounds muffled, noisy and it is in mono.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p48_r0.wav"
+    },
+    {
+     "caption": "This is a comedic electronic remix. It is a commercial that was transformed into a hip-hop beat. The male voice narrating in the original video was put through an autotune effect to give the impression that he is rapping the words. There is a keyboard and a synth bass in the melodic background while an electronic drum beat provides the rhythmic background. The atmosphere in this piece is amusing. The tempo of the piece is slightly fast-paced.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p49_r0.wav"
+    },
+    {
+     "caption": "This is a pop-rap/dance-rap piece. There is a male vocal rapping joined by the occasional samples of other rappers. The electronic drums and the electronic percussion are providing the rhythmic background. There is a strong 808-style syncopated bass. The atmosphere has a groovy feeling to it. This song could be used in nightclubs and sports venues.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p50_r0.wav"
+    },
+    {
+     "caption": "This song contains an acoustic drum sample playing a groove along with an e-bass line. A high pitched sound sample is playing along with an e-piano playing single notes in a higher register. A male voice is rapping in a higher register. In-between you can hear a gunshot and a male voice shouting. This song may be playing while doing sports.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p51_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of flat male vocals, alongside echoing whispering vocals, rapping over shimmering hi hats, punchy kick, boomy 808 bass, claps, quiet snare hits and arpeggiated synth melody. The song sounds energetic, especially because of the uptempo hi hat triplets.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p52_r0.wav"
+    },
+    {
+     "caption": "This is a kids music piece in the style of hip-hop. There is a female vocalist singing in a rap-like manner in the lead. The keyboard is playing the melody while there is a simple bass line in the background. A hip-hop electronic drum beat provides the rhythm. The atmosphere is playful. This piece can be used in the soundtrack of a kids TV show.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p53_r0.wav"
+    },
+    {
+     "caption": "This audio contains a digital reggaeton beat that uses some acoustic samples. In the background you can hear a soft bass playing along with the kick. A lot of male voices are rapping/speaking providing backing vocals that are spread across both sides of the speakers. This song may be playing at a party outside on the streets.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p54_r0.wav"
+    },
+    {
+     "caption": "This is a radio program recording from Romania. There is a male vocal rapping Romanian while another is beatboxing. Then, the rapper starts talking in a radio announcement voice. This recording could be sampled for use in beat-making.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p55_r0.wav"
+    },
+    {
+     "caption": "The hip-hop music excerpt features what sounds to be a doubled boy voice rapping. A typical hip-hop drum beat drives the pulse of the music. A sampled string sound is playing arpeggios as accompaniment. Other synth sounds can be heard playing short repeating melodies. The atmosphere is slightly tense.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p56_r0.wav"
+    },
+    {
+     "caption": "A male singer sings this rap vocals with backup singers in harmony. The song is medium tempo with typing and beeping tones, followed by steady drumming rhythm, groovy bass and keyboard harmony. The song is energetic and exciting. The song has a home video intro followed by a rap song.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p57_r0.wav"
+    },
+    {
+     "caption": "A drum is playing a groove and sounds like running through a low pass filter opening up. Synthesizer pads are playing a simple melody that gets repeated in the lower register with overtones. Panned to both sides of the speaker a simple melody is playing pulsating synth sounds. A   male voice is singing/streaming/rapping. The voice seems to be pitched down and processed with other effects. This song may be playing in a scary videogame.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p58_r0.wav"
+    },
+    {
+     "caption": "The Afrobeats song features a flat male vocal, supported by male ad libs in the right channel of the stereo image, rapping over punchy kicks, muffled claps, syncopated snare hits and pulsating synth pad chords. At the very end of the loop there is a short snippet of groovy synth bass, as the section changes. It sounds lower in quality mainly because of the bad sound selection, as the instruments are too thin and too digital.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p59_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a flat male vocal rapping over punchy kick and snare hits, shimmering hi hats, DJ scratching sound effects and groovy bass. It sounds energetic, upbeat and groovy.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p60_r0.wav"
+    },
+    {
+     "caption": "The Pop song features a flat female vocal rapping, alongside passionate background female vocal singing, over straight piano chords, simple synth bass, wide distorted synth and wide synth brass chords, followed by groovy hi hats, punchy kick and snare hits. It sounds uplifting and energetic.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p61_r0.wav"
+    },
+    {
+     "caption": "These two rap songs contain acoustic drums/digital drums playing a simple beat and a beat with a 16th hihat. Strings and bells are playing the main melody. On top of that the male voice of each song is rapping over the instrumental. These songs may be played while riding in your car or while playing sports.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p62_r0.wav"
+    },
+    {
+     "caption": "A female vocalist sings this spirited rap. The tempo is medium with punchy drumming and synthesiser arrangements. The song is youthful,energetic,spirited with a catchy recurring vocal riff. The song is an Electro Rap/Hip-Hop song.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/recovered2_music_native_p63_r0.wav"
+    }
+   ]
+  },
+  {
+   "name": "pruned2_A__music_native",
+   "items": [
+    {
+     "caption": "This is a hip-hop dance music piece. There is a male vocalist who is singing in a flamboyant manner. There is an electric guitar playing the melody joined by a strong bass sound. There is a groovy, urban atmosphere. This piece can be used as an accompaniment piece in modern dancing courses.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p0_r0.wav"
+    },
+    {
+     "caption": "The recording contains two parts. One being a song with digital drums  with a sub bass on the kick and a finger snapping sound used as a snare. A steeldrum sample is playing a repeating melody while a male voice is rapping in a higher pitch along to backing vocals creating a cheerful atmosphere. Then the song stops and you can hear mobile phones ringing. Two male voices are talking to each other. Then the recording stops with a beeping sound. This recording may be playing in a movie scene.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p1_r0.wav"
+    },
+    {
+     "caption": "A digital drum with a strong snare that sounds like a slap is playing along with an e-bass that is being slapped, playing a funky bassline. A e-guitar is strumming two funky chords along. A female voice is rapping with a lot of confidence in the attitude and then another female voice is singing accompanied by female backing voices. The file is of poorer audio-quality. This song may be playing in a disco.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p2_r0.wav"
+    },
+    {
+     "caption": "This is an amateur recording of a latin dance music piece. The audio quality is not that great. There is a male vocalist singing loudly. A bass guitar is playing a groovy bass line while an electric guitar is strumming chords in a syncopated manner. The rhythmic background is provided by a barely heard latin acoustic drum beat. The atmosphere is cheerful. This piece could be sampled for use in the making of a latin influenced hip-hop beat.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p3_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a mellow arpeggiated piano melody played over sustained strings melody, chime bell and filtered male vocal in the first half of the loop. In the second half the beat drops and it consists of a punchy kick and snare hits, shimmering hi hats and passionate female vocals singing over. It sounds passionate, groovy and emotional.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p4_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop instrumental that consists of punchy kick, claps, repetitive synth chords, addictive plucked strings melody and tinny wooden percussive elements. It sounds groovy and very addictive, due to that string melody.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p5_r0.wav"
+    },
+    {
+     "caption": "This hip-hop song features programmed percussion playing a hip-hop beat. The bass follows the root notes of the chords. Synth strings play chords. The sound of an object being thrown can be heard. The sound of shattering glass is also heard. This song appears in a game.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p6_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features an electro song played on a device that produces the mono sound only. The song features a flat male vocal rapping, after which there is a drop that consists of punchy kick and snare hits, shimmering cymbals and synth lead melody. It sounds exciting and energetic, while the recording is noisy and in mono.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p7_r0.wav"
+    },
+    {
+     "caption": "The music contains an energetic female voice which is sharp and clear. It is between rapping and singing. In the background are electronic music effects, at medium to high pitch. The atmosphere is smooth and confident. A drum kit plays a mid tempo pattern and It is very digital sounding.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p8_r0.wav"
+    },
+    {
+     "caption": "A nostalgic feeling trip hop song with an off kilter, Dilla inspired drum beat, a jazz piano playing complex chords and a male rapper.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p9_r0.wav"
+    },
+    {
+     "caption": "Male vocalist sings this upbeat Hip-Hop song. The tempo is fast with minimal instrumentation of a lively infectious, punchy drumming and enthusiastic vocal backup and incessant, vigorous vocalisation. The song is buoyant, catchy, punchy, funky, youthful,groovy, engaging, vibrant and vivacious. This song is contemporary Hip-Hop/Rap.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p10_r0.wav"
+    },
+    {
+     "caption": "This rap song features a male voice rapping in a foreign language. This is accompanied by programmed percussion playing a simple beat. The bass plays the root note of the chord in sets of 3 strokes. The same note is played through the song in sets of three. A repetitive plucked synth sound is played in loop. Quirky sounds are heard in the background. This song has a defiant mood. This song can be played in a gangster movie.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p11_r0.wav"
+    },
+    {
+     "caption": "This is an electronic music piece. The female vocalist is singing in a rap-like repetitive manner and is occasionally joined by a male vocalist. There is a repeating one-note hollering female vocal sample in the background. A keyboard plays a simple tune. There is a loud electronic drum beat in the rhythmic background. The atmosphere is energetic and danceable. This piece can be played in nightclubs and bars in Thailand. It could also be used in dancing courses as an accompaniment piece.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p12_r0.wav"
+    },
+    {
+     "caption": "This audio features a drum machine playing different beats. It starts off with a phrase using seven strokes on the kick and one hand clap. This is followed by another sequence of seven strokes on another percussive instrument and one stroke on a different part of the instrument. This is followed by a hip-hop beat using booming kick sounds. This is a demonstration of a drum machine.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p13_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features wide scratching effects of an uptempo hip hop song that contains repetitive male vocal, wooden percussive elements, siren sound effect and energetic drums. It sounds energetic, muffled and a bit harsh due to loud scratchings.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p14_r0.wav"
+    },
+    {
+     "caption": "This is a hip-hop piece. There is a male vocal rapping at the forefront while other male vocals can be heard singing ad-libs. A repeated theme is being played by a keyboard. A synth bass with low-to-mid characteristics can be heard playing in the background. The rhythmic background consists of a hard-hitting electronic drum beat. The atmosphere is groovy. This piece could be played at nightclubs. It would also suit well with a sports venue setting.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p15_r0.wav"
+    },
+    {
+     "caption": "This is an r&b/hip-hop music piece. There is a male vocal rapping and a female vocal singing in a rap-like manner. The beat consists of a piano playing the chords of the tune with an electronic drum backing. The atmosphere of the piece is playful and energetic. This piece could be used in the soundtrack of a high school drama movie/TV show. It could also be played at birthday parties or beach parties.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p16_r0.wav"
+    },
+    {
+     "caption": "A digital drum is playing a simple groove with a digital bass. An e-piano is playing 2 chords to add some color to the song. A male voice is rapping with light adults in the background. In the background a female voice sample is coming in singing a little melody. This song may be playing in a car slowly riding down the streets.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p17_r0.wav"
+    },
+    {
+     "caption": "This song has a typical reggaeton drumbeat that just sounds a little softer and not so much in the foreground. A synthetic bass is supporting the drums with a simple bassline. A processed guitar-like sound is panned to the left side of the speakers. Some gameboy coinlike sound is popping up here and there. A male voice is rapping while getting backing voices from another male voice. This song may be playing at a latin barber shop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p18_r0.wav"
+    },
+    {
+     "caption": "This folk song features a kora being played in waltz time. This starts off with the strings being plucked in waltz time followed by a descending run. The waltz plucking is played twice more followed by another descending run. There are no other instruments in this song. There are no voices in this song. This is an instrumental song. This song can be sampled and played in a hip-hop song.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p19_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of flat male vocals, alongside background male ad libs, rapping over boomy bass, punchy kick, slap snare, shimmering hi hats, tinny percussive elements and weird, funny and repetitive percussion. It sounds groovy and boomy, but also muddy and poorly mixed.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p20_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this Rap. The tempo is slow with enthusiastic drumming, syncopated piano harmony, digital beats ,keyboard arrangements with vocal backup and a catchy vocal riff. The rap is catchy, youthful, insightful, enthusiastic, intense, passionate, emotional and persuasive. This song is contemporary Rap/Hip-Hop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p21_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this trippy Electronic song. The tempo is slow with synthesiser arrangement, digital drums and electronically articulated music. The song is catchy, youthful, enthusiastic, trippy, psychedelic , new age, and groovy. This song is an Electro -Hop/ Hip-Hop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p22_r0.wav"
+    },
+    {
+     "caption": "This song contains digital drums playing along with a raw synth bass sound playing a melody while a male voice is rapping in a higher key. Then a female voice takes over singing a melody along to the bass. This song may be playing loud when at home alone.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p23_r0.wav"
+    },
+    {
+     "caption": "This hip-hop song features a male voice singing the main melody. There are other quirky voices singing in the background. This is accompanied by programmed percussion playing deep kick and snare hits. Hand claps are played on alternate counts of the bar. This song can be played in a club.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p24_r0.wav"
+    },
+    {
+     "caption": "This is a K-pop music piece performed by a boy band. Initially, a male vocalist is singing in a rap-like manner. Then, it switches to another male vocal that is singing more melodically. The melody is being played by a crisp synth sound. The rhythmic background consists of an energetic electronic drum beat. There is a danceable feel to it. This piece could be playing at Korean nightclubs and dance clubs.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p25_r0.wav"
+    },
+    {
+     "caption": "This music is two separate tracks of two Turkish Rap/Hip-Hop artists. The male and female artists sing a fast tempo, energetic, enthusiastic, spirited and youthful Rap. This is contemporary Turkish Hip-Hop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p26_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song where a fruity male vocal is rapping over punchy kick and snare hits, shimmering hi hats, groovy bass and brass melody. It sounds bouncy, groovy and upbeat.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p27_r0.wav"
+    },
+    {
+     "caption": "A digital drum is playing a simple groove along with a melodic short sample. A saxophone sample is playing a long note in the background. A male voice is rapping with a lot of energetic/aggressive energy. In the background you can hear a male voice shouting for a moment. This song may be playing in a car.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p28_r0.wav"
+    },
+    {
+     "caption": "This is an indie rap/hip-hop music piece. There is male voice rapping rapidly over a beat. The beat has a plucked strings sample for the melody. The rhythmic background is a normal tempo hip-hop beat played on the acoustic drums. There is also a speech sample used in the beat. The atmosphere is groovy and crisp. This piece would fit perfectly in the soundtrack of a crime movie/TV series that takes place in the big city. It could also be used in the soundtrack of a crime/shootout video game. It could be playing at sports venues as well.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p29_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this enthusiastic Electro Hop. The tempo is fast with synthesiser articulation, Dj mixer and digital drum beats. The song has emphatic, insistent vocals, punchy, youthful, buoyant, funky,strong,psychedelic,  persuasive, groovy and untiring. This song is a contemporary Electronic HIp-Hop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p30_r0.wav"
+    },
+    {
+     "caption": "This is an instrumental hip-hop music piece. It is meant to be used as a rap beat. There is a fuzzy synth bass playing a groovy bass line with a mellow sounding keyboard playing alongside it. There is a loud electronic drum beat in the rhythmic background. This piece has a crisp and urban atmosphere. It could either be used as a rap beat or it could take place in the soundtrack of a crime movie/TV show with a modern city setting.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p31_r0.wav"
+    },
+    {
+     "caption": "A male singer sings this melody with a backup singer singing rapping vocals. The song is medium tempo, with a steady drumming rhythm, groovy bass line and keyboard accompaniment. The song is groovy and exciting. The song is a retro reggae song but has a poor audio quality.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p32_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of harmonizing male vocals, alongside background male vocals in the left channel and rough, repetitive male vocals in the right channel of the stereo image, singing over addictive synth lead melody, straight synth piano chords, boomy 808 bass and snaps. Right before the bass drops, there is a short snare roll. It sounds groovy and addictive, like something you would hear in clubs a lot.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p33_r0.wav"
+    },
+    {
+     "caption": "This is a hip-hop music piece. There is a male vocal rapping in the lead. The beat has a brass sample and a female voice sample. There is a strong bass sound. The rhythmic background is composed of a hip-hop electronic drum beat. There is an urban atmosphere. This piece could be playing in the soundtrack of a car street-racing video game.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p34_r0.wav"
+    },
+    {
+     "caption": "This is a British hip-hop music piece. There is a male vocal rapping in the lead. The beat in the background has its main melody being played by the acoustic guitar. A faint bass sound can be heard in the background. The rhythm is provided by an electronic drum beat. The atmosphere is hip and the sound is urban. This piece could be used in the soundtrack of a teenage drama movie that takes place in Great Britain.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p35_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song played on a speaker that features groovy piano melody, synth lead melody, strings power chords, punchy snare, shimmering shakers, claps and punchy kick hits. It sounds noisy and thin as it lacks bass frequencies.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p36_r0.wav"
+    },
+    {
+     "caption": "Someone is playing a melody on a clean e-guitar, then another e-guitar comes in with a different processed tone, adding some notes to the melody. An acoustic drum is playing a simple groove with a round and soft sounding bass. A male voice is singing/rapping on top with backing voices singing along. This song may be playing in a car on a road trip with friends.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p37_r0.wav"
+    },
+    {
+     "caption": "This is a hip-hop/dancehall music piece. There is a repeating female vocal sample in the lead. The piano is playing the chords of the song. There is a groovy bass guitar in the background. The rhythm is provided by an acoustic drum beat with a lot of rhythmic sound effects applied to give it more of a swing feel. The atmosphere of the piece is chill and urban. This piece could be the opening theme of a sit-com taking place in the big city.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p38_r0.wav"
+    },
+    {
+     "caption": "Someone is playing acoustic drums with a lot of fill-ins before breaking into the next part of the song. A e-guitar and e-bass are playing the same melody/chords to elevate the energy. Female voices are singing in harmony before a male voice starts to scream in a higher register and then starts rapping. The e-guitar then is playing, almost clean sound, melody. This song may be playing with headphones while skating.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p39_r0.wav"
+    },
+    {
+     "caption": "This audio is of a low quality recording. It is a hip-hop song featuring a male voice singing the main melody. This is accompanied by a female voice singing vocals in an angelic voice in the background. Programmed percussion plays a simple beat with the hi-hat being struck at every count. The bass plays the root notes of the chords. The bass notes are allowed to ring. This song has a slow tempo. This song can be played in a club.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p40_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this spirited hip-hop. The tempo is fast with synthesiser articulation, digital drum arrangements and vocal backup. The music is a youthful , enthusiastic, bouncy, punchy rhythmic patter with a dance groove. This song is contemporary Hip-Hop/ Rap.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p41_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a trap song that consists flat male vocal, alongside widely spread male ad libs, rapping over arpeggiated, echoing synth melody, sustained and distorted synth melody, boomy 808 bass, punchy snare, soft kick hits, bouncy hi hats and shimmering open hats. There is a short snare roll at the end of the first part of the loop. It sounds quiet, but still energetic and exciting.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p42_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists doubled, cool male vocals, alongside background male ad libs, rapping over jazzy piano chords, groovy kick, shimmering hi hats and soft snare hits all located in the right channel of the stereo image, making it unbalanced. The recording is noisy.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p43_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features an afrobeats song that consists flat male vocal, alongside wide harmonizing male vocals, rapping over sustained synth lead melody, short synth melody, groovy bass, soft kick hits, punchy snare, shimmering shakers and syncopated toms. The mix is bad, thus it sounds kind of unprofessional, but still energetic.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p44_r0.wav"
+    },
+    {
+     "caption": "This song contains digital drums playing a ragga groove with a light pitch shifting sub bass on the kick and snare. A soft synth pad is creating an atmosphere. A deep male voice is singing/rapping over the instrumental. This song may be playing in an urban club.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p45_r0.wav"
+    },
+    {
+     "caption": "A male vocalist sings this energetic rap. The tempo is fast with electronic music and synthesiser arrangements with digital drum rhythm and boomy bass. The song is upbeat, energetic, buoyant, punchy and youthful with a bright dance groove. This song is an EDM/Synth pop.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p46_r0.wav"
+    },
+    {
+     "caption": "This funk pop song features a male voice singing at a high pitch. The style of singing is rapping in this section. This is accompanied by a kick drum. The kick drum plays on every count of the bar for two bars followed by doubling the beat for the next two bars. In the gaps of the lines, a voice sings vocables. After two bars, the bass plays an ascending run. A siren sound is played in the background ascending along with the bass. This song can be played in a club.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p47_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a DJ scratching the vinyl of a hip hop song. There is a crowd talking in the background. The recording sounds muffled, noisy and it is in mono.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p48_r0.wav"
+    },
+    {
+     "caption": "This is a comedic electronic remix. It is a commercial that was transformed into a hip-hop beat. The male voice narrating in the original video was put through an autotune effect to give the impression that he is rapping the words. There is a keyboard and a synth bass in the melodic background while an electronic drum beat provides the rhythmic background. The atmosphere in this piece is amusing. The tempo of the piece is slightly fast-paced.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p49_r0.wav"
+    },
+    {
+     "caption": "This is a pop-rap/dance-rap piece. There is a male vocal rapping joined by the occasional samples of other rappers. The electronic drums and the electronic percussion are providing the rhythmic background. There is a strong 808-style syncopated bass. The atmosphere has a groovy feeling to it. This song could be used in nightclubs and sports venues.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p50_r0.wav"
+    },
+    {
+     "caption": "This song contains an acoustic drum sample playing a groove along with an e-bass line. A high pitched sound sample is playing along with an e-piano playing single notes in a higher register. A male voice is rapping in a higher register. In-between you can hear a gunshot and a male voice shouting. This song may be playing while doing sports.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p51_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of flat male vocals, alongside echoing whispering vocals, rapping over shimmering hi hats, punchy kick, boomy 808 bass, claps, quiet snare hits and arpeggiated synth melody. The song sounds energetic, especially because of the uptempo hi hat triplets.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p52_r0.wav"
+    },
+    {
+     "caption": "This is a kids music piece in the style of hip-hop. There is a female vocalist singing in a rap-like manner in the lead. The keyboard is playing the melody while there is a simple bass line in the background. A hip-hop electronic drum beat provides the rhythm. The atmosphere is playful. This piece can be used in the soundtrack of a kids TV show.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p53_r0.wav"
+    },
+    {
+     "caption": "This audio contains a digital reggaeton beat that uses some acoustic samples. In the background you can hear a soft bass playing along with the kick. A lot of male voices are rapping/speaking providing backing vocals that are spread across both sides of the speakers. This song may be playing at a party outside on the streets.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p54_r0.wav"
+    },
+    {
+     "caption": "This is a radio program recording from Romania. There is a male vocal rapping Romanian while another is beatboxing. Then, the rapper starts talking in a radio announcement voice. This recording could be sampled for use in beat-making.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p55_r0.wav"
+    },
+    {
+     "caption": "The hip-hop music excerpt features what sounds to be a doubled boy voice rapping. A typical hip-hop drum beat drives the pulse of the music. A sampled string sound is playing arpeggios as accompaniment. Other synth sounds can be heard playing short repeating melodies. The atmosphere is slightly tense.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p56_r0.wav"
+    },
+    {
+     "caption": "A male singer sings this rap vocals with backup singers in harmony. The song is medium tempo with typing and beeping tones, followed by steady drumming rhythm, groovy bass and keyboard harmony. The song is energetic and exciting. The song has a home video intro followed by a rap song.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p57_r0.wav"
+    },
+    {
+     "caption": "A drum is playing a groove and sounds like running through a low pass filter opening up. Synthesizer pads are playing a simple melody that gets repeated in the lower register with overtones. Panned to both sides of the speaker a simple melody is playing pulsating synth sounds. A   male voice is singing/streaming/rapping. The voice seems to be pitched down and processed with other effects. This song may be playing in a scary videogame.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p58_r0.wav"
+    },
+    {
+     "caption": "The Afrobeats song features a flat male vocal, supported by male ad libs in the right channel of the stereo image, rapping over punchy kicks, muffled claps, syncopated snare hits and pulsating synth pad chords. At the very end of the loop there is a short snippet of groovy synth bass, as the section changes. It sounds lower in quality mainly because of the bad sound selection, as the instruments are too thin and too digital.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p59_r0.wav"
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a flat male vocal rapping over punchy kick and snare hits, shimmering hi hats, DJ scratching sound effects and groovy bass. It sounds energetic, upbeat and groovy.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p60_r0.wav"
+    },
+    {
+     "caption": "The Pop song features a flat female vocal rapping, alongside passionate background female vocal singing, over straight piano chords, simple synth bass, wide distorted synth and wide synth brass chords, followed by groovy hi hats, punchy kick and snare hits. It sounds uplifting and energetic.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p61_r0.wav"
+    },
+    {
+     "caption": "These two rap songs contain acoustic drums/digital drums playing a simple beat and a beat with a 16th hihat. Strings and bells are playing the main melody. On top of that the male voice of each song is rapping over the instrumental. These songs may be played while riding in your car or while playing sports.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p62_r0.wav"
+    },
+    {
+     "caption": "A female vocalist sings this spirited rap. The tempo is medium with punchy drumming and synthesiser arrangements. The song is youthful,energetic,spirited with a catchy recurring vocal riff. The song is an Electro Rap/Hip-Hop song.",
+     "wav": "/teamspace/jobs/xsev-music-native-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/xsev_music_native_gen/pruned2_A_music_native_p63_r0.wav"
+    }
+   ]
+  }
+ ],
+ "convention": "one 64-item seed-once call per system, prompt_index 0..63",
+ "generation_provenance": {
+  "recovered2": {
+   "gen_manifest_sha256": "79db5b21203808352306fa24a5bf3bcad3fe2db4f7f18e308d9e9b06cd09757f",
+   "device": "cuda",
+   "checkpoint": "recovered2_dp1_ema",
+   "git_sha": "a45e643305ef16e836fa467e8756c7600c8fb841"
+  },
+  "pruned2_A": {
+   "gen_manifest_sha256": "3ad1687de453f3bed6ca805d7aab9ef57b67ba91f938f88d3ff2d0a013961a65",
+   "device": "cuda",
+   "checkpoint": "pruneA(dense_ema)[1,2,1,1]",
+   "git_sha": "a45e643305ef16e836fa467e8756c7600c8fb841"
+  }
+ }
+}

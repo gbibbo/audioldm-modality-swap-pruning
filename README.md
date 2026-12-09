@@ -190,14 +190,15 @@ scoring-window, effect. Regenerated from committed result artifacts by
 the superseded Draft-5 figures are in
 [`icassp/figs/archive/`](icassp/figs/archive/).
 
-### Project status (2026-12-07)
+### Project status (2026-12-09)
 
 * **Submitted:** the manuscript went to ICASSP 2027 as paper #7536 and has received three reviews.
 * **Rebuttal checks complete:** during the author-response period we ran the two checks requested
   in review, E1 (released raw pruned baseline) and E2 (generation-seed robustness). Both were
   pre-registered before any clip was generated, and both leave the main result unchanged (see
   [Rebuttal checks](#rebuttal-checks-icassp-2027-paper-7536-december-2026)).
-* **Response:** the author response is drafted and not yet submitted.
+* **Response:** the author response was submitted on 2026-12-09. Its drafts and the claim-by-claim checks are in
+  [`docs/rebuttal_7536_draft.md`](docs/rebuttal_7536_draft.md).
 * **Listening panel:** a blinded six-listener expert perceptual panel is designed, powered,
   loudness-normalised and platform-built but **not launched** (§5). It remains the one
   corroboration the paper lacks.
@@ -296,8 +297,10 @@ in the revised paper (Amendment 3 §1.8).
 * `configs/research/rebuttal_7536_e1_result.json` and `rebuttal_7536_e2_result.json`: the verdicts.
   The superseded partial verdicts are kept as `*_e1a_only.json` and `*_r0r1.json`.
 * [`configs/research/rebuttal_7536_data/`](configs/research/rebuttal_7536_data/): the per-prompt
-  scores of every host, the per-clip generation manifests (seed, dropout decision, WAV sha256) and
-  the frozen reference scores.
+  scores of every host, the per-clip generation manifests (seed, dropout decision, WAV sha256), the
+  frozen reference scores and the raw log of every Colab attempt.
+* [`configs/research/paper_score_outputs/`](configs/research/paper_score_outputs/): the per-prompt
+  scorer outputs behind the submitted paper's numbers.
 * [`docs/rebuttal_7536_status.md`](docs/rebuttal_7536_status.md): the execution log.
 * [`docs/experiment_ledger.md`](docs/experiment_ledger.md): every run, including the failed and
   stopped ones.
@@ -567,8 +570,12 @@ OPENBLAS_CORETYPE=Haswell .venv/bin/python scripts/research/paper_figs/make_draf
 # the submitted manuscript's sections are mapped to their artifacts in icassp/PAPER_COMPANION.md)
 OPENBLAS_CORETYPE=Haswell .venv/bin/python scripts/research/paper_figs/verify_draft5_numbers.py
 
-# severity-2 primary verdict, dense control, sweep and published-recipe verdicts (CPU; WAVs on disk)
+# severity-2 primary verdict, dense control, crop control, sweep and published-recipe verdicts
+# (CPU, offline: --verdict modes read only the committed per-prompt scorer outputs)
+mkdir -p artifacts/icassp_gate0/_score_tmp
+cp configs/research/paper_score_outputs/score_tmp/*.json artifacts/icassp_gate0/_score_tmp/
 OPENBLAS_CORETYPE=Haswell .venv/bin/python scripts/research/xsev_score_verdict.py
+OPENBLAS_CORETYPE=Haswell .venv/bin/python scripts/research/native_crop_analysis.py --verdict
 OPENBLAS_CORETYPE=Haswell .venv/bin/python scripts/research/draft5_opsweep_verdict.py --exp sweep --verdict
 OPENBLAS_CORETYPE=Haswell .venv/bin/python scripts/research/draft5_opsweep_verdict.py --exp pubrecipe --verdict
 
@@ -615,6 +622,10 @@ project remote. The committed copies are in `configs/research/rebuttal_7536_data
 Public checkpoints and the AudioCaps corpus are fetched and md5-verified by
 `bash scripts/research/fetch_public_artifacts.sh`; they are not redistributed here.
 
+Generated WAVs are not in Git. The paper's frozen clips are on the Lightning Studio, and the rebuttal clips are on
+the project remote. Every clip can be regenerated from the seed, recipe and code SHA in its manifest; see
+[`configs/research/paper_score_outputs/README.md`](configs/research/paper_score_outputs/README.md).
+
 ## Repository structure
 
 ```text
@@ -625,7 +636,8 @@ scripts/research/   reproducible entrypoints, verification scripts, figure build
 scripts/ops/        operations: Studio idle guard, job watchdog, direct Colab driver (rebuttal runs)
 tests/research/     CPU test suite (27 modules; stdlib runner, pytest is not in the lock)
 configs/research/   frozen manifests, pre-registrations, SHA-stamped result artifacts
-  rebuttal_7536_data/   per-prompt scores, per-clip manifests, frozen reference scores (rebuttal E1, E2)
+  paper_score_outputs/  per-prompt scorer outputs behind the paper's numbers (input of every --verdict)
+  rebuttal_7536_data/   per-prompt scores, per-clip manifests, frozen reference scores, job logs (rebuttal E1, E2)
 listening_study/    static blinded listening platform (audio and keys excluded from VCS)
 docs/               execution contract, protocols, ledger, claims matrix, budget, audits, draft
 data/ artifacts/ _external/                                            [not versioned]

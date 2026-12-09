@@ -1,0 +1,981 @@
+{
+ "groups": [
+  {
+   "name": "dense10s__dense",
+   "items": [
+    {
+     "caption": "Wind and then a short ambulance siren repeats several times",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p0_r0.wav"
+    },
+    {
+     "caption": "Repeated ticking culminates in a sliding click",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p1_r0.wav"
+    },
+    {
+     "caption": "A male speech and metal clanging.",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p2_r0.wav"
+    },
+    {
+     "caption": "A train honks horn and passes by",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p3_r0.wav"
+    },
+    {
+     "caption": "An infant and a woman laughing followed by someone spits then a woman talking",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p4_r0.wav"
+    },
+    {
+     "caption": "Water hissing followed by a man breathing aloud then a toilet flushing",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p5_r0.wav"
+    },
+    {
+     "caption": "A man and a woman talking followed by a bell ringing and a cat meowing as a crowd of people applaud",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p6_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine running idle then revving as a crowd of people talk in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p7_r0.wav"
+    },
+    {
+     "caption": "A vehicle motor running idle followed by a car horn honking then a group of men groaning",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p8_r0.wav"
+    },
+    {
+     "caption": "A gun cocking then firing as metal clanks on a hard surface followed by a man talking during an electronic laser effect as gunshots and explosions go off in the distance",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p9_r0.wav"
+    },
+    {
+     "caption": "Clip-clop of horse with an engine idling in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p10_r0.wav"
+    },
+    {
+     "caption": "Race cars are racing and skidding tires",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p11_r0.wav"
+    },
+    {
+     "caption": "A man speaking followed by a crowd applauding and cheering",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p12_r0.wav"
+    },
+    {
+     "caption": "Water trickling with man speaking",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p13_r0.wav"
+    },
+    {
+     "caption": "Wood being scraped along with mechanical sounds",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p14_r0.wav"
+    },
+    {
+     "caption": "A baby is crying and a person sneezes then another person speaks",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p15_r0.wav"
+    },
+    {
+     "caption": "Rhythmic ticking is occurring",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p16_r0.wav"
+    },
+    {
+     "caption": "An animal makes squeaking noises with buzzing background sounds, and a dog barks",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p17_r0.wav"
+    },
+    {
+     "caption": "An adult male speaks, a tapping sound occurs, and frogs croak",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p18_r0.wav"
+    },
+    {
+     "caption": "An adult speaks over a telephone and then an adult male speaks, and this pattern repeats three times",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p19_r0.wav"
+    },
+    {
+     "caption": "Burping and laughing by girls with distant speaking of a television",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p20_r0.wav"
+    },
+    {
+     "caption": "An aircraft taking off with some wind noises in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p21_r0.wav"
+    },
+    {
+     "caption": "A man speaks with low speech in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p22_r0.wav"
+    },
+    {
+     "caption": "A hum of a train engine passing with a blowing horn",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p23_r0.wav"
+    },
+    {
+     "caption": "A maniacal laugh followed by a crying baby",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p24_r0.wav"
+    },
+    {
+     "caption": "A woman talking as a door closes shut followed by another woman talking",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p25_r0.wav"
+    },
+    {
+     "caption": "The hiss of spraying",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p26_r0.wav"
+    },
+    {
+     "caption": "A wind blows as a man speaks outside",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p27_r0.wav"
+    },
+    {
+     "caption": "Mechanical humming with pigeons cooing and a person speaking briefly",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p28_r0.wav"
+    },
+    {
+     "caption": "A baby cries and a small child speaks",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p29_r0.wav"
+    },
+    {
+     "caption": "A man talking followed by a camera muffling and footsteps shuffling then wood lightly clanking",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p30_r0.wav"
+    },
+    {
+     "caption": "Several church bells ringing",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p31_r0.wav"
+    },
+    {
+     "caption": "A bus engine running as several vehicles pass by and car horns honk in the distance",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p32_r0.wav"
+    },
+    {
+     "caption": "A faucet pouring water as a plastic container fills with liquid and scrubbing against a plastic surface while water trickles",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p33_r0.wav"
+    },
+    {
+     "caption": "Explosion followed by man speaking a short bit of music at the end",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p34_r0.wav"
+    },
+    {
+     "caption": "An aircraft engine running as a crowd of people talk in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p35_r0.wav"
+    },
+    {
+     "caption": "A motorcycle engine running idle while two men communicate with each other",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p36_r0.wav"
+    },
+    {
+     "caption": "Wood lightly shuffling as insects buzz and birds chirp in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p37_r0.wav"
+    },
+    {
+     "caption": "A duck quacking and a bird chirping followed by footsteps on a wooden surface then a man talking",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p38_r0.wav"
+    },
+    {
+     "caption": "A man is speaking with the wind blowing in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p39_r0.wav"
+    },
+    {
+     "caption": "A man talking as a dog barks in the distance while wind blows into a microphone",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p40_r0.wav"
+    },
+    {
+     "caption": "Males speaking and then a clock ticks twice",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p41_r0.wav"
+    },
+    {
+     "caption": "A man talking then meowing and hissing",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p42_r0.wav"
+    },
+    {
+     "caption": "An adult male speaks, a bird chirps harshly, and then the adult male and an adult female speak",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p43_r0.wav"
+    },
+    {
+     "caption": "A woman speaking then coughing as a river stream flows followed by a series of plastic clacking",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p44_r0.wav"
+    },
+    {
+     "caption": "An idle helicopter engine running",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p45_r0.wav"
+    },
+    {
+     "caption": "A person sneezes and then speaks with clock ticking in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p46_r0.wav"
+    },
+    {
+     "caption": "Eructation sounds in slow motion followed by speech in slow motion",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p47_r0.wav"
+    },
+    {
+     "caption": "One long chime",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p48_r0.wav"
+    },
+    {
+     "caption": "Metal clanking followed by plastic rattling and air spraying with a group of people talking faintly in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p49_r0.wav"
+    },
+    {
+     "caption": "A person is sawing wood and music is playing in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p50_r0.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p51_r0.wav"
+    },
+    {
+     "caption": "Hissing spray is occurring, and liquid is pattering on a surface",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p52_r0.wav"
+    },
+    {
+     "caption": "A man is talking as water is running along with tapping noises",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p53_r0.wav"
+    },
+    {
+     "caption": "A man talking then another man talking followed by a group of people laughing then another man talking",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p54_r0.wav"
+    },
+    {
+     "caption": "Whimpering of several small dogs",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p55_r0.wav"
+    },
+    {
+     "caption": "Humming noise then sneezing and coughing",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p56_r0.wav"
+    },
+    {
+     "caption": "Digital beeping followed by rapid vibrations and humming",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p57_r0.wav"
+    },
+    {
+     "caption": "A domestic pet is making noises and a baby cries",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p58_r0.wav"
+    },
+    {
+     "caption": "A man speaking as vehicles drive by and leaves rustling",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p59_r0.wav"
+    },
+    {
+     "caption": "Rustling and shaking followed by a horn and gusts of wind",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p60_r0.wav"
+    },
+    {
+     "caption": "Paper is crinkling and crumpling, and thumping occurs",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p61_r0.wav"
+    },
+    {
+     "caption": "Rapid gunfire with far away voice",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p62_r0.wav"
+    },
+    {
+     "caption": "A man speaks with distant traffic passing and some nearby rattling",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p63_r0.wav"
+    },
+    {
+     "caption": "Ocean waves crashing and water trickling",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p64_r0.wav"
+    },
+    {
+     "caption": "A mid-size motor vehicle engine is revving repeatedly, while people talk in the background",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p65_r0.wav"
+    },
+    {
+     "caption": "Waves and wind rake a shore",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p66_r0.wav"
+    },
+    {
+     "caption": "Rain falls, tapping on metal, a vehicle runs in the distance, the tapping sound fades as the rain continues",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p67_r0.wav"
+    },
+    {
+     "caption": "A man speaks nearby and another speaks over the phone",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p68_r0.wav"
+    },
+    {
+     "caption": "An idle vehicle engine running followed by a gear cranking then revving",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p69_r0.wav"
+    },
+    {
+     "caption": "People are giggling, and a man speaks",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p70_r0.wav"
+    },
+    {
+     "caption": "U'A clock ticking followed by a cuckoo bird cooing then music playing.",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p71_r0.wav"
+    },
+    {
+     "caption": "A man speaking continuously",
+     "wav": "/teamspace/jobs/reversal-xsev-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p72_r0.wav"
+    },
+    {
+     "caption": "Wind blowing followed by people speaking then a loud burst of thunder",
+     "wav": "/teamspace/jobs/xsev-dense-tail-3/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p73_r0.wav"
+    },
+    {
+     "caption": "Birds chirping and then a dog barking and a duck quaking",
+     "wav": "/teamspace/jobs/xsev-dense-tail-3/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p74_r0.wav"
+    },
+    {
+     "caption": "Bells ringing with voices in background and wind blowing",
+     "wav": "/teamspace/jobs/xsev-dense-tail-3/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p75_r0.wav"
+    },
+    {
+     "caption": "A woman speaking",
+     "wav": "/teamspace/jobs/xsev-dense-tail-3/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p76_r0.wav"
+    },
+    {
+     "caption": "A man shouting then laughing as wind blows heavily into a microphone",
+     "wav": "/teamspace/jobs/xsev-dense-tail-3/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p77_r0.wav"
+    },
+    {
+     "caption": "Mid frequency of multiple people in the distance talking and yelling, followed by coughing",
+     "wav": "/teamspace/jobs/xsev-dense-tail-3/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p78_r0.wav"
+    },
+    {
+     "caption": "A man talking as footsteps run on concrete followed by a series of gunshots firing a gun cocking while another man talks in the background before a dog growls",
+     "wav": "/teamspace/jobs/xsev-dense-tail-3/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_xsev_gen/dense_dense_native_p79_r0.wav"
+    }
+   ]
+  },
+  {
+   "name": "dense10s__pruned_sev1",
+   "items": [
+    {
+     "caption": "Wind and then a short ambulance siren repeats several times",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p0_r0.wav"
+    },
+    {
+     "caption": "Repeated ticking culminates in a sliding click",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p1_r0.wav"
+    },
+    {
+     "caption": "A male speech and metal clanging.",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p2_r0.wav"
+    },
+    {
+     "caption": "A train honks horn and passes by",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p3_r0.wav"
+    },
+    {
+     "caption": "An infant and a woman laughing followed by someone spits then a woman talking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p4_r0.wav"
+    },
+    {
+     "caption": "Water hissing followed by a man breathing aloud then a toilet flushing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p5_r0.wav"
+    },
+    {
+     "caption": "A man and a woman talking followed by a bell ringing and a cat meowing as a crowd of people applaud",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p6_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine running idle then revving as a crowd of people talk in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p7_r0.wav"
+    },
+    {
+     "caption": "A vehicle motor running idle followed by a car horn honking then a group of men groaning",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p8_r0.wav"
+    },
+    {
+     "caption": "A gun cocking then firing as metal clanks on a hard surface followed by a man talking during an electronic laser effect as gunshots and explosions go off in the distance",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p9_r0.wav"
+    },
+    {
+     "caption": "Clip-clop of horse with an engine idling in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p10_r0.wav"
+    },
+    {
+     "caption": "Race cars are racing and skidding tires",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p11_r0.wav"
+    },
+    {
+     "caption": "A man speaking followed by a crowd applauding and cheering",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p12_r0.wav"
+    },
+    {
+     "caption": "Water trickling with man speaking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p13_r0.wav"
+    },
+    {
+     "caption": "Wood being scraped along with mechanical sounds",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p14_r0.wav"
+    },
+    {
+     "caption": "A baby is crying and a person sneezes then another person speaks",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p15_r0.wav"
+    },
+    {
+     "caption": "Rhythmic ticking is occurring",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p16_r0.wav"
+    },
+    {
+     "caption": "An animal makes squeaking noises with buzzing background sounds, and a dog barks",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p17_r0.wav"
+    },
+    {
+     "caption": "An adult male speaks, a tapping sound occurs, and frogs croak",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p18_r0.wav"
+    },
+    {
+     "caption": "An adult speaks over a telephone and then an adult male speaks, and this pattern repeats three times",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p19_r0.wav"
+    },
+    {
+     "caption": "Burping and laughing by girls with distant speaking of a television",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p20_r0.wav"
+    },
+    {
+     "caption": "An aircraft taking off with some wind noises in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p21_r0.wav"
+    },
+    {
+     "caption": "A man speaks with low speech in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p22_r0.wav"
+    },
+    {
+     "caption": "A hum of a train engine passing with a blowing horn",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p23_r0.wav"
+    },
+    {
+     "caption": "A maniacal laugh followed by a crying baby",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p24_r0.wav"
+    },
+    {
+     "caption": "A woman talking as a door closes shut followed by another woman talking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p25_r0.wav"
+    },
+    {
+     "caption": "The hiss of spraying",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p26_r0.wav"
+    },
+    {
+     "caption": "A wind blows as a man speaks outside",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p27_r0.wav"
+    },
+    {
+     "caption": "Mechanical humming with pigeons cooing and a person speaking briefly",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p28_r0.wav"
+    },
+    {
+     "caption": "A baby cries and a small child speaks",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p29_r0.wav"
+    },
+    {
+     "caption": "A man talking followed by a camera muffling and footsteps shuffling then wood lightly clanking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p30_r0.wav"
+    },
+    {
+     "caption": "Several church bells ringing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p31_r0.wav"
+    },
+    {
+     "caption": "A bus engine running as several vehicles pass by and car horns honk in the distance",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p32_r0.wav"
+    },
+    {
+     "caption": "A faucet pouring water as a plastic container fills with liquid and scrubbing against a plastic surface while water trickles",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p33_r0.wav"
+    },
+    {
+     "caption": "Explosion followed by man speaking a short bit of music at the end",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p34_r0.wav"
+    },
+    {
+     "caption": "An aircraft engine running as a crowd of people talk in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p35_r0.wav"
+    },
+    {
+     "caption": "A motorcycle engine running idle while two men communicate with each other",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p36_r0.wav"
+    },
+    {
+     "caption": "Wood lightly shuffling as insects buzz and birds chirp in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p37_r0.wav"
+    },
+    {
+     "caption": "A duck quacking and a bird chirping followed by footsteps on a wooden surface then a man talking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p38_r0.wav"
+    },
+    {
+     "caption": "A man is speaking with the wind blowing in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p39_r0.wav"
+    },
+    {
+     "caption": "A man talking as a dog barks in the distance while wind blows into a microphone",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p40_r0.wav"
+    },
+    {
+     "caption": "Males speaking and then a clock ticks twice",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p41_r0.wav"
+    },
+    {
+     "caption": "A man talking then meowing and hissing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p42_r0.wav"
+    },
+    {
+     "caption": "An adult male speaks, a bird chirps harshly, and then the adult male and an adult female speak",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p43_r0.wav"
+    },
+    {
+     "caption": "A woman speaking then coughing as a river stream flows followed by a series of plastic clacking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p44_r0.wav"
+    },
+    {
+     "caption": "An idle helicopter engine running",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p45_r0.wav"
+    },
+    {
+     "caption": "A person sneezes and then speaks with clock ticking in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p46_r0.wav"
+    },
+    {
+     "caption": "Eructation sounds in slow motion followed by speech in slow motion",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p47_r0.wav"
+    },
+    {
+     "caption": "One long chime",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p48_r0.wav"
+    },
+    {
+     "caption": "Metal clanking followed by plastic rattling and air spraying with a group of people talking faintly in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p49_r0.wav"
+    },
+    {
+     "caption": "A person is sawing wood and music is playing in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p50_r0.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p51_r0.wav"
+    },
+    {
+     "caption": "Hissing spray is occurring, and liquid is pattering on a surface",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p52_r0.wav"
+    },
+    {
+     "caption": "A man is talking as water is running along with tapping noises",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p53_r0.wav"
+    },
+    {
+     "caption": "A man talking then another man talking followed by a group of people laughing then another man talking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p54_r0.wav"
+    },
+    {
+     "caption": "Whimpering of several small dogs",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p55_r0.wav"
+    },
+    {
+     "caption": "Humming noise then sneezing and coughing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p56_r0.wav"
+    },
+    {
+     "caption": "Digital beeping followed by rapid vibrations and humming",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p57_r0.wav"
+    },
+    {
+     "caption": "A domestic pet is making noises and a baby cries",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p58_r0.wav"
+    },
+    {
+     "caption": "A man speaking as vehicles drive by and leaves rustling",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p59_r0.wav"
+    },
+    {
+     "caption": "Rustling and shaking followed by a horn and gusts of wind",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p60_r0.wav"
+    },
+    {
+     "caption": "Paper is crinkling and crumpling, and thumping occurs",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p61_r0.wav"
+    },
+    {
+     "caption": "Rapid gunfire with far away voice",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p62_r0.wav"
+    },
+    {
+     "caption": "A man speaks with distant traffic passing and some nearby rattling",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p63_r0.wav"
+    },
+    {
+     "caption": "Ocean waves crashing and water trickling",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p64_r0.wav"
+    },
+    {
+     "caption": "A mid-size motor vehicle engine is revving repeatedly, while people talk in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p65_r0.wav"
+    },
+    {
+     "caption": "Waves and wind rake a shore",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p66_r0.wav"
+    },
+    {
+     "caption": "Rain falls, tapping on metal, a vehicle runs in the distance, the tapping sound fades as the rain continues",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p67_r0.wav"
+    },
+    {
+     "caption": "A man speaks nearby and another speaks over the phone",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p68_r0.wav"
+    },
+    {
+     "caption": "An idle vehicle engine running followed by a gear cranking then revving",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p69_r0.wav"
+    },
+    {
+     "caption": "People are giggling, and a man speaks",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p70_r0.wav"
+    },
+    {
+     "caption": "U'A clock ticking followed by a cuckoo bird cooing then music playing.",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p71_r0.wav"
+    },
+    {
+     "caption": "A man speaking continuously",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p72_r0.wav"
+    },
+    {
+     "caption": "Wind blowing followed by people speaking then a loud burst of thunder",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p73_r0.wav"
+    },
+    {
+     "caption": "Birds chirping and then a dog barking and a duck quaking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p74_r0.wav"
+    },
+    {
+     "caption": "Bells ringing with voices in background and wind blowing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p75_r0.wav"
+    },
+    {
+     "caption": "A woman speaking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p76_r0.wav"
+    },
+    {
+     "caption": "A man shouting then laughing as wind blows heavily into a microphone",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p77_r0.wav"
+    },
+    {
+     "caption": "Mid frequency of multiple people in the distance talking and yelling, followed by coughing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p78_r0.wav"
+    },
+    {
+     "caption": "A man talking as footsteps run on concrete followed by a series of gunshots firing a gun cocking while another man talks in the background before a dog growls",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_pruned_ema_reconstructed_noadapter_alt10s_p79_r0.wav"
+    }
+   ]
+  },
+  {
+   "name": "dense10s__recovered_sev1",
+   "items": [
+    {
+     "caption": "Wind and then a short ambulance siren repeats several times",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p0_r0.wav"
+    },
+    {
+     "caption": "Repeated ticking culminates in a sliding click",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p1_r0.wav"
+    },
+    {
+     "caption": "A male speech and metal clanging.",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p2_r0.wav"
+    },
+    {
+     "caption": "A train honks horn and passes by",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p3_r0.wav"
+    },
+    {
+     "caption": "An infant and a woman laughing followed by someone spits then a woman talking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p4_r0.wav"
+    },
+    {
+     "caption": "Water hissing followed by a man breathing aloud then a toilet flushing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p5_r0.wav"
+    },
+    {
+     "caption": "A man and a woman talking followed by a bell ringing and a cat meowing as a crowd of people applaud",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p6_r0.wav"
+    },
+    {
+     "caption": "A vehicle engine running idle then revving as a crowd of people talk in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p7_r0.wav"
+    },
+    {
+     "caption": "A vehicle motor running idle followed by a car horn honking then a group of men groaning",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p8_r0.wav"
+    },
+    {
+     "caption": "A gun cocking then firing as metal clanks on a hard surface followed by a man talking during an electronic laser effect as gunshots and explosions go off in the distance",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p9_r0.wav"
+    },
+    {
+     "caption": "Clip-clop of horse with an engine idling in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p10_r0.wav"
+    },
+    {
+     "caption": "Race cars are racing and skidding tires",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p11_r0.wav"
+    },
+    {
+     "caption": "A man speaking followed by a crowd applauding and cheering",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p12_r0.wav"
+    },
+    {
+     "caption": "Water trickling with man speaking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p13_r0.wav"
+    },
+    {
+     "caption": "Wood being scraped along with mechanical sounds",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p14_r0.wav"
+    },
+    {
+     "caption": "A baby is crying and a person sneezes then another person speaks",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p15_r0.wav"
+    },
+    {
+     "caption": "Rhythmic ticking is occurring",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p16_r0.wav"
+    },
+    {
+     "caption": "An animal makes squeaking noises with buzzing background sounds, and a dog barks",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p17_r0.wav"
+    },
+    {
+     "caption": "An adult male speaks, a tapping sound occurs, and frogs croak",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p18_r0.wav"
+    },
+    {
+     "caption": "An adult speaks over a telephone and then an adult male speaks, and this pattern repeats three times",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p19_r0.wav"
+    },
+    {
+     "caption": "Burping and laughing by girls with distant speaking of a television",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p20_r0.wav"
+    },
+    {
+     "caption": "An aircraft taking off with some wind noises in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p21_r0.wav"
+    },
+    {
+     "caption": "A man speaks with low speech in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p22_r0.wav"
+    },
+    {
+     "caption": "A hum of a train engine passing with a blowing horn",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p23_r0.wav"
+    },
+    {
+     "caption": "A maniacal laugh followed by a crying baby",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p24_r0.wav"
+    },
+    {
+     "caption": "A woman talking as a door closes shut followed by another woman talking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p25_r0.wav"
+    },
+    {
+     "caption": "The hiss of spraying",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p26_r0.wav"
+    },
+    {
+     "caption": "A wind blows as a man speaks outside",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p27_r0.wav"
+    },
+    {
+     "caption": "Mechanical humming with pigeons cooing and a person speaking briefly",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p28_r0.wav"
+    },
+    {
+     "caption": "A baby cries and a small child speaks",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p29_r0.wav"
+    },
+    {
+     "caption": "A man talking followed by a camera muffling and footsteps shuffling then wood lightly clanking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p30_r0.wav"
+    },
+    {
+     "caption": "Several church bells ringing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p31_r0.wav"
+    },
+    {
+     "caption": "A bus engine running as several vehicles pass by and car horns honk in the distance",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p32_r0.wav"
+    },
+    {
+     "caption": "A faucet pouring water as a plastic container fills with liquid and scrubbing against a plastic surface while water trickles",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p33_r0.wav"
+    },
+    {
+     "caption": "Explosion followed by man speaking a short bit of music at the end",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p34_r0.wav"
+    },
+    {
+     "caption": "An aircraft engine running as a crowd of people talk in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p35_r0.wav"
+    },
+    {
+     "caption": "A motorcycle engine running idle while two men communicate with each other",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p36_r0.wav"
+    },
+    {
+     "caption": "Wood lightly shuffling as insects buzz and birds chirp in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p37_r0.wav"
+    },
+    {
+     "caption": "A duck quacking and a bird chirping followed by footsteps on a wooden surface then a man talking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p38_r0.wav"
+    },
+    {
+     "caption": "A man is speaking with the wind blowing in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p39_r0.wav"
+    },
+    {
+     "caption": "A man talking as a dog barks in the distance while wind blows into a microphone",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p40_r0.wav"
+    },
+    {
+     "caption": "Males speaking and then a clock ticks twice",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p41_r0.wav"
+    },
+    {
+     "caption": "A man talking then meowing and hissing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p42_r0.wav"
+    },
+    {
+     "caption": "An adult male speaks, a bird chirps harshly, and then the adult male and an adult female speak",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p43_r0.wav"
+    },
+    {
+     "caption": "A woman speaking then coughing as a river stream flows followed by a series of plastic clacking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p44_r0.wav"
+    },
+    {
+     "caption": "An idle helicopter engine running",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p45_r0.wav"
+    },
+    {
+     "caption": "A person sneezes and then speaks with clock ticking in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p46_r0.wav"
+    },
+    {
+     "caption": "Eructation sounds in slow motion followed by speech in slow motion",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p47_r0.wav"
+    },
+    {
+     "caption": "One long chime",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p48_r0.wav"
+    },
+    {
+     "caption": "Metal clanking followed by plastic rattling and air spraying with a group of people talking faintly in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p49_r0.wav"
+    },
+    {
+     "caption": "A person is sawing wood and music is playing in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p50_r0.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p51_r0.wav"
+    },
+    {
+     "caption": "Hissing spray is occurring, and liquid is pattering on a surface",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p52_r0.wav"
+    },
+    {
+     "caption": "A man is talking as water is running along with tapping noises",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p53_r0.wav"
+    },
+    {
+     "caption": "A man talking then another man talking followed by a group of people laughing then another man talking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p54_r0.wav"
+    },
+    {
+     "caption": "Whimpering of several small dogs",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p55_r0.wav"
+    },
+    {
+     "caption": "Humming noise then sneezing and coughing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p56_r0.wav"
+    },
+    {
+     "caption": "Digital beeping followed by rapid vibrations and humming",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p57_r0.wav"
+    },
+    {
+     "caption": "A domestic pet is making noises and a baby cries",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p58_r0.wav"
+    },
+    {
+     "caption": "A man speaking as vehicles drive by and leaves rustling",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p59_r0.wav"
+    },
+    {
+     "caption": "Rustling and shaking followed by a horn and gusts of wind",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p60_r0.wav"
+    },
+    {
+     "caption": "Paper is crinkling and crumpling, and thumping occurs",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p61_r0.wav"
+    },
+    {
+     "caption": "Rapid gunfire with far away voice",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p62_r0.wav"
+    },
+    {
+     "caption": "A man speaks with distant traffic passing and some nearby rattling",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p63_r0.wav"
+    },
+    {
+     "caption": "Ocean waves crashing and water trickling",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p64_r0.wav"
+    },
+    {
+     "caption": "A mid-size motor vehicle engine is revving repeatedly, while people talk in the background",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p65_r0.wav"
+    },
+    {
+     "caption": "Waves and wind rake a shore",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p66_r0.wav"
+    },
+    {
+     "caption": "Rain falls, tapping on metal, a vehicle runs in the distance, the tapping sound fades as the rain continues",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p67_r0.wav"
+    },
+    {
+     "caption": "A man speaks nearby and another speaks over the phone",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p68_r0.wav"
+    },
+    {
+     "caption": "An idle vehicle engine running followed by a gear cranking then revving",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p69_r0.wav"
+    },
+    {
+     "caption": "People are giggling, and a man speaks",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p70_r0.wav"
+    },
+    {
+     "caption": "U'A clock ticking followed by a cuckoo bird cooing then music playing.",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p71_r0.wav"
+    },
+    {
+     "caption": "A man speaking continuously",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p72_r0.wav"
+    },
+    {
+     "caption": "Wind blowing followed by people speaking then a loud burst of thunder",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p73_r0.wav"
+    },
+    {
+     "caption": "Birds chirping and then a dog barking and a duck quaking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p74_r0.wav"
+    },
+    {
+     "caption": "Bells ringing with voices in background and wind blowing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p75_r0.wav"
+    },
+    {
+     "caption": "A woman speaking",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p76_r0.wav"
+    },
+    {
+     "caption": "A man shouting then laughing as wind blows heavily into a microphone",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p77_r0.wav"
+    },
+    {
+     "caption": "Mid frequency of multiple people in the distance talking and yelling, followed by coughing",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p78_r0.wav"
+    },
+    {
+     "caption": "A man talking as footsteps run on concrete followed by a series of gunshots firing a gun cocking while another man talks in the background before a dog growls",
+     "wav": "/teamspace/jobs/reversal-armd-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/reversal_armd_gen/p1_recovered_noadapter_alt10s_p79_r0.wav"
+    }
+   ]
+  }
+ ],
+ "convention": "one 80-item seed-once call per system (Arm-D dense control)",
+ "order": "subset_prompt_index 0..79; all 10.24s / paired x_T"
+}

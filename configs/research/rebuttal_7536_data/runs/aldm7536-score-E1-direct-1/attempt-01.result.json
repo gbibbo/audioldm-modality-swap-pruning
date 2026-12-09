@@ -1,0 +1,11 @@
+{
+ "job": "aldm7536-score-E1-direct-1",
+ "attempt": 1,
+ "session": "scoreE1",
+ "outcome": "done",
+ "finished_utc": "2026-12-07T08:43:18Z",
+ "ref": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+ "ops_sha": "d9eb474d400be07c4c416f4d5396242d8bbb8713",
+ "gpu": "CPU",
+ "high_mem": false
+}

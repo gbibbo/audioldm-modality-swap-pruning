@@ -2953,3 +2953,15 @@ Gabriel: "dame los números nuevos y yo me encargo de la edición / dame el repo
   * Every negative comment of the three reviews now has a labelled answer.
   * One suggested edit (still 399 words): put the 82% AudioCaps contrast next to the 12% hip-hop/rap figure in the music answer.
 * 2026-12-09 (MVD afternoon) | REBUTTAL-7536 review of Gabriel's scannable version 3 (399 words) | Approved. Only the music answer changed: 12 % on hip-hop/rap vs 82 % on AudioCaps at 10.24 s (submitted Secs. 3.1, 3.3); the rest is version 2, already verified. Stored in `docs/rebuttal_7536_draft.md`.
+* 2026-12-09 (MVD) | REBUTTAL-7536-SUBMITTED-AND-HANDOVER | Gabriel submitted the author response (last approved text: scannable version 3, 399 words; the exact submitted text is held by ICASSP).
+  * Hand-over before the Windows working copy is deleted. Audit of every gitignored local file:
+    * `artifacts/icassp_gate0/_score_tmp/` (42 per-prompt scorer outputs, 5.0 MB, byte-identical to the 2026-12-06 Studio recovery): now versioned in `configs/research/paper_score_outputs/score_tmp/`, with the 9 frozen severity-2 generation manifests and `SHA256SUMS`.
+    * `artifacts/icassp_gate0/frozen_drop/upload/*.json` (4 frozen r0 cell manifests with WAV sha256): now in `configs/research/rebuttal_7536_data/manifests_r0_frozen/`.
+    * `artifacts/rebuttal_7536/direct/*/attempt-*` (raw logs and results of every direct Colab attempt, including the failed ones; scanned for credentials and personal paths, none found): now in `configs/research/rebuttal_7536_data/runs/`.
+    * The per-job driver copies (`start.py`, `poll.py`) belong to the external GPU-queue tool and were not copied.
+  * Check: `native_crop_analysis.py --verdict` run from these files reproduces `native_crop_analysis_result.json` (only the line endings differ: CRLF on Windows).
+  * Not versioned, by rule:
+    * `frozen_7536.tar` and the 768 r0 WAVs (generated audio; also on the Lightning Studio; sha256 `562a8e5a…`);
+    * `sorted_indexes_dict.pkl` (public, fetched and md5-verified by `fetch_public_artifacts.sh`);
+    * `.venv*`.
+  * Lightning Studio not stopped by the agent: unreachable from this PC (CLI 410, SDK 403); Gabriel stops it from the web UI.

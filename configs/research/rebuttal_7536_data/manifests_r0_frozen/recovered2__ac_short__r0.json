@@ -1,0 +1,1161 @@
+{
+ "cell": "frozen__recovered2__ac_short__r0",
+ "rows": [
+  {
+   "prompt_index": 0,
+   "ytid": "-DmjkgWa-rw",
+   "wav": "recovered2_ac_short_p0_r0.wav",
+   "wav_sha256": "cdeb9450f2229e444facd21f820bd1df31d8768e1a8a217b5a6f804f4eb1848c"
+  },
+  {
+   "prompt_index": 1,
+   "ytid": "ilspW7JRjAg",
+   "wav": "recovered2_ac_short_p1_r0.wav",
+   "wav_sha256": "5dff32af54fc174c0a6f5039cd85aa6ea815034f712847580fa40918efa922f2"
+  },
+  {
+   "prompt_index": 2,
+   "ytid": "U5ij0M7T-hk",
+   "wav": "recovered2_ac_short_p2_r0.wav",
+   "wav_sha256": "40678fe5b3f4217b94d6be1d1789a41df8a919361d9ea07c204611141c924153"
+  },
+  {
+   "prompt_index": 3,
+   "ytid": "CMNlIW6Lkwc",
+   "wav": "recovered2_ac_short_p3_r0.wav",
+   "wav_sha256": "8c90e4fdd48910cfd2e6dd9526ca3a209d820b10acd1bbaf10191c0cf4bf56f3"
+  },
+  {
+   "prompt_index": 4,
+   "ytid": "ptIksg9KEac",
+   "wav": "recovered2_ac_short_p4_r0.wav",
+   "wav_sha256": "90d2a77cb833a6e18ff1673800d5b926d2867c994cb8dac1be42f8c1e1cff8be"
+  },
+  {
+   "prompt_index": 5,
+   "ytid": "GMP8m09j5vk",
+   "wav": "recovered2_ac_short_p5_r0.wav",
+   "wav_sha256": "7ee6869f7932cdb9a1717f5c9c75e56fb93c578b5347f4281a3e4f181188fbb3"
+  },
+  {
+   "prompt_index": 6,
+   "ytid": "2ErfX6ZT5pM",
+   "wav": "recovered2_ac_short_p6_r0.wav",
+   "wav_sha256": "d1c8105cfa3cf02759b657b54f79b8babad765a9d79a8b9336eee4a910c815fa"
+  },
+  {
+   "prompt_index": 7,
+   "ytid": "XWw7ZM1c_QA",
+   "wav": "recovered2_ac_short_p7_r0.wav",
+   "wav_sha256": "81cefc52e3f0c0b16be8b9e28c91ae3d11b4a71c8f8b667bad9781d66acd1dbe"
+  },
+  {
+   "prompt_index": 8,
+   "ytid": "c6YJgZ3qzOw",
+   "wav": "recovered2_ac_short_p8_r0.wav",
+   "wav_sha256": "89b3367830ddc970af96b64f998e94626560a272b718036a2457165a6faa421d"
+  },
+  {
+   "prompt_index": 9,
+   "ytid": "SE_3nszEw7o",
+   "wav": "recovered2_ac_short_p9_r0.wav",
+   "wav_sha256": "83e8f154340393ad004e6b1d6e507f61ea743453573acaa07bcd918e5e3c04ba"
+  },
+  {
+   "prompt_index": 10,
+   "ytid": "cz0FSQDVBMw",
+   "wav": "recovered2_ac_short_p10_r0.wav",
+   "wav_sha256": "9029064b734edf30c3fca56eadb649b730f997031d063056a2e8573ff84c9b05"
+  },
+  {
+   "prompt_index": 11,
+   "ytid": "1L_OyngNZMA",
+   "wav": "recovered2_ac_short_p11_r0.wav",
+   "wav_sha256": "be2c476958c4264109dd1d668d44beaab2383546d0a57247a55e33bc728b3ee9"
+  },
+  {
+   "prompt_index": 12,
+   "ytid": "PYP-r0nvbFk",
+   "wav": "recovered2_ac_short_p12_r0.wav",
+   "wav_sha256": "4ebb3d6544ffa13ae915cbd00663b8e6e6ce998f9fd5ac03205cad0a4ac939f8"
+  },
+  {
+   "prompt_index": 13,
+   "ytid": "oN0IcZaHD_8",
+   "wav": "recovered2_ac_short_p13_r0.wav",
+   "wav_sha256": "9ae43e9748b7b2888e032f9e5af2c099ea02612e0dc6155a8b926de2d5587a96"
+  },
+  {
+   "prompt_index": 14,
+   "ytid": "Rk-ujWKzPuc",
+   "wav": "recovered2_ac_short_p14_r0.wav",
+   "wav_sha256": "56e07ab1aca0b12db4b8564e61e0ef598fd9e949b6e8e72822ab90ee908e9072"
+  },
+  {
+   "prompt_index": 15,
+   "ytid": "TSdAJWJ-tW0",
+   "wav": "recovered2_ac_short_p15_r0.wav",
+   "wav_sha256": "fceeac476df80fcebdb1f79faa1cefd7f9fd98f922426fb929673f53cf49a241"
+  },
+  {
+   "prompt_index": 16,
+   "ytid": "AJtNitYMa1I",
+   "wav": "recovered2_ac_short_p16_r0.wav",
+   "wav_sha256": "eb241c97a1a41150f9cc4cec32cf1e4a70556f8540238934bc248e5558914d69"
+  },
+  {
+   "prompt_index": 17,
+   "ytid": "0AsXkZkqelg",
+   "wav": "recovered2_ac_short_p17_r0.wav",
+   "wav_sha256": "ef1ae1fd1f65f03516538103e14cd38c3ea950029cf8822c76888eb1a00f5969"
+  },
+  {
+   "prompt_index": 18,
+   "ytid": "0G7rb74R-2A",
+   "wav": "recovered2_ac_short_p18_r0.wav",
+   "wav_sha256": "df85c061f94a26960d129b3da1a66587673801291e13cd441cc025aa631c8633"
+  },
+  {
+   "prompt_index": 19,
+   "ytid": "r2KhpX_QgXA",
+   "wav": "recovered2_ac_short_p19_r0.wav",
+   "wav_sha256": "0e958ec39366a8e3abbe67bedd62c2d3352043bcb4b23e43e0e14aae9f6db9c6"
+  },
+  {
+   "prompt_index": 20,
+   "ytid": "pPLisQ_QXxw",
+   "wav": "recovered2_ac_short_p20_r0.wav",
+   "wav_sha256": "f415fbe479e873976dcab50e2b683d41100f812a616aa30f6f5aaa916f75d388"
+  },
+  {
+   "prompt_index": 21,
+   "ytid": "uJzAf4PaExI",
+   "wav": "recovered2_ac_short_p21_r0.wav",
+   "wav_sha256": "5bec5b079c08a5d43cc20c55c3e102ec35d4e0e279ef85f29c23d3f0515f0e4d"
+  },
+  {
+   "prompt_index": 22,
+   "ytid": "oklu5ZJD_2U",
+   "wav": "recovered2_ac_short_p22_r0.wav",
+   "wav_sha256": "e09865d28af6ef9fd1dd5b1b92727979849700904d1b5f8c167ccf9844ec66be"
+  },
+  {
+   "prompt_index": 23,
+   "ytid": "QARuiRtfy-k",
+   "wav": "recovered2_ac_short_p23_r0.wav",
+   "wav_sha256": "aa510a430c8464b859b3ce8f0ff405ff4dc1b654f003b93c8981f6b096ee7da3"
+  },
+  {
+   "prompt_index": 24,
+   "ytid": "Ch0LMmhBUg4",
+   "wav": "recovered2_ac_short_p24_r0.wav",
+   "wav_sha256": "6c6ef8a94376986e57031f735f8e630dc03994c493689bffc52ed2a5d180973b"
+  },
+  {
+   "prompt_index": 25,
+   "ytid": "14izd_i3ryE",
+   "wav": "recovered2_ac_short_p25_r0.wav",
+   "wav_sha256": "6dd26bf9802fcc021bbb687c954d211a6af18e11856b0f5fa279766e802e6488"
+  },
+  {
+   "prompt_index": 26,
+   "ytid": "d6gu2w19YQo",
+   "wav": "recovered2_ac_short_p26_r0.wav",
+   "wav_sha256": "e6453ceb445540ac14723a2f5a154610eef66ea80185eeb9ff293586b5d7df24"
+  },
+  {
+   "prompt_index": 27,
+   "ytid": "frOqlk0Wm5Y",
+   "wav": "recovered2_ac_short_p27_r0.wav",
+   "wav_sha256": "a6563bfc646b5a29fe72e3c91cd80fb48868131565ac66d194f8dbff27f9b0d7"
+  },
+  {
+   "prompt_index": 28,
+   "ytid": "inQOrxc_oZo",
+   "wav": "recovered2_ac_short_p28_r0.wav",
+   "wav_sha256": "d84aa81d61b11d7a119142a950a869e84c2e6c011648c216ab2834b3d30f7381"
+  },
+  {
+   "prompt_index": 29,
+   "ytid": "UmNrhFKpWIY",
+   "wav": "recovered2_ac_short_p29_r0.wav",
+   "wav_sha256": "c4de3917c92c729bde58e02c9a3f6708b44432b433f48f8eeed64d141eab9990"
+  },
+  {
+   "prompt_index": 30,
+   "ytid": "AWGnTI0e2Fs",
+   "wav": "recovered2_ac_short_p30_r0.wav",
+   "wav_sha256": "61acf3c380d4b703f07a484598afefc5524aabe679f87aee06f2c65ba2d09d0b"
+  },
+  {
+   "prompt_index": 31,
+   "ytid": "XIooZl1QdM4",
+   "wav": "recovered2_ac_short_p31_r0.wav",
+   "wav_sha256": "8362f1b9048208843836a9e4daa612775c8ecef4a5d8ebf927d096e4d2e4ede1"
+  },
+  {
+   "prompt_index": 32,
+   "ytid": "D9GHUPGWsV0",
+   "wav": "recovered2_ac_short_p32_r0.wav",
+   "wav_sha256": "c5b2c10fdc9f0f869302dda0257498c6c1984eda18d545b3a950bb71397db32b"
+  },
+  {
+   "prompt_index": 33,
+   "ytid": "Agh2EKINlSw",
+   "wav": "recovered2_ac_short_p33_r0.wav",
+   "wav_sha256": "8ed534f532d57a68f035f63cd257cb460ec985ccc5fa5fc3b01708a24e8ff3b1"
+  },
+  {
+   "prompt_index": 34,
+   "ytid": "lJayhiVzl_E",
+   "wav": "recovered2_ac_short_p34_r0.wav",
+   "wav_sha256": "d1661b2b42a70d054a650ac337999caee2106ef4cb1461bb879fafd9bab73286"
+  },
+  {
+   "prompt_index": 35,
+   "ytid": "n74IYuCe_ms",
+   "wav": "recovered2_ac_short_p35_r0.wav",
+   "wav_sha256": "e0e2dde5d50990cef362f80f2d506519b09e39fbcf782696322c3c55d525820e"
+  },
+  {
+   "prompt_index": 36,
+   "ytid": "AR8-MVl_Mf8",
+   "wav": "recovered2_ac_short_p36_r0.wav",
+   "wav_sha256": "e4a7dcf71972278a92e2762001cb895f13661b7d6e1cc16d787e982e93dc167d"
+  },
+  {
+   "prompt_index": 37,
+   "ytid": "e9MWXS34o48",
+   "wav": "recovered2_ac_short_p37_r0.wav",
+   "wav_sha256": "2c89d7ea8dd3e8d9ee4329f8c8a3cb096d8bf3ecc881201c980afd483fcffff4"
+  },
+  {
+   "prompt_index": 38,
+   "ytid": "EBCH7TPgiPc",
+   "wav": "recovered2_ac_short_p38_r0.wav",
+   "wav_sha256": "2405ed04c2f68343bdf8c3d4033715af79c1892258a0260183d9cb813cbb502e"
+  },
+  {
+   "prompt_index": 39,
+   "ytid": "RNBoH2LHQEM",
+   "wav": "recovered2_ac_short_p39_r0.wav",
+   "wav_sha256": "076ecd38e2324737da308ac2fdcbb41a6f4d56045e81935db97bf6bae50d1a53"
+  },
+  {
+   "prompt_index": 40,
+   "ytid": "6dLkgq9EKPE",
+   "wav": "recovered2_ac_short_p40_r0.wav",
+   "wav_sha256": "3a43b53c80d4566a1832048f65ead5b1dfdf9d2401cff6120f0c5247c0eadefc"
+  },
+  {
+   "prompt_index": 41,
+   "ytid": "7XUt6sQS7nM",
+   "wav": "recovered2_ac_short_p41_r0.wav",
+   "wav_sha256": "556890379c55fef1a8771c87824d29fca16bbc588a01b6354726f2c502426f21"
+  },
+  {
+   "prompt_index": 42,
+   "ytid": "9z8XIRyUq9Q",
+   "wav": "recovered2_ac_short_p42_r0.wav",
+   "wav_sha256": "c76decdd0b41770006589d05a8c1f7966e8bd92ee7e636f5ce1ae3611fbf23a1"
+  },
+  {
+   "prompt_index": 43,
+   "ytid": "hFCmq9pCBbM",
+   "wav": "recovered2_ac_short_p43_r0.wav",
+   "wav_sha256": "94586f5aa52d262887cb3935299aafe64cc7a69c8616b7b3917892f89928a2f2"
+  },
+  {
+   "prompt_index": 44,
+   "ytid": "z4MeV9IGVo0",
+   "wav": "recovered2_ac_short_p44_r0.wav",
+   "wav_sha256": "67e7c076c6ba8c4e357bc9cd88cff45d4c958a47922ae6cac73d6b883c970a68"
+  },
+  {
+   "prompt_index": 45,
+   "ytid": "kLYCjD6vWI4",
+   "wav": "recovered2_ac_short_p45_r0.wav",
+   "wav_sha256": "c83194af6fa2e7ec2071d92eb0867dacc9e2aca62589e31ffe48bbc78d97ca97"
+  },
+  {
+   "prompt_index": 46,
+   "ytid": "9E8BmPZ9mWc",
+   "wav": "recovered2_ac_short_p46_r0.wav",
+   "wav_sha256": "58b2246ed435fe3ae9887d38900eb96a95fb18517706d88158528cd757bca232"
+  },
+  {
+   "prompt_index": 47,
+   "ytid": "VMsbrcHPBfk",
+   "wav": "recovered2_ac_short_p47_r0.wav",
+   "wav_sha256": "8389ebc3b73ccbfe3aa4141ad1c81047722b587be3e094128407fa9a8cd70506"
+  },
+  {
+   "prompt_index": 48,
+   "ytid": "Aj_VMUSNjNM",
+   "wav": "recovered2_ac_short_p48_r0.wav",
+   "wav_sha256": "9a53af1c9b3cd2d0ea5e90c5645cd1d8a41d8acbdc9361fe3c8062beb62edf12"
+  },
+  {
+   "prompt_index": 49,
+   "ytid": "K2kIOBeCfuo",
+   "wav": "recovered2_ac_short_p49_r0.wav",
+   "wav_sha256": "38eee802e1ccb664556b8c604026e62c43b4ea6448d7f2c558e0d180e47676bd"
+  },
+  {
+   "prompt_index": 50,
+   "ytid": "Smdj6JFB9MQ",
+   "wav": "recovered2_ac_short_p50_r0.wav",
+   "wav_sha256": "cc2eafc68ba4c37073a30efea087f03784e73b91f94e9b4cf1c40a3b1cc3a302"
+  },
+  {
+   "prompt_index": 51,
+   "ytid": "Rtenf2XSXRc",
+   "wav": "recovered2_ac_short_p51_r0.wav",
+   "wav_sha256": "567bcbfa55bf377e435c1ef037bfcd4ddba0a63dde28479cb03d325bb5a45268"
+  },
+  {
+   "prompt_index": 52,
+   "ytid": "TWOgvDaDqlU",
+   "wav": "recovered2_ac_short_p52_r0.wav",
+   "wav_sha256": "41df7ab1978007b3ced937ae63ed8f6af4ce18e76c455b6e620ff93a6b8267f2"
+  },
+  {
+   "prompt_index": 53,
+   "ytid": "3MoF8myFs8Y",
+   "wav": "recovered2_ac_short_p53_r0.wav",
+   "wav_sha256": "101cf75dd5ffa76e7e50094c19c9fa35492bfa4adab1d834c5aeadef1f49f733"
+  },
+  {
+   "prompt_index": 54,
+   "ytid": "KVbmN9ZRg5Q",
+   "wav": "recovered2_ac_short_p54_r0.wav",
+   "wav_sha256": "27b77badfbe8c2dcb86ffdc8fe6f17d634fe39b4e53eb20dd2bf8e7a20fe4e46"
+  },
+  {
+   "prompt_index": 55,
+   "ytid": "0On6-JiVwRs",
+   "wav": "recovered2_ac_short_p55_r0.wav",
+   "wav_sha256": "d7f67d94466b6c2bc2540097d15401226a866beb032e84403daa702cc82c008e"
+  },
+  {
+   "prompt_index": 56,
+   "ytid": "B3O476LeuXY",
+   "wav": "recovered2_ac_short_p56_r0.wav",
+   "wav_sha256": "bffdceda686d8852f74650cc5ba2c17fccb5905167feec3c8e258557938dd4bd"
+  },
+  {
+   "prompt_index": 57,
+   "ytid": "YEYeQ0lIkBQ",
+   "wav": "recovered2_ac_short_p57_r0.wav",
+   "wav_sha256": "220dd9bd4cae62a715b553bae7f944396b7cf59e2c47c75b139dcf5262c84263"
+  },
+  {
+   "prompt_index": 58,
+   "ytid": "KJKHDKKW3XU",
+   "wav": "recovered2_ac_short_p58_r0.wav",
+   "wav_sha256": "036fe2e23c2c04c7609fa3c2fe733a83da2b23fd42b8533dedd6e4debf16e7d1"
+  },
+  {
+   "prompt_index": 59,
+   "ytid": "AI1OweEW8C0",
+   "wav": "recovered2_ac_short_p59_r0.wav",
+   "wav_sha256": "5d50a18d6941780f87461bef60c06f549187ec84910fa17ad885d8c2a67ee56a"
+  },
+  {
+   "prompt_index": 60,
+   "ytid": "YQGW5AwDOIo",
+   "wav": "recovered2_ac_short_p60_r0.wav",
+   "wav_sha256": "27dbed0cbee520184f1448c9b27772466549a89d02ce21a52a7a454843eccd1b"
+  },
+  {
+   "prompt_index": 61,
+   "ytid": "FJkvAMLmejY",
+   "wav": "recovered2_ac_short_p61_r0.wav",
+   "wav_sha256": "872a67753f6030ed85038d7125bacccc82254d16ea778e1aca8ee9c8d96bb281"
+  },
+  {
+   "prompt_index": 62,
+   "ytid": "fsBR7e_X_0Y",
+   "wav": "recovered2_ac_short_p62_r0.wav",
+   "wav_sha256": "0e09f5ffb5a5920039639ec2501ebd0169ca2c0ec64950c47a0134c106a89300"
+  },
+  {
+   "prompt_index": 63,
+   "ytid": "o_3MDLl_aH0",
+   "wav": "recovered2_ac_short_p63_r0.wav",
+   "wav_sha256": "7d29ba447ded7594b0a1e52e77a638ded2d56b434626dfcc51619423fdf01eb3"
+  },
+  {
+   "prompt_index": 64,
+   "ytid": "GIOApFAWDOc",
+   "wav": "recovered2_ac_short_p64_r0.wav",
+   "wav_sha256": "a272b1e0e672e747a24575213655d6d93961c8166373a04cca00dd7fc615dc9d"
+  },
+  {
+   "prompt_index": 65,
+   "ytid": "8o-Y4QP8LWs",
+   "wav": "recovered2_ac_short_p65_r0.wav",
+   "wav_sha256": "a1982964a021c25e219d23b3b9054a3a1fb74a155cf69c1d3c1928dbe6494e91"
+  },
+  {
+   "prompt_index": 66,
+   "ytid": "59VP93Tzjmg",
+   "wav": "recovered2_ac_short_p66_r0.wav",
+   "wav_sha256": "c9af6b77a46372424795d22d5e888e869a9a6ca106f3a5e529f0583b4b85904b"
+  },
+  {
+   "prompt_index": 67,
+   "ytid": "i1u_2eZYYlE",
+   "wav": "recovered2_ac_short_p67_r0.wav",
+   "wav_sha256": "8799da949f96cd6aac2963ce38435cce9f016541543a4bc159b681d5c3595096"
+  },
+  {
+   "prompt_index": 68,
+   "ytid": "ESjMIqrvRj4",
+   "wav": "recovered2_ac_short_p68_r0.wav",
+   "wav_sha256": "9272f274ab2148390d82c2ba4923ada6be19720a3f93f7b08bc907b60aca53ac"
+  },
+  {
+   "prompt_index": 69,
+   "ytid": "mJ6ZO3xEcgw",
+   "wav": "recovered2_ac_short_p69_r0.wav",
+   "wav_sha256": "7eee64831edadefce237d9ebcd6e00dc177f7219f07a3b2213143e98d9dfb015"
+  },
+  {
+   "prompt_index": 70,
+   "ytid": "Jon_DEFqsfM",
+   "wav": "recovered2_ac_short_p70_r0.wav",
+   "wav_sha256": "c5a0d16a7801715d32fb20d3d4c957a5d7b0342202ba436d7fc676db0ce7b39f"
+  },
+  {
+   "prompt_index": 71,
+   "ytid": "9HVgYs8OOLc",
+   "wav": "recovered2_ac_short_p71_r0.wav",
+   "wav_sha256": "e28e37d9f16b6ca949027b850d6bd1ee5a960d8aa819ec2053f8f9c0a2d7c15c"
+  },
+  {
+   "prompt_index": 72,
+   "ytid": "uhSDBwVrEdo",
+   "wav": "recovered2_ac_short_p72_r0.wav",
+   "wav_sha256": "8ea00c64e8674a53377b0101c0e1e03d3b761a04bf1a8aee0dae4a6736ce8d29"
+  },
+  {
+   "prompt_index": 73,
+   "ytid": "2KR0C5ysO8o",
+   "wav": "recovered2_ac_short_p73_r0.wav",
+   "wav_sha256": "169894abc2acf793f91a5085b048ec4b771821811a8e99fb66a66305348b0baf"
+  },
+  {
+   "prompt_index": 74,
+   "ytid": "C_ga5m6nOhI",
+   "wav": "recovered2_ac_short_p74_r0.wav",
+   "wav_sha256": "a3614f6b9c1019249b5e8fa0425a4d502bcafd18cf43340b4b0bc9ab5969ccbd"
+  },
+  {
+   "prompt_index": 75,
+   "ytid": "7cHRSfbp7tc",
+   "wav": "recovered2_ac_short_p75_r0.wav",
+   "wav_sha256": "966c3bb9346ca688dda1f1607648ae509dac41f0fc85125f4a21493b8ac1e2e2"
+  },
+  {
+   "prompt_index": 76,
+   "ytid": "PO8Nu3F8mkA",
+   "wav": "recovered2_ac_short_p76_r0.wav",
+   "wav_sha256": "3fb4c5e9b875cc459b13299cf1499a605e9a01c40f36995cdc6e5e8ab03750f8"
+  },
+  {
+   "prompt_index": 77,
+   "ytid": "p9qRTh4BmSE",
+   "wav": "recovered2_ac_short_p77_r0.wav",
+   "wav_sha256": "59b625a51a7422845bb1fb2c408ce7b45241cbd717b5eafc04e39f3b10a5df36"
+  },
+  {
+   "prompt_index": 78,
+   "ytid": "RrmBGjJqlEo",
+   "wav": "recovered2_ac_short_p78_r0.wav",
+   "wav_sha256": "d40a424295de4665b2be0595f61b473229bcdfd6d13d121296c23d869dad73ff"
+  },
+  {
+   "prompt_index": 79,
+   "ytid": "mYQrjcYNrW0",
+   "wav": "recovered2_ac_short_p79_r0.wav",
+   "wav_sha256": "c006c23fac4ab87e930945a2250634f625aba6926d0778daa6b9c13182d1465d"
+  },
+  {
+   "prompt_index": 80,
+   "ytid": "tfOIhQpYYe8",
+   "wav": "recovered2_ac_short_p80_r0.wav",
+   "wav_sha256": "4e889b123ed3c7012b146178fa07bf8a07297315a3e9484eba51a2dd95ce58b7"
+  },
+  {
+   "prompt_index": 81,
+   "ytid": "DAN1t9ukkg0",
+   "wav": "recovered2_ac_short_p81_r0.wav",
+   "wav_sha256": "536fdd21d0311c11c5e4311334b059777ec5c67ae85a17c03ccbb27feae7091b"
+  },
+  {
+   "prompt_index": 82,
+   "ytid": "q3SEOW2m4WY",
+   "wav": "recovered2_ac_short_p82_r0.wav",
+   "wav_sha256": "c92e4641efc8f180be5609af514e079eb2119b1a96c27b1e11a3abec5d60d3f8"
+  },
+  {
+   "prompt_index": 83,
+   "ytid": "QKHpSAAjakY",
+   "wav": "recovered2_ac_short_p83_r0.wav",
+   "wav_sha256": "55a8d90216132042d8b6375d3aeb987c51a17f56a684919dac96eb4e2189983d"
+  },
+  {
+   "prompt_index": 84,
+   "ytid": "BMayJId0X1s",
+   "wav": "recovered2_ac_short_p84_r0.wav",
+   "wav_sha256": "44ce839858bd07bff07497fe24a42c11200cbd1eae9fc6865153a7082df7070d"
+  },
+  {
+   "prompt_index": 85,
+   "ytid": "5xC4hkAWiao",
+   "wav": "recovered2_ac_short_p85_r0.wav",
+   "wav_sha256": "f74a7a73c554963980bcbca3cc401942c1793006e36b1989e7eb829b5f72799d"
+  },
+  {
+   "prompt_index": 86,
+   "ytid": "maVYiednkSg",
+   "wav": "recovered2_ac_short_p86_r0.wav",
+   "wav_sha256": "45a83a522360bf8fc2b041529127d512b348e01628b76b82d08d06adcdf4021a"
+  },
+  {
+   "prompt_index": 87,
+   "ytid": "BlbGXalLNVU",
+   "wav": "recovered2_ac_short_p87_r0.wav",
+   "wav_sha256": "f68ff1e9f3d8f96331503d65a0103e6185e469bd8b890d58434d9da617923974"
+  },
+  {
+   "prompt_index": 88,
+   "ytid": "R91bUbtKrRs",
+   "wav": "recovered2_ac_short_p88_r0.wav",
+   "wav_sha256": "fe2d60dc5f07542e0ec57458af92534a7bd676f0fb17086e7e3110914a197f4f"
+  },
+  {
+   "prompt_index": 89,
+   "ytid": "DrCm-HpX67k",
+   "wav": "recovered2_ac_short_p89_r0.wav",
+   "wav_sha256": "d4539bd77da0ba9a53bad6b30a7df88de09ea7d6cdf543aa1cbd4d4c52f1b3da"
+  },
+  {
+   "prompt_index": 90,
+   "ytid": "BwnGxJD9xh8",
+   "wav": "recovered2_ac_short_p90_r0.wav",
+   "wav_sha256": "3d840598c5d0e5fa76deb267d50b2b6f2838207056f252303dfa242efd5ed756"
+  },
+  {
+   "prompt_index": 91,
+   "ytid": "-Sz4z0QwEuM",
+   "wav": "recovered2_ac_short_p91_r0.wav",
+   "wav_sha256": "5a59be26d40d6fd89129c7d5921503e02519508436ed2a2a75401da66e04c73d"
+  },
+  {
+   "prompt_index": 92,
+   "ytid": "9hxFqltp3xw",
+   "wav": "recovered2_ac_short_p92_r0.wav",
+   "wav_sha256": "f74520441ece5555c5ef5c08af9d0aea885a5499ac2607f7f579f976dcd7de73"
+  },
+  {
+   "prompt_index": 93,
+   "ytid": "y1a8PntuXYw",
+   "wav": "recovered2_ac_short_p93_r0.wav",
+   "wav_sha256": "eb580fabc3f12ad431d73f9bf378a789d8d33a220badd7423b20ecad9e103ebb"
+  },
+  {
+   "prompt_index": 94,
+   "ytid": "-aYumc8KoXg",
+   "wav": "recovered2_ac_short_p94_r0.wav",
+   "wav_sha256": "765801b731d2e54fa6633d41dc6b671fe059192e4606989c311e8471d7f6a8d1"
+  },
+  {
+   "prompt_index": 95,
+   "ytid": "DzKjogSVOLM",
+   "wav": "recovered2_ac_short_p95_r0.wav",
+   "wav_sha256": "ffe36b8c35c147dd2ff5e7e092127bd1fa8db230e1590d389450d8dd1a42344c"
+  },
+  {
+   "prompt_index": 96,
+   "ytid": "nLtNjMimLE0",
+   "wav": "recovered2_ac_short_p96_r0.wav",
+   "wav_sha256": "bc3d4551d81e87073439f972bb7bd9dccad60fe5e8563812eb32d8d0f4425063"
+  },
+  {
+   "prompt_index": 97,
+   "ytid": "E3Q1jfTeuWs",
+   "wav": "recovered2_ac_short_p97_r0.wav",
+   "wav_sha256": "b09ef4e941ccc4844ccbf0f066f02bec6d20fe409e411e374742d7e6f1e45f9f"
+  },
+  {
+   "prompt_index": 98,
+   "ytid": "NX0gR9Eebp0",
+   "wav": "recovered2_ac_short_p98_r0.wav",
+   "wav_sha256": "49da0b3bf1876598a8473786e1b05b34b093bad7634826bf0479fb5b3b45c886"
+  },
+  {
+   "prompt_index": 99,
+   "ytid": "yau2WIRkxb8",
+   "wav": "recovered2_ac_short_p99_r0.wav",
+   "wav_sha256": "8b5319f53a34d7fa452c29ef680d6071b1a77f1404f42af2f2539abf7ca60dec"
+  },
+  {
+   "prompt_index": 100,
+   "ytid": "WOywdRmySs0",
+   "wav": "recovered2_ac_short_p100_r0.wav",
+   "wav_sha256": "eee1816deabe8c635ce9f428b0403d35b6e7f465778f91f7998109f0b238ae20"
+  },
+  {
+   "prompt_index": 101,
+   "ytid": "glAeihz0NAM",
+   "wav": "recovered2_ac_short_p101_r0.wav",
+   "wav_sha256": "01df1d0a8e2ba9d3ccc450bb6c38c9b5ee4498b16c899366adfac96b0306ea19"
+  },
+  {
+   "prompt_index": 102,
+   "ytid": "Dt53UZgyznE",
+   "wav": "recovered2_ac_short_p102_r0.wav",
+   "wav_sha256": "32fb3105bf5d191fa06d3b1ae4b4c6db4e23430933ee0ce9e1f01528cab669d7"
+  },
+  {
+   "prompt_index": 103,
+   "ytid": "Ls2vrr9TamU",
+   "wav": "recovered2_ac_short_p103_r0.wav",
+   "wav_sha256": "8ef9c0ce03890c88524671ac1c114a56884235173904ef1abd52bc91c35cd5d6"
+  },
+  {
+   "prompt_index": 104,
+   "ytid": "taYKM1OSTwE",
+   "wav": "recovered2_ac_short_p104_r0.wav",
+   "wav_sha256": "dca6a4e3c54d334c3ce2869fff552646f1929c1bab8cf44926ae1a5cfdd5ddde"
+  },
+  {
+   "prompt_index": 105,
+   "ytid": "CxaPpRJRkn0",
+   "wav": "recovered2_ac_short_p105_r0.wav",
+   "wav_sha256": "e94d386319be57f3e416032508a6f40f5401415a1ce68560ef884a0648eb740d"
+  },
+  {
+   "prompt_index": 106,
+   "ytid": "m_NCf-q4Gn0",
+   "wav": "recovered2_ac_short_p106_r0.wav",
+   "wav_sha256": "bc7c0a6ffdcc88544d421aef9fd36dc3bed67b75ae2227c86f3ee8a525e2adb0"
+  },
+  {
+   "prompt_index": 107,
+   "ytid": "9ZZHvwaH-CU",
+   "wav": "recovered2_ac_short_p107_r0.wav",
+   "wav_sha256": "81141940c2a584bb43cdde75233242205eddcf4f772d2126b76f0acab69c7b4d"
+  },
+  {
+   "prompt_index": 108,
+   "ytid": "Td2EEDdFlRY",
+   "wav": "recovered2_ac_short_p108_r0.wav",
+   "wav_sha256": "e17917c4005d054378bff4e377672a00f0e9eb88c2838da68c54b59ab41b4ce4"
+  },
+  {
+   "prompt_index": 109,
+   "ytid": "ItS07xtdi4s",
+   "wav": "recovered2_ac_short_p109_r0.wav",
+   "wav_sha256": "bf03009805fd25084a17031144d812a4bc505406600195ac4d2615808bef9c9f"
+  },
+  {
+   "prompt_index": 110,
+   "ytid": "lVr-PxhZo8s",
+   "wav": "recovered2_ac_short_p110_r0.wav",
+   "wav_sha256": "872688fa1810f2847215f7ba2f7e0fd9f957ed51c79e51156d5f306ae68c3031"
+  },
+  {
+   "prompt_index": 111,
+   "ytid": "hVUmQfBIYe8",
+   "wav": "recovered2_ac_short_p111_r0.wav",
+   "wav_sha256": "5e0ee6cfcc3806ddc4e5c50898b164ebe23f6a5c9da677ba9b55912e64766613"
+  },
+  {
+   "prompt_index": 112,
+   "ytid": "lgwpIImXCWA",
+   "wav": "recovered2_ac_short_p112_r0.wav",
+   "wav_sha256": "c2f424857560c549880f258ffb93f2dbc96891504a2adcaf44beea98e89864a3"
+  },
+  {
+   "prompt_index": 113,
+   "ytid": "_iUX8CibElk",
+   "wav": "recovered2_ac_short_p113_r0.wav",
+   "wav_sha256": "5ed6ce0746128a5184e561ece1b7df4c39ec086ed500dbf0bf3accc1d1beef22"
+  },
+  {
+   "prompt_index": 114,
+   "ytid": "i6MQCm58zlY",
+   "wav": "recovered2_ac_short_p114_r0.wav",
+   "wav_sha256": "78a91e404accc8809340774f3b0e2ee612d135ce62ed186a28434f909b93da33"
+  },
+  {
+   "prompt_index": 115,
+   "ytid": "404cD3bVXDc",
+   "wav": "recovered2_ac_short_p115_r0.wav",
+   "wav_sha256": "ca8da4f4d9d0ff03c8deafe9966b0140f1f3a2b940ef8239069a3b65105b904d"
+  },
+  {
+   "prompt_index": 116,
+   "ytid": "LP_DzNUkAKY",
+   "wav": "recovered2_ac_short_p116_r0.wav",
+   "wav_sha256": "cbb39067a6e69e2a275cd85f20f102501a76084c8547ff27b7d680a33be63570"
+  },
+  {
+   "prompt_index": 117,
+   "ytid": "JnSwRonB9wI",
+   "wav": "recovered2_ac_short_p117_r0.wav",
+   "wav_sha256": "09e560ec21b61304e5f35b2a14b1c496c03ddfeeb4d0a2b098d67ba48e781d6c"
+  },
+  {
+   "prompt_index": 118,
+   "ytid": "NJEPbGVBJIQ",
+   "wav": "recovered2_ac_short_p118_r0.wav",
+   "wav_sha256": "7aa238f4793794e736c3ee469ac71242e31c3bb89b2f57e4f7a548464eb4d28a"
+  },
+  {
+   "prompt_index": 119,
+   "ytid": "SZ6CcXINiiE",
+   "wav": "recovered2_ac_short_p119_r0.wav",
+   "wav_sha256": "47706205af87a180351081a8b908cb5b47dac1a970b15414b34645fa43186ad4"
+  },
+  {
+   "prompt_index": 120,
+   "ytid": "AUJPx81qKtY",
+   "wav": "recovered2_ac_short_p120_r0.wav",
+   "wav_sha256": "c0da68be1714ade659a180a58e54704fa0d6ef50a089fcb84fc42aa4bb897b27"
+  },
+  {
+   "prompt_index": 121,
+   "ytid": "4SZ7JXDCNps",
+   "wav": "recovered2_ac_short_p121_r0.wav",
+   "wav_sha256": "44899aedd811684aa967ecf72a6644e26caaa15c34784687abea7b061e728b07"
+  },
+  {
+   "prompt_index": 122,
+   "ytid": "sqWyxUObwkw",
+   "wav": "recovered2_ac_short_p122_r0.wav",
+   "wav_sha256": "f3d0867f801c05674b77ffca1a57961e485ebb3b5e1256f3c5c8741eda2ee8ee"
+  },
+  {
+   "prompt_index": 123,
+   "ytid": "--0w1YA1Hm4",
+   "wav": "recovered2_ac_short_p123_r0.wav",
+   "wav_sha256": "46bd5821ea54f5c4240c56b0159524a6860bbe1d256ed9305d77de4da32cfbea"
+  },
+  {
+   "prompt_index": 124,
+   "ytid": "EQVWhHmT_cE",
+   "wav": "recovered2_ac_short_p124_r0.wav",
+   "wav_sha256": "41e38145fb8b01fb09f8a3a8690310a03d1ee8ab410c06897a0e6016a6833fab"
+  },
+  {
+   "prompt_index": 125,
+   "ytid": "FA11v4SmdBc",
+   "wav": "recovered2_ac_short_p125_r0.wav",
+   "wav_sha256": "e80e2cf8a8c915c9bb9ba23f1ddf0b3ea023f938c72f7d26fb4f52c8e100b35e"
+  },
+  {
+   "prompt_index": 126,
+   "ytid": "-mb4Fw4Z0xg",
+   "wav": "recovered2_ac_short_p126_r0.wav",
+   "wav_sha256": "a7d903ae15b7baa1bdfb6b29adfe443307f52b9e9350767dc1a24a43190f9657"
+  },
+  {
+   "prompt_index": 127,
+   "ytid": "LB6CZ0x-kns",
+   "wav": "recovered2_ac_short_p127_r0.wav",
+   "wav_sha256": "b43e1bf2a91ee44d06263758e8130e4a1f2dd88c4815c5afaea3fd196fe6542c"
+  },
+  {
+   "prompt_index": 128,
+   "ytid": "yL3gKa6YLoM",
+   "wav": "recovered2_ac_short_p128_r0.wav",
+   "wav_sha256": "e17be710f6d0746198b22613344663fe4dbb4b237c76ce026d72682353dbf6c9"
+  },
+  {
+   "prompt_index": 129,
+   "ytid": "N_s9F4CI_98",
+   "wav": "recovered2_ac_short_p129_r0.wav",
+   "wav_sha256": "7ef4356a1bb486ab94b64e0cc24c9952ccd463caf048c0c8a0726c9ff15fbf03"
+  },
+  {
+   "prompt_index": 130,
+   "ytid": "LBe33dw9ezg",
+   "wav": "recovered2_ac_short_p130_r0.wav",
+   "wav_sha256": "cdfd248707ceb372fd115397fa20b6d583aafe92c69ef6c896757a00d07787a1"
+  },
+  {
+   "prompt_index": 131,
+   "ytid": "nlC4UI4hZ60",
+   "wav": "recovered2_ac_short_p131_r0.wav",
+   "wav_sha256": "fa82257483e6f950ceb07f9b0ed8c58fb44c54d138b3fd766c5f6b0d491876cd"
+  },
+  {
+   "prompt_index": 132,
+   "ytid": "0_K6OKtoBBU",
+   "wav": "recovered2_ac_short_p132_r0.wav",
+   "wav_sha256": "609c3f2beb90819625c866f03fc6ca89836227d21447d12fdf254dc20a0ec0bb"
+  },
+  {
+   "prompt_index": 133,
+   "ytid": "5t6tSW0yT40",
+   "wav": "recovered2_ac_short_p133_r0.wav",
+   "wav_sha256": "c0e4e83400a0d5891db2ea29af8e94bc2bd2bc8adf3125e138b8cef2dbe60441"
+  },
+  {
+   "prompt_index": 134,
+   "ytid": "CM49C3RkzV8",
+   "wav": "recovered2_ac_short_p134_r0.wav",
+   "wav_sha256": "eedd88c25935539b406b4eb868abba3434094574a4ff8d437e05f8f68c97f844"
+  },
+  {
+   "prompt_index": 135,
+   "ytid": "J0yeFeKvIt8",
+   "wav": "recovered2_ac_short_p135_r0.wav",
+   "wav_sha256": "4cce81000a2dfb2c1c4d109ae82240de5b193bf6dd4f8bed47ba3170310ccf66"
+  },
+  {
+   "prompt_index": 136,
+   "ytid": "bX2vDaHL26U",
+   "wav": "recovered2_ac_short_p136_r0.wav",
+   "wav_sha256": "1d0a440926cae215c2e7a367d29e6c0dbd599987cdb0b5c4df77fb1e313fe949"
+  },
+  {
+   "prompt_index": 137,
+   "ytid": "mlnUJH4BQnk",
+   "wav": "recovered2_ac_short_p137_r0.wav",
+   "wav_sha256": "568353ce206f0c907b6c376e1bfc2a97d70a51492b1af348305dd69c3d19ecc8"
+  },
+  {
+   "prompt_index": 138,
+   "ytid": "wbPmnxCLoRQ",
+   "wav": "recovered2_ac_short_p138_r0.wav",
+   "wav_sha256": "475f82e3468e40a76ace781fe264de005c2406d4403b84458af8ce25de10acdb"
+  },
+  {
+   "prompt_index": 139,
+   "ytid": "hqPBcvex1VU",
+   "wav": "recovered2_ac_short_p139_r0.wav",
+   "wav_sha256": "791db9ef8a160d739620fb8c3199abd05a2c67f0921e2770915b5bb67c7704b7"
+  },
+  {
+   "prompt_index": 140,
+   "ytid": "MVGhC-xB79s",
+   "wav": "recovered2_ac_short_p140_r0.wav",
+   "wav_sha256": "051da06c5b5c5d96f0650d96d9f7bba646334c2ab82fd5405ea39e65b3d39f43"
+  },
+  {
+   "prompt_index": 141,
+   "ytid": "Ls1zyPjs3k8",
+   "wav": "recovered2_ac_short_p141_r0.wav",
+   "wav_sha256": "55b98248e0f105827b6e67d06074c83839d3ad4a219fa3d1359178c3af255cef"
+  },
+  {
+   "prompt_index": 142,
+   "ytid": "14ekd4nkpwc",
+   "wav": "recovered2_ac_short_p142_r0.wav",
+   "wav_sha256": "1e2db172942385c7b6df1fc8ae4376735a2f79c27b2aa96550eb00a3df615662"
+  },
+  {
+   "prompt_index": 143,
+   "ytid": "fYTZVxQ8LJk",
+   "wav": "recovered2_ac_short_p143_r0.wav",
+   "wav_sha256": "5580625d71513c58205aa5f1550a2c14f58005eb00482dc50b1ba509aa4b610d"
+  },
+  {
+   "prompt_index": 144,
+   "ytid": "35b9BSmN5JM",
+   "wav": "recovered2_ac_short_p144_r0.wav",
+   "wav_sha256": "adcb365f4d2520e66807ce678b18bfedb87786f9982864d9a13a2b8ada4f308d"
+  },
+  {
+   "prompt_index": 145,
+   "ytid": "qakN0JNbpcU",
+   "wav": "recovered2_ac_short_p145_r0.wav",
+   "wav_sha256": "45c5c8c7f839aa982aad41f748a9edc9a89cd010e0190a177079fa43a4d15440"
+  },
+  {
+   "prompt_index": 146,
+   "ytid": "jinJkonlrWc",
+   "wav": "recovered2_ac_short_p146_r0.wav",
+   "wav_sha256": "a62f23ab8e5a755d1275c31c89ea220ac71a28552acecbcce55326c3ebc3b454"
+  },
+  {
+   "prompt_index": 147,
+   "ytid": "JC2ZrXzCX4Y",
+   "wav": "recovered2_ac_short_p147_r0.wav",
+   "wav_sha256": "0d83591b02ff0633bd87ae96b5a5690af927d093ab23a331b296853038a61241"
+  },
+  {
+   "prompt_index": 148,
+   "ytid": "XZTt1xdK8uQ",
+   "wav": "recovered2_ac_short_p148_r0.wav",
+   "wav_sha256": "41d1880eb0a8cf40a5766572d76cb215b37524c0722e967a8aeecbf50ff0ac38"
+  },
+  {
+   "prompt_index": 149,
+   "ytid": "QRtuOWWya30",
+   "wav": "recovered2_ac_short_p149_r0.wav",
+   "wav_sha256": "eee5447436033c9fb24656917a2ad51a6c2082f8b9392273f2134637d0bb3a0d"
+  },
+  {
+   "prompt_index": 150,
+   "ytid": "MjSegUnQXr4",
+   "wav": "recovered2_ac_short_p150_r0.wav",
+   "wav_sha256": "de4d7ebb43e2c71bd54dc7baeb679ac20ee9167e4f837407537553a53a60ec33"
+  },
+  {
+   "prompt_index": 151,
+   "ytid": "2a6GNu6uCDE",
+   "wav": "recovered2_ac_short_p151_r0.wav",
+   "wav_sha256": "103f090cab9c4456c2eb753a256b5423fd44764ffa19c1cfd7f5e0f9f7c2b348"
+  },
+  {
+   "prompt_index": 152,
+   "ytid": "z1ax0QPpd14",
+   "wav": "recovered2_ac_short_p152_r0.wav",
+   "wav_sha256": "4c8b30f873a7f8287a0dc3e77237c625ea03e8d81884cb19f634698f5d83b6c3"
+  },
+  {
+   "prompt_index": 153,
+   "ytid": "Z7yDwpdGelM",
+   "wav": "recovered2_ac_short_p153_r0.wav",
+   "wav_sha256": "4281490ec2706a2ad196c449b2d311faa5662ffce0d1430c046121275b60fdd2"
+  },
+  {
+   "prompt_index": 154,
+   "ytid": "dkiwn2FdDVw",
+   "wav": "recovered2_ac_short_p154_r0.wav",
+   "wav_sha256": "72824ba30822ea451adc341546f917b34d4aea64e344703d4fa8b2d84250f046"
+  },
+  {
+   "prompt_index": 155,
+   "ytid": "atmDP_fmK_8",
+   "wav": "recovered2_ac_short_p155_r0.wav",
+   "wav_sha256": "fa5411ce022bc83c1e58ae5ed96cb4e3c1d2207d13bbfeb632f4fd81e56d03c7"
+  },
+  {
+   "prompt_index": 156,
+   "ytid": "Tgxst7Ft9js",
+   "wav": "recovered2_ac_short_p156_r0.wav",
+   "wav_sha256": "efdad48224f82bb67bb4e77d1e2895310cb300ac2d8f83bd2cb89d110fdc6325"
+  },
+  {
+   "prompt_index": 157,
+   "ytid": "3qTL7QRk-tg",
+   "wav": "recovered2_ac_short_p157_r0.wav",
+   "wav_sha256": "9b3581ba263acf8b11001cf02c49d8048b08a3505d8a0766dbebf563e1c1da86"
+  },
+  {
+   "prompt_index": 158,
+   "ytid": "3iLGu2Omgrw",
+   "wav": "recovered2_ac_short_p158_r0.wav",
+   "wav_sha256": "a4adccb205885d51bf308862126c0625e9c69389a0480d38f74df1e64b31cdae"
+  },
+  {
+   "prompt_index": 159,
+   "ytid": "W7OJevEgq7w",
+   "wav": "recovered2_ac_short_p159_r0.wav",
+   "wav_sha256": "b073484f9e1868cb1f6764b5a3588e134206a28fddbb6c78923472957a208226"
+  },
+  {
+   "prompt_index": 160,
+   "ytid": "8ZH_PoK0clI",
+   "wav": "recovered2_ac_short_p160_r0.wav",
+   "wav_sha256": "a24455957690e280fc0cafbe0fa0951f2d7e2824511fc083561e32b45a325055"
+  },
+  {
+   "prompt_index": 161,
+   "ytid": "KnXNy5Q6YS4",
+   "wav": "recovered2_ac_short_p161_r0.wav",
+   "wav_sha256": "b2d88a5a26609f916ce75c9f187ff64b25d1d2967997210a13a24c409fe7f9ba"
+  },
+  {
+   "prompt_index": 162,
+   "ytid": "a0yXS7PmVR0",
+   "wav": "recovered2_ac_short_p162_r0.wav",
+   "wav_sha256": "bac1c6f492df96ff11f190ea81003b014de415206a3b9c117227f6207d056369"
+  },
+  {
+   "prompt_index": 163,
+   "ytid": "3RultJjvTWI",
+   "wav": "recovered2_ac_short_p163_r0.wav",
+   "wav_sha256": "ad11b2595eb1f8443de28d481d4b5ef3e62ccbb9ad93fb6f8cf4cf49cf4a5f75"
+  },
+  {
+   "prompt_index": 164,
+   "ytid": "lmPMhs-9IYE",
+   "wav": "recovered2_ac_short_p164_r0.wav",
+   "wav_sha256": "07ef5f311d0df48c3a50187cec149b94cdf839f7acbf7d81ef5b03f48566080a"
+  },
+  {
+   "prompt_index": 165,
+   "ytid": "bQNX7vDalQw",
+   "wav": "recovered2_ac_short_p165_r0.wav",
+   "wav_sha256": "18e23dbaeb9c7b2d3670e4e7575756da6e077ada6233d8d0b4ca4717501a6ec4"
+  },
+  {
+   "prompt_index": 166,
+   "ytid": "Xi6V0LGvqoo",
+   "wav": "recovered2_ac_short_p166_r0.wav",
+   "wav_sha256": "a5bc3383eac6d27d1da4645b2406971ed29b5056c3d0f8a83d9df6e57a176411"
+  },
+  {
+   "prompt_index": 167,
+   "ytid": "PMMkPq5jJXY",
+   "wav": "recovered2_ac_short_p167_r0.wav",
+   "wav_sha256": "5021db4e3f17de693b61a73cfd6998a9275d3854d4683f7c2e3fb8e80727ff9e"
+  },
+  {
+   "prompt_index": 168,
+   "ytid": "aMhu5eMQAsI",
+   "wav": "recovered2_ac_short_p168_r0.wav",
+   "wav_sha256": "8442200cc8398007cd1cf8e1129fa7ed78d289bbec35fa5aa16684303b0ed311"
+  },
+  {
+   "prompt_index": 169,
+   "ytid": "YqYCDis3EUA",
+   "wav": "recovered2_ac_short_p169_r0.wav",
+   "wav_sha256": "863e6dc12fe14f0dc7eab9a0564fb8567a4057f658d10756de6581ab10eda04a"
+  },
+  {
+   "prompt_index": 170,
+   "ytid": "MPLZUg89y5U",
+   "wav": "recovered2_ac_short_p170_r0.wav",
+   "wav_sha256": "3ba039f268d3d2db8c609d3f60f4db86992f80903af1f14ecd1bfff5af913b39"
+  },
+  {
+   "prompt_index": 171,
+   "ytid": "zEaGx6an4es",
+   "wav": "recovered2_ac_short_p171_r0.wav",
+   "wav_sha256": "827bf9a2666cb843fd7a4fd969e5ca3830277d219d6bd56270cd1fd352086c36"
+  },
+  {
+   "prompt_index": 172,
+   "ytid": "-EaZ7EJJUl0",
+   "wav": "recovered2_ac_short_p172_r0.wav",
+   "wav_sha256": "b7f62d2c3e84849b12267d3a96c2672f27e9bd0bb55990567db46f181c010ab4"
+  },
+  {
+   "prompt_index": 173,
+   "ytid": "gkWd1HugK2w",
+   "wav": "recovered2_ac_short_p173_r0.wav",
+   "wav_sha256": "330cfb5eec57ae7d9665010434265f8fb37968c70e8a16814bf96ed6feb331f9"
+  },
+  {
+   "prompt_index": 174,
+   "ytid": "LWng-4PDzPM",
+   "wav": "recovered2_ac_short_p174_r0.wav",
+   "wav_sha256": "b687f014e57c605073ad37c373c7074369db314d9cf618e39cadfda062e99fa2"
+  },
+  {
+   "prompt_index": 175,
+   "ytid": "_z6pymOet7g",
+   "wav": "recovered2_ac_short_p175_r0.wav",
+   "wav_sha256": "e781e69e143ff0054a19a60554ffc6e028cb00ee445aa124ae31dea1feca1a7d"
+  },
+  {
+   "prompt_index": 176,
+   "ytid": "FhimNYClv40",
+   "wav": "recovered2_ac_short_p176_r0.wav",
+   "wav_sha256": "e721b7441592943a4b00d205cbb3b41c450e56ae76fe4e1e224484a837758b2a"
+  },
+  {
+   "prompt_index": 177,
+   "ytid": "rgrmLLhxoCQ",
+   "wav": "recovered2_ac_short_p177_r0.wav",
+   "wav_sha256": "cac29eba205f1c6c870fe61a2cd13dbee2d3ea4af5327192089e303244390b68"
+  },
+  {
+   "prompt_index": 178,
+   "ytid": "x5AH2gW_8S4",
+   "wav": "recovered2_ac_short_p178_r0.wav",
+   "wav_sha256": "558a706dbaf80c1755abd285a1cfd37d7e350d997cf67d89d4e3b7679f310599"
+  },
+  {
+   "prompt_index": 179,
+   "ytid": "sTMKled6Q1M",
+   "wav": "recovered2_ac_short_p179_r0.wav",
+   "wav_sha256": "46fe63605f09f36e9296c3056fdc4b38f7bf0bfde2ae3537ab8c23c006a081c3"
+  },
+  {
+   "prompt_index": 180,
+   "ytid": "1Uh74_rZ72k",
+   "wav": "recovered2_ac_short_p180_r0.wav",
+   "wav_sha256": "410feb84e11979ef40b73b96b800d99bd0203d39f47d3a4aa86e94b38fd7a2b4"
+  },
+  {
+   "prompt_index": 181,
+   "ytid": "096oTVzc5Gs",
+   "wav": "recovered2_ac_short_p181_r0.wav",
+   "wav_sha256": "253dc0f983107452f20d997207c3857904ba9bac1aaf5f1f5b58ccf7686a7c46"
+  },
+  {
+   "prompt_index": 182,
+   "ytid": "dP5DbAzTl5M",
+   "wav": "recovered2_ac_short_p182_r0.wav",
+   "wav_sha256": "ab9f47bf03f9052a3bd50f9b4b353e7e303a4078922638f253a97ca7621e3fa8"
+  },
+  {
+   "prompt_index": 183,
+   "ytid": "XrJcmftCY04",
+   "wav": "recovered2_ac_short_p183_r0.wav",
+   "wav_sha256": "b51519806baa552681ad00220c8f93ae6a7640f74cca35f5bb70fb32c55cd0a7"
+  },
+  {
+   "prompt_index": 184,
+   "ytid": "6ZFU4PqXmoI",
+   "wav": "recovered2_ac_short_p184_r0.wav",
+   "wav_sha256": "83625134707265114d7612ac4ba86062a5e2f11e7e035ced07726d9ee04af443"
+  },
+  {
+   "prompt_index": 185,
+   "ytid": "ZsTZ7jqbd9M",
+   "wav": "recovered2_ac_short_p185_r0.wav",
+   "wav_sha256": "50c9e3201b564ad3e6e7c28cdd29b28d3bb473fd0246a8d8ba55e9ce0edd14c2"
+  },
+  {
+   "prompt_index": 186,
+   "ytid": "w_Utn3CwAXE",
+   "wav": "recovered2_ac_short_p186_r0.wav",
+   "wav_sha256": "5858b004a24f5f8ad18b0bc8b363ff6498a188792efda5ce1d633ed4f1d65f47"
+  },
+  {
+   "prompt_index": 187,
+   "ytid": "3ue0gJM0THk",
+   "wav": "recovered2_ac_short_p187_r0.wav",
+   "wav_sha256": "ba9749c0283059cfa2aaf65fb74f316747dfa1a8593ae811dd58eb986027976f"
+  },
+  {
+   "prompt_index": 188,
+   "ytid": "hV4bDCBDCy0",
+   "wav": "recovered2_ac_short_p188_r0.wav",
+   "wav_sha256": "2e0708d90531da84152ec78616480fe71e55428f1606514a9a80cfa897b3dafa"
+  },
+  {
+   "prompt_index": 189,
+   "ytid": "cFHFVGOtp6g",
+   "wav": "recovered2_ac_short_p189_r0.wav",
+   "wav_sha256": "01d7da98d6034712891d7932112daa81fdb90c42f43f136cdcdd9544f1840bc9"
+  },
+  {
+   "prompt_index": 190,
+   "ytid": "Z_smJ66Tb3c",
+   "wav": "recovered2_ac_short_p190_r0.wav",
+   "wav_sha256": "72388dc2ac34643781557b39c878d260df2bdaea9478da3a3c5f5bc43638576e"
+  },
+  {
+   "prompt_index": 191,
+   "ytid": "vfNKduToki4",
+   "wav": "recovered2_ac_short_p191_r0.wav",
+   "wav_sha256": "4788ff2c71c9922e9f288dc01d746afc46d81b37d4411cdf6b24258436633049"
+  }
+ ],
+ "source": "Lightning Studio gabriel-allgd-deploy-model-devbox, /teamspace/jobs/reversal-xsev-gen-1 (frozen r0), recovered 2026-12-06",
+ "gen_manifest_sha256": "24509444495a332767495aa4d03ba284c410b86565a186a238a8d8b39856b2bf",
+ "tar_sha256": "73c387e152072285c0fe0a22619115c2e33f196c5b5b595efadbb7e75999bb19",
+ "n": 192
+}

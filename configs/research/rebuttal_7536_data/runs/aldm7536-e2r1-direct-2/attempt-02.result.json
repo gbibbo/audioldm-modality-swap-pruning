@@ -1,0 +1,11 @@
+{
+ "job": "aldm7536-e2r1-direct-2",
+ "attempt": 2,
+ "session": "e2r1fwd",
+ "outcome": "done",
+ "finished_utc": "2026-12-07T05:14:20Z",
+ "ref": "8ac8d671c6a8902fd4f97e56e5cded6cc4b29fd5",
+ "ops_sha": "d9eb474d400be07c4c416f4d5396242d8bbb8713",
+ "gpu": "T4",
+ "high_mem": true
+}

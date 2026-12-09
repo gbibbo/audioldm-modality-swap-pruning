@@ -1,0 +1,2328 @@
+{
+ "groups": [
+  {
+   "name": "gate0_dense__music_sev1",
+   "items": [
+    {
+     "caption": "A female vocalist sings this spirited Latin Rap. The tempo is medium fast with keyboard harmony , infectious drumming, groovy basslines and digital beats. The song is upbeat, youthful, catchy, energetic, emphatic, melodic and vivacious with a dance groove. This song is a Latin Urbano.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p0_r0.wav",
+     "prompt_index": 0,
+     "replicate": 0
+    },
+    {
+     "caption": "A female vocalist sings this spirited Latin Rap. The tempo is medium fast with keyboard harmony , infectious drumming, groovy basslines and digital beats. The song is upbeat, youthful, catchy, energetic, emphatic, melodic and vivacious with a dance groove. This song is a Latin Urbano.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p0_r1.wav",
+     "prompt_index": 0,
+     "replicate": 1
+    },
+    {
+     "caption": "A female vocalist sings this spirited Latin Rap. The tempo is medium fast with keyboard harmony , infectious drumming, groovy basslines and digital beats. The song is upbeat, youthful, catchy, energetic, emphatic, melodic and vivacious with a dance groove. This song is a Latin Urbano.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p0_r2.wav",
+     "prompt_index": 0,
+     "replicate": 2
+    },
+    {
+     "caption": "The Hip Hop/Rap song features a flat male vocal with filtered, background male vocals, rapping over repetitive plucked synth melody and addictive synth lead melody, followed by distorted 808 bass, snaps and some offbeat hi hats. The whole sound is distorted and everything is in mono, which makes the song low quality.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p1_r0.wav",
+     "prompt_index": 1,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop/Rap song features a flat male vocal with filtered, background male vocals, rapping over repetitive plucked synth melody and addictive synth lead melody, followed by distorted 808 bass, snaps and some offbeat hi hats. The whole sound is distorted and everything is in mono, which makes the song low quality.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p1_r1.wav",
+     "prompt_index": 1,
+     "replicate": 1
+    },
+    {
+     "caption": "The Hip Hop/Rap song features a flat male vocal with filtered, background male vocals, rapping over repetitive plucked synth melody and addictive synth lead melody, followed by distorted 808 bass, snaps and some offbeat hi hats. The whole sound is distorted and everything is in mono, which makes the song low quality.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p1_r2.wav",
+     "prompt_index": 1,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a hardcore hip-hop/gangsta rap music piece. There are male vocals taking turns rapping and when they are not rapping they are shouting ad-libs. There is a fuzzy synth bass playing the repeated melodic theme of the beat while the rhythm consists of an electronic drum beat with gunshot effects every now and then. The atmosphere is urban and violent. This piece could be included in the soundtrack of a crime movie that takes place in the big city. It could also be used in the soundtrack of a crime video game.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p2_r0.wav",
+     "prompt_index": 2,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a hardcore hip-hop/gangsta rap music piece. There are male vocals taking turns rapping and when they are not rapping they are shouting ad-libs. There is a fuzzy synth bass playing the repeated melodic theme of the beat while the rhythm consists of an electronic drum beat with gunshot effects every now and then. The atmosphere is urban and violent. This piece could be included in the soundtrack of a crime movie that takes place in the big city. It could also be used in the soundtrack of a crime video game.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p2_r1.wav",
+     "prompt_index": 2,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a hardcore hip-hop/gangsta rap music piece. There are male vocals taking turns rapping and when they are not rapping they are shouting ad-libs. There is a fuzzy synth bass playing the repeated melodic theme of the beat while the rhythm consists of an electronic drum beat with gunshot effects every now and then. The atmosphere is urban and violent. This piece could be included in the soundtrack of a crime movie that takes place in the big city. It could also be used in the soundtrack of a crime video game.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p2_r2.wav",
+     "prompt_index": 2,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a Swiss rap music piece. There is a male vocal rapping in the German language. The melody consists of a repeating theme played by a synth sound. A low-to-medium range string sample can be heard every now and then. The rhythmic background consists of an electronic drum beat which contains very faint clicking sounds added for texture. It is an urban sounding piece. This piece would fit perfectly in the soundtrack of a crime movie that takes place in the ghettos of a German-speaking city.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p3_r0.wav",
+     "prompt_index": 3,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a Swiss rap music piece. There is a male vocal rapping in the German language. The melody consists of a repeating theme played by a synth sound. A low-to-medium range string sample can be heard every now and then. The rhythmic background consists of an electronic drum beat which contains very faint clicking sounds added for texture. It is an urban sounding piece. This piece would fit perfectly in the soundtrack of a crime movie that takes place in the ghettos of a German-speaking city.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p3_r1.wav",
+     "prompt_index": 3,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a Swiss rap music piece. There is a male vocal rapping in the German language. The melody consists of a repeating theme played by a synth sound. A low-to-medium range string sample can be heard every now and then. The rhythmic background consists of an electronic drum beat which contains very faint clicking sounds added for texture. It is an urban sounding piece. This piece would fit perfectly in the soundtrack of a crime movie that takes place in the ghettos of a German-speaking city.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p3_r2.wav",
+     "prompt_index": 3,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features an alarm beeping sound effect, after which the hip hop song starts playing and it has a stuttering DJ scratching sound effect. The recording is noisy and in mono.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p4_r0.wav",
+     "prompt_index": 4,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features an alarm beeping sound effect, after which the hip hop song starts playing and it has a stuttering DJ scratching sound effect. The recording is noisy and in mono.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p4_r1.wav",
+     "prompt_index": 4,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features an alarm beeping sound effect, after which the hip hop song starts playing and it has a stuttering DJ scratching sound effect. The recording is noisy and in mono.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p4_r2.wav",
+     "prompt_index": 4,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features an afrobeats song that consists of a flat male vocal rapping over punchy 808 bass, strings melody, shimmering hi hats, claps and some snare rolls. It sounds addictive, bouncy and groovy thanks to that rhythm.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p5_r0.wav",
+     "prompt_index": 5,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features an afrobeats song that consists of a flat male vocal rapping over punchy 808 bass, strings melody, shimmering hi hats, claps and some snare rolls. It sounds addictive, bouncy and groovy thanks to that rhythm.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p5_r1.wav",
+     "prompt_index": 5,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features an afrobeats song that consists of a flat male vocal rapping over punchy 808 bass, strings melody, shimmering hi hats, claps and some snare rolls. It sounds addictive, bouncy and groovy thanks to that rhythm.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p5_r2.wav",
+     "prompt_index": 5,
+     "replicate": 2
+    },
+    {
+     "caption": "This is the live recording of a DJ performance. The DJ is modifying a hip-hop beat with the use of a turntable through the scratching technique. A repeated sitar sample can be heard in the beat. There is a strong and groovy bass line in the background. The rhythmic structure consists of a slightly fast-paced hip-hop electronic drum beat. There is a modern sounding, urban feel to it. This piece could be playing in the background at a sportswear shop. It could also be played at sports venues.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p6_r0.wav",
+     "prompt_index": 6,
+     "replicate": 0
+    },
+    {
+     "caption": "This is the live recording of a DJ performance. The DJ is modifying a hip-hop beat with the use of a turntable through the scratching technique. A repeated sitar sample can be heard in the beat. There is a strong and groovy bass line in the background. The rhythmic structure consists of a slightly fast-paced hip-hop electronic drum beat. There is a modern sounding, urban feel to it. This piece could be playing in the background at a sportswear shop. It could also be played at sports venues.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p6_r1.wav",
+     "prompt_index": 6,
+     "replicate": 1
+    },
+    {
+     "caption": "This is the live recording of a DJ performance. The DJ is modifying a hip-hop beat with the use of a turntable through the scratching technique. A repeated sitar sample can be heard in the beat. There is a strong and groovy bass line in the background. The rhythmic structure consists of a slightly fast-paced hip-hop electronic drum beat. There is a modern sounding, urban feel to it. This piece could be playing in the background at a sportswear shop. It could also be played at sports venues.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p6_r2.wav",
+     "prompt_index": 6,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a Hungarian hip-hop music piece. There is a male vocal rapping in the Hungarian language. There is a piano sample in the melodic background. There is also a strong bass sound. The rhythmic background has an electronic drum beat. The atmosphere is gloomy and urban. This piece could be used in the soundtrack of a crime movie or a TV series that takes place in Hungary.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p7_r0.wav",
+     "prompt_index": 7,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a Hungarian hip-hop music piece. There is a male vocal rapping in the Hungarian language. There is a piano sample in the melodic background. There is also a strong bass sound. The rhythmic background has an electronic drum beat. The atmosphere is gloomy and urban. This piece could be used in the soundtrack of a crime movie or a TV series that takes place in Hungary.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p7_r1.wav",
+     "prompt_index": 7,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a Hungarian hip-hop music piece. There is a male vocal rapping in the Hungarian language. There is a piano sample in the melodic background. There is also a strong bass sound. The rhythmic background has an electronic drum beat. The atmosphere is gloomy and urban. This piece could be used in the soundtrack of a crime movie or a TV series that takes place in Hungary.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p7_r2.wav",
+     "prompt_index": 7,
+     "replicate": 2
+    },
+    {
+     "caption": "A male vocalist sings this enthusiastic hip-hop song. The tempo is medium fast with a lively keyboard harmony, slick drumming, subtle drumming, cymbals, synthesiser arrangements and enthusiastic vocal backup. The song is lively, spirited, youthful, passionate, emotional and persuasive. It talks about love, peace, freedom,harmony and kindness towards humankind. This song is a Reggae Fusion/ Hip-Hop song.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p8_r0.wav",
+     "prompt_index": 8,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings this enthusiastic hip-hop song. The tempo is medium fast with a lively keyboard harmony, slick drumming, subtle drumming, cymbals, synthesiser arrangements and enthusiastic vocal backup. The song is lively, spirited, youthful, passionate, emotional and persuasive. It talks about love, peace, freedom,harmony and kindness towards humankind. This song is a Reggae Fusion/ Hip-Hop song.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p8_r1.wav",
+     "prompt_index": 8,
+     "replicate": 1
+    },
+    {
+     "caption": "A male vocalist sings this enthusiastic hip-hop song. The tempo is medium fast with a lively keyboard harmony, slick drumming, subtle drumming, cymbals, synthesiser arrangements and enthusiastic vocal backup. The song is lively, spirited, youthful, passionate, emotional and persuasive. It talks about love, peace, freedom,harmony and kindness towards humankind. This song is a Reggae Fusion/ Hip-Hop song.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p8_r2.wav",
+     "prompt_index": 8,
+     "replicate": 2
+    },
+    {
+     "caption": "A male vocalist sings this energetic Rap. The tempo is fast with the vocalist singing a Hip-Hop song with Acapella . No instrumentation is used apart from the vocal percussive beats. The song is a youthful, enthusiastic,engaging, insistent, passionate , groovy, rhythmic patter with slangy lyrics and a dance groove. This song is contemporary Hip-Hop/Rap.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p9_r0.wav",
+     "prompt_index": 9,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings this energetic Rap. The tempo is fast with the vocalist singing a Hip-Hop song with Acapella . No instrumentation is used apart from the vocal percussive beats. The song is a youthful, enthusiastic,engaging, insistent, passionate , groovy, rhythmic patter with slangy lyrics and a dance groove. This song is contemporary Hip-Hop/Rap.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p9_r1.wav",
+     "prompt_index": 9,
+     "replicate": 1
+    },
+    {
+     "caption": "A male vocalist sings this energetic Rap. The tempo is fast with the vocalist singing a Hip-Hop song with Acapella . No instrumentation is used apart from the vocal percussive beats. The song is a youthful, enthusiastic,engaging, insistent, passionate , groovy, rhythmic patter with slangy lyrics and a dance groove. This song is contemporary Hip-Hop/Rap.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p9_r2.wav",
+     "prompt_index": 9,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a DJ scratching the vinyl of a hip hop instrumental that consists of punchy kick and snare hits and sustained filter modulated bass. The recording is muffled, noisy, mono and muddy, as it was probably recorded with a phone.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p10_r0.wav",
+     "prompt_index": 10,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a DJ scratching the vinyl of a hip hop instrumental that consists of punchy kick and snare hits and sustained filter modulated bass. The recording is muffled, noisy, mono and muddy, as it was probably recorded with a phone.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p10_r1.wav",
+     "prompt_index": 10,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a DJ scratching the vinyl of a hip hop instrumental that consists of punchy kick and snare hits and sustained filter modulated bass. The recording is muffled, noisy, mono and muddy, as it was probably recorded with a phone.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p10_r2.wav",
+     "prompt_index": 10,
+     "replicate": 2
+    },
+    {
+     "caption": "A low sounding male voice is rapping over a fast paced drums playing a reggaeton beat along with a bass. Something like a guitar is playing the melody along. This recording is of poor audio-quality. In the background a laughter can be noticed. This song may be playing in a bar.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p11_r0.wav",
+     "prompt_index": 11,
+     "replicate": 0
+    },
+    {
+     "caption": "A low sounding male voice is rapping over a fast paced drums playing a reggaeton beat along with a bass. Something like a guitar is playing the melody along. This recording is of poor audio-quality. In the background a laughter can be noticed. This song may be playing in a bar.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p11_r1.wav",
+     "prompt_index": 11,
+     "replicate": 1
+    },
+    {
+     "caption": "A low sounding male voice is rapping over a fast paced drums playing a reggaeton beat along with a bass. Something like a guitar is playing the melody along. This recording is of poor audio-quality. In the background a laughter can be noticed. This song may be playing in a bar.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p11_r2.wav",
+     "prompt_index": 11,
+     "replicate": 2
+    },
+    {
+     "caption": "A male vocalist sings this energetic pop song. The tempo is fast with piano accompaniment, bright digital drumming, synthesiser arrangements and groovy bass lines. The song is youthful, fresh, catchy, vivacious, upbeat, sprightly and buoyant with a dance groove. This song is a Hip-Hop Pop song.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p12_r0.wav",
+     "prompt_index": 12,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings this energetic pop song. The tempo is fast with piano accompaniment, bright digital drumming, synthesiser arrangements and groovy bass lines. The song is youthful, fresh, catchy, vivacious, upbeat, sprightly and buoyant with a dance groove. This song is a Hip-Hop Pop song.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p12_r1.wav",
+     "prompt_index": 12,
+     "replicate": 1
+    },
+    {
+     "caption": "A male vocalist sings this energetic pop song. The tempo is fast with piano accompaniment, bright digital drumming, synthesiser arrangements and groovy bass lines. The song is youthful, fresh, catchy, vivacious, upbeat, sprightly and buoyant with a dance groove. This song is a Hip-Hop Pop song.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p12_r2.wav",
+     "prompt_index": 12,
+     "replicate": 2
+    },
+    {
+     "caption": "This hip-hop song features a male voice singing the main melody. As the voice sings the higher register, he starts to sing in falsetto. After his line, other voices sing a line in harmony. This is accompanied by programmed percussion playing a trap beat. Synth pads play an epic fill in the background. The bass plays the root notes of the chords. The mood of this song is motivational. This song can be played in a sports themed movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p13_r0.wav",
+     "prompt_index": 13,
+     "replicate": 0
+    },
+    {
+     "caption": "This hip-hop song features a male voice singing the main melody. As the voice sings the higher register, he starts to sing in falsetto. After his line, other voices sing a line in harmony. This is accompanied by programmed percussion playing a trap beat. Synth pads play an epic fill in the background. The bass plays the root notes of the chords. The mood of this song is motivational. This song can be played in a sports themed movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p13_r1.wav",
+     "prompt_index": 13,
+     "replicate": 1
+    },
+    {
+     "caption": "This hip-hop song features a male voice singing the main melody. As the voice sings the higher register, he starts to sing in falsetto. After his line, other voices sing a line in harmony. This is accompanied by programmed percussion playing a trap beat. Synth pads play an epic fill in the background. The bass plays the root notes of the chords. The mood of this song is motivational. This song can be played in a sports themed movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p13_r2.wav",
+     "prompt_index": 13,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that contains boomy bass, punchy snare layered with claps, DJ scratching sound effects, addictive staccato violin melody and haunting female vocals melody in the background. The recording is in mono and it sounds energetic and addictive, regardless of the quality of the recording.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p14_r0.wav",
+     "prompt_index": 14,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that contains boomy bass, punchy snare layered with claps, DJ scratching sound effects, addictive staccato violin melody and haunting female vocals melody in the background. The recording is in mono and it sounds energetic and addictive, regardless of the quality of the recording.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p14_r1.wav",
+     "prompt_index": 14,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that contains boomy bass, punchy snare layered with claps, DJ scratching sound effects, addictive staccato violin melody and haunting female vocals melody in the background. The recording is in mono and it sounds energetic and addictive, regardless of the quality of the recording.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p14_r2.wav",
+     "prompt_index": 14,
+     "replicate": 2
+    },
+    {
+     "caption": "A male voice is rapping/singing in a higher pitch. His voice is strongly processed with effects. Also with autotune. The instrumental contains digital drums with a strong kick with a subbass. With every hit a synthesizer pad is playing along. This is an amateur recording. This song may be playing in a recording studio.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p15_r0.wav",
+     "prompt_index": 15,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice is rapping/singing in a higher pitch. His voice is strongly processed with effects. Also with autotune. The instrumental contains digital drums with a strong kick with a subbass. With every hit a synthesizer pad is playing along. This is an amateur recording. This song may be playing in a recording studio.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p15_r1.wav",
+     "prompt_index": 15,
+     "replicate": 1
+    },
+    {
+     "caption": "A male voice is rapping/singing in a higher pitch. His voice is strongly processed with effects. Also with autotune. The instrumental contains digital drums with a strong kick with a subbass. With every hit a synthesizer pad is playing along. This is an amateur recording. This song may be playing in a recording studio.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p15_r2.wav",
+     "prompt_index": 15,
+     "replicate": 2
+    },
+    {
+     "caption": "A male rapper sings this exciting melody. The tempo is fast with a groovy bass line, grunge keyboard tones, strong drumming rhythm, various percussion hits and beeping tones. The song is pulsating and energetic. The audio quality is very poor.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p16_r0.wav",
+     "prompt_index": 16,
+     "replicate": 0
+    },
+    {
+     "caption": "A male rapper sings this exciting melody. The tempo is fast with a groovy bass line, grunge keyboard tones, strong drumming rhythm, various percussion hits and beeping tones. The song is pulsating and energetic. The audio quality is very poor.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p16_r1.wav",
+     "prompt_index": 16,
+     "replicate": 1
+    },
+    {
+     "caption": "A male rapper sings this exciting melody. The tempo is fast with a groovy bass line, grunge keyboard tones, strong drumming rhythm, various percussion hits and beeping tones. The song is pulsating and energetic. The audio quality is very poor.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p16_r2.wav",
+     "prompt_index": 16,
+     "replicate": 2
+    },
+    {
+     "caption": "This song contains a piano playing a melody in the mid range and also in the higher register. A flute is adding another melody in the mid range. A digital drum is holding a simple groove before dropping out completely. A male voice is softly rapping/talking in the mid range then another male with an effect takes over singing in a higher pitch. In the background you can hear strings underlaying chords. This song may be playing with headphones daydreaming.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p17_r0.wav",
+     "prompt_index": 17,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains a piano playing a melody in the mid range and also in the higher register. A flute is adding another melody in the mid range. A digital drum is holding a simple groove before dropping out completely. A male voice is softly rapping/talking in the mid range then another male with an effect takes over singing in a higher pitch. In the background you can hear strings underlaying chords. This song may be playing with headphones daydreaming.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p17_r1.wav",
+     "prompt_index": 17,
+     "replicate": 1
+    },
+    {
+     "caption": "This song contains a piano playing a melody in the mid range and also in the higher register. A flute is adding another melody in the mid range. A digital drum is holding a simple groove before dropping out completely. A male voice is softly rapping/talking in the mid range then another male with an effect takes over singing in a higher pitch. In the background you can hear strings underlaying chords. This song may be playing with headphones daydreaming.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p17_r2.wav",
+     "prompt_index": 17,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a live performance of an alternative R&B music piece. There is a female vocalist singing in a seductive manner in the lead. Later on, a male vocalist starts rapping. There is a groovy bass line in the background. The DJ is scratching the turntable. The rhythmic background is provided by an R&B acoustic drum beat. The atmosphere is sensual and the sound is urban. Sounds of the crowd cheering can be heard in the recording.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p18_r0.wav",
+     "prompt_index": 18,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a live performance of an alternative R&B music piece. There is a female vocalist singing in a seductive manner in the lead. Later on, a male vocalist starts rapping. There is a groovy bass line in the background. The DJ is scratching the turntable. The rhythmic background is provided by an R&B acoustic drum beat. The atmosphere is sensual and the sound is urban. Sounds of the crowd cheering can be heard in the recording.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p18_r1.wav",
+     "prompt_index": 18,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a live performance of an alternative R&B music piece. There is a female vocalist singing in a seductive manner in the lead. Later on, a male vocalist starts rapping. There is a groovy bass line in the background. The DJ is scratching the turntable. The rhythmic background is provided by an R&B acoustic drum beat. The atmosphere is sensual and the sound is urban. Sounds of the crowd cheering can be heard in the recording.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p18_r2.wav",
+     "prompt_index": 18,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a percussive shoe tapping over hip hop beat playing in the background. The beat consists of shimmering shakers, hard 808 bass and punchy snare. At one point the shoe tapper gets a little bit sloppy. It sounds a bit muffled, boomy and reverberant.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p19_r0.wav",
+     "prompt_index": 19,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a percussive shoe tapping over hip hop beat playing in the background. The beat consists of shimmering shakers, hard 808 bass and punchy snare. At one point the shoe tapper gets a little bit sloppy. It sounds a bit muffled, boomy and reverberant.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p19_r1.wav",
+     "prompt_index": 19,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a percussive shoe tapping over hip hop beat playing in the background. The beat consists of shimmering shakers, hard 808 bass and punchy snare. At one point the shoe tapper gets a little bit sloppy. It sounds a bit muffled, boomy and reverberant.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p19_r2.wav",
+     "prompt_index": 19,
+     "replicate": 2
+    },
+    {
+     "caption": "This song features a male voice rapping the lyrics. Female voices sing vocables in the background. This is accompanied by programmed percussion playing a trap beat. The bass plays a groovy bassline by sliding to notes rather than pausing in between notes. A synth plays a repetitive melody in the background. This song can be played in a gangster movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p20_r0.wav",
+     "prompt_index": 20,
+     "replicate": 0
+    },
+    {
+     "caption": "This song features a male voice rapping the lyrics. Female voices sing vocables in the background. This is accompanied by programmed percussion playing a trap beat. The bass plays a groovy bassline by sliding to notes rather than pausing in between notes. A synth plays a repetitive melody in the background. This song can be played in a gangster movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p20_r1.wav",
+     "prompt_index": 20,
+     "replicate": 1
+    },
+    {
+     "caption": "This song features a male voice rapping the lyrics. Female voices sing vocables in the background. This is accompanied by programmed percussion playing a trap beat. The bass plays a groovy bassline by sliding to notes rather than pausing in between notes. A synth plays a repetitive melody in the background. This song can be played in a gangster movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p20_r2.wav",
+     "prompt_index": 20,
+     "replicate": 2
+    },
+    {
+     "caption": "An acoustic guitar is strumming chords along with a male voice rapping that gets backing vocals from a female voice for a moment. A lot of people are clapping and cheering. This song may be playing at a live concert.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p21_r0.wav",
+     "prompt_index": 21,
+     "replicate": 0
+    },
+    {
+     "caption": "An acoustic guitar is strumming chords along with a male voice rapping that gets backing vocals from a female voice for a moment. A lot of people are clapping and cheering. This song may be playing at a live concert.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p21_r1.wav",
+     "prompt_index": 21,
+     "replicate": 1
+    },
+    {
+     "caption": "An acoustic guitar is strumming chords along with a male voice rapping that gets backing vocals from a female voice for a moment. A lot of people are clapping and cheering. This song may be playing at a live concert.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p21_r2.wav",
+     "prompt_index": 21,
+     "replicate": 2
+    },
+    {
+     "caption": "A male rapper sings this groovy melody. The song is medium tempo with a steady drumming rhythm, groovy bass line, a melancholic flute countermelody, keyboard harmony and guitar accompaniment. The song is exciting and passionate. The song is a modern Russian rap song with a story telling nature.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p22_r0.wav",
+     "prompt_index": 22,
+     "replicate": 0
+    },
+    {
+     "caption": "A male rapper sings this groovy melody. The song is medium tempo with a steady drumming rhythm, groovy bass line, a melancholic flute countermelody, keyboard harmony and guitar accompaniment. The song is exciting and passionate. The song is a modern Russian rap song with a story telling nature.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p22_r1.wav",
+     "prompt_index": 22,
+     "replicate": 1
+    },
+    {
+     "caption": "A male rapper sings this groovy melody. The song is medium tempo with a steady drumming rhythm, groovy bass line, a melancholic flute countermelody, keyboard harmony and guitar accompaniment. The song is exciting and passionate. The song is a modern Russian rap song with a story telling nature.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p22_r2.wav",
+     "prompt_index": 22,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a comedic hip-hop music piece. There is a male vocal rapping in the lead. The melody in the beat is being played by the piano and the electric guitar while a bass guitar plays in the background. The rhythm is provided by an electronic drum beat. The piece has an amusing aura to it. It could be used in the background of funny social media content.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p23_r0.wav",
+     "prompt_index": 23,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a comedic hip-hop music piece. There is a male vocal rapping in the lead. The melody in the beat is being played by the piano and the electric guitar while a bass guitar plays in the background. The rhythm is provided by an electronic drum beat. The piece has an amusing aura to it. It could be used in the background of funny social media content.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p23_r1.wav",
+     "prompt_index": 23,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a comedic hip-hop music piece. There is a male vocal rapping in the lead. The melody in the beat is being played by the piano and the electric guitar while a bass guitar plays in the background. The rhythm is provided by an electronic drum beat. The piece has an amusing aura to it. It could be used in the background of funny social media content.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p23_r2.wav",
+     "prompt_index": 23,
+     "replicate": 2
+    },
+    {
+     "caption": "This song contains digital drums with percussive elements such as a cowbell and synth sounds used as short percussion in a higher pitch and also a high pitched voice sample. A male voice is rapping in a higher pitch. This song may be playing while driving in your car.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p24_r0.wav",
+     "prompt_index": 24,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains digital drums with percussive elements such as a cowbell and synth sounds used as short percussion in a higher pitch and also a high pitched voice sample. A male voice is rapping in a higher pitch. This song may be playing while driving in your car.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p24_r1.wav",
+     "prompt_index": 24,
+     "replicate": 1
+    },
+    {
+     "caption": "This song contains digital drums with percussive elements such as a cowbell and synth sounds used as short percussion in a higher pitch and also a high pitched voice sample. A male voice is rapping in a higher pitch. This song may be playing while driving in your car.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p24_r2.wav",
+     "prompt_index": 24,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a DJ performance recording of two kids scratching a turntable. The turntable is being scratched over a hip-hop breakbeat that consists of a loud electronic drum beat. The atmosphere is danceable and there is an urban sound. This piece could be played at sports venues. It could also be sampled for use in beat-making.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p25_r0.wav",
+     "prompt_index": 25,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a DJ performance recording of two kids scratching a turntable. The turntable is being scratched over a hip-hop breakbeat that consists of a loud electronic drum beat. The atmosphere is danceable and there is an urban sound. This piece could be played at sports venues. It could also be sampled for use in beat-making.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p25_r1.wav",
+     "prompt_index": 25,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a DJ performance recording of two kids scratching a turntable. The turntable is being scratched over a hip-hop breakbeat that consists of a loud electronic drum beat. The atmosphere is danceable and there is an urban sound. This piece could be played at sports venues. It could also be sampled for use in beat-making.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p25_r2.wav",
+     "prompt_index": 25,
+     "replicate": 2
+    },
+    {
+     "caption": "A male vocalist sings this mellow rap. The tempo is medium with a groovy bass line, keyboard harmony , slick drumming and vocal backup. The song is youthful, story telling, passionate, impactful, compelling and engaging. This song is contemporary Hip-Hop/Rap.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p26_r0.wav",
+     "prompt_index": 26,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings this mellow rap. The tempo is medium with a groovy bass line, keyboard harmony , slick drumming and vocal backup. The song is youthful, story telling, passionate, impactful, compelling and engaging. This song is contemporary Hip-Hop/Rap.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p26_r1.wav",
+     "prompt_index": 26,
+     "replicate": 1
+    },
+    {
+     "caption": "A male vocalist sings this mellow rap. The tempo is medium with a groovy bass line, keyboard harmony , slick drumming and vocal backup. The song is youthful, story telling, passionate, impactful, compelling and engaging. This song is contemporary Hip-Hop/Rap.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p26_r2.wav",
+     "prompt_index": 26,
+     "replicate": 2
+    },
+    {
+     "caption": "This rap song features a male voice rapping the words. This is accompanied by programmed percussion playing a rap beat. The sound of a cash register is played in the background. The voice has a defiant feel. A harmonic sound is played in the background which sounds like octaves being played on an overdriven guitar. This song can be used at the entrance of a WWE star.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p27_r0.wav",
+     "prompt_index": 27,
+     "replicate": 0
+    },
+    {
+     "caption": "This rap song features a male voice rapping the words. This is accompanied by programmed percussion playing a rap beat. The sound of a cash register is played in the background. The voice has a defiant feel. A harmonic sound is played in the background which sounds like octaves being played on an overdriven guitar. This song can be used at the entrance of a WWE star.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p27_r1.wav",
+     "prompt_index": 27,
+     "replicate": 1
+    },
+    {
+     "caption": "This rap song features a male voice rapping the words. This is accompanied by programmed percussion playing a rap beat. The sound of a cash register is played in the background. The voice has a defiant feel. A harmonic sound is played in the background which sounds like octaves being played on an overdriven guitar. This song can be used at the entrance of a WWE star.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p27_r2.wav",
+     "prompt_index": 27,
+     "replicate": 2
+    },
+    {
+     "caption": "This song contains a male voice rapping over an instrumental containing a drumbeat with a sub bass. A brass sample is playing a melody also used as a rhythmic element. An organ is panned to the right side of the speakers. Other sound samples such as a male voice singing a melody are being used. This song may be playing loud when having or needing a good elevating mood.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p28_r0.wav",
+     "prompt_index": 28,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains a male voice rapping over an instrumental containing a drumbeat with a sub bass. A brass sample is playing a melody also used as a rhythmic element. An organ is panned to the right side of the speakers. Other sound samples such as a male voice singing a melody are being used. This song may be playing loud when having or needing a good elevating mood.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p28_r1.wav",
+     "prompt_index": 28,
+     "replicate": 1
+    },
+    {
+     "caption": "This song contains a male voice rapping over an instrumental containing a drumbeat with a sub bass. A brass sample is playing a melody also used as a rhythmic element. An organ is panned to the right side of the speakers. Other sound samples such as a male voice singing a melody are being used. This song may be playing loud when having or needing a good elevating mood.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p28_r2.wav",
+     "prompt_index": 28,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a Christmas music piece in the style of hip-hop. There is a child voice announcing the arrival of Santa. The male vocalist is rapping. There is a groovy bass line in the beat. The rhythmic background is provided by an electronic drum beat that has sleigh bells in it. The atmosphere is festive and amusing at the same time. This piece could be used in the soundtrack of a comedic Christmas movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p29_r0.wav",
+     "prompt_index": 29,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a Christmas music piece in the style of hip-hop. There is a child voice announcing the arrival of Santa. The male vocalist is rapping. There is a groovy bass line in the beat. The rhythmic background is provided by an electronic drum beat that has sleigh bells in it. The atmosphere is festive and amusing at the same time. This piece could be used in the soundtrack of a comedic Christmas movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p29_r1.wav",
+     "prompt_index": 29,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a Christmas music piece in the style of hip-hop. There is a child voice announcing the arrival of Santa. The male vocalist is rapping. There is a groovy bass line in the beat. The rhythmic background is provided by an electronic drum beat that has sleigh bells in it. The atmosphere is festive and amusing at the same time. This piece could be used in the soundtrack of a comedic Christmas movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p29_r2.wav",
+     "prompt_index": 29,
+     "replicate": 2
+    },
+    {
+     "caption": "This is an excerpt from a music show. There is a female voice narrating an event that took place. In the background, there is hip-hop music playing. A male vocal can be heard rapping. The melody is being played by a synth sound. There is a strong bass in the piece. The rhythm is played by the electronic drums. This piece could be used as an advertisement jingle for a sportswear or automobile company.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p30_r0.wav",
+     "prompt_index": 30,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an excerpt from a music show. There is a female voice narrating an event that took place. In the background, there is hip-hop music playing. A male vocal can be heard rapping. The melody is being played by a synth sound. There is a strong bass in the piece. The rhythm is played by the electronic drums. This piece could be used as an advertisement jingle for a sportswear or automobile company.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p30_r1.wav",
+     "prompt_index": 30,
+     "replicate": 1
+    },
+    {
+     "caption": "This is an excerpt from a music show. There is a female voice narrating an event that took place. In the background, there is hip-hop music playing. A male vocal can be heard rapping. The melody is being played by a synth sound. There is a strong bass in the piece. The rhythm is played by the electronic drums. This piece could be used as an advertisement jingle for a sportswear or automobile company.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p30_r2.wav",
+     "prompt_index": 30,
+     "replicate": 2
+    },
+    {
+     "caption": "The Afrobeats song features a fruity male vocal rapping over stuttering and echoing siren sounds effects, echoing laser effects, punchy kick and snare hits, shimmering hi hats, smooth bass and short strings hits. It sounds groovy, energetic and chaotic due to the many siren sound effects.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p31_r0.wav",
+     "prompt_index": 31,
+     "replicate": 0
+    },
+    {
+     "caption": "The Afrobeats song features a fruity male vocal rapping over stuttering and echoing siren sounds effects, echoing laser effects, punchy kick and snare hits, shimmering hi hats, smooth bass and short strings hits. It sounds groovy, energetic and chaotic due to the many siren sound effects.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p31_r1.wav",
+     "prompt_index": 31,
+     "replicate": 1
+    },
+    {
+     "caption": "The Afrobeats song features a fruity male vocal rapping over stuttering and echoing siren sounds effects, echoing laser effects, punchy kick and snare hits, shimmering hi hats, smooth bass and short strings hits. It sounds groovy, energetic and chaotic due to the many siren sound effects.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p31_r2.wav",
+     "prompt_index": 31,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a hip hop track that consists of flat male vocal rapping over smooth bass, high pitched female vocal, mellow piano melody, shimmering tambourine layered with punchy snare, followed by soft kick and crash cymbal hits. It sounds groovy and emotional, even though the recording is muffled and kind of dull, due to the bad mixing.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p32_r0.wav",
+     "prompt_index": 32,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a hip hop track that consists of flat male vocal rapping over smooth bass, high pitched female vocal, mellow piano melody, shimmering tambourine layered with punchy snare, followed by soft kick and crash cymbal hits. It sounds groovy and emotional, even though the recording is muffled and kind of dull, due to the bad mixing.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p32_r1.wav",
+     "prompt_index": 32,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a hip hop track that consists of flat male vocal rapping over smooth bass, high pitched female vocal, mellow piano melody, shimmering tambourine layered with punchy snare, followed by soft kick and crash cymbal hits. It sounds groovy and emotional, even though the recording is muffled and kind of dull, due to the bad mixing.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p32_r2.wav",
+     "prompt_index": 32,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a Turkish arabesque rap music piece. There is a female vocalist singing in a melancholic manner in the Turkish language. The beat has a string sample and a flute sample in the melody. There is a very loud electronic drum beat in the rhythmic background. The song has a depressive atmosphere. This piece could be used in the background of sad Turkish social media content.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p33_r0.wav",
+     "prompt_index": 33,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a Turkish arabesque rap music piece. There is a female vocalist singing in a melancholic manner in the Turkish language. The beat has a string sample and a flute sample in the melody. There is a very loud electronic drum beat in the rhythmic background. The song has a depressive atmosphere. This piece could be used in the background of sad Turkish social media content.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p33_r1.wav",
+     "prompt_index": 33,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a Turkish arabesque rap music piece. There is a female vocalist singing in a melancholic manner in the Turkish language. The beat has a string sample and a flute sample in the melody. There is a very loud electronic drum beat in the rhythmic background. The song has a depressive atmosphere. This piece could be used in the background of sad Turkish social media content.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p33_r2.wav",
+     "prompt_index": 33,
+     "replicate": 2
+    },
+    {
+     "caption": "This song is full of a digital key/pad sound taking a lot of space with a harmonic melody slightly panned to the right side of the speakers. The drums are a simple kick and clapping snare sound. Accompanied by a digital one note hit on the kick. A male doubled and panned voice is singing as backing vocals when a male mid ranged voice starts rapping. This song may be playing during a relaxing car ride with friends.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p34_r0.wav",
+     "prompt_index": 34,
+     "replicate": 0
+    },
+    {
+     "caption": "This song is full of a digital key/pad sound taking a lot of space with a harmonic melody slightly panned to the right side of the speakers. The drums are a simple kick and clapping snare sound. Accompanied by a digital one note hit on the kick. A male doubled and panned voice is singing as backing vocals when a male mid ranged voice starts rapping. This song may be playing during a relaxing car ride with friends.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p34_r1.wav",
+     "prompt_index": 34,
+     "replicate": 1
+    },
+    {
+     "caption": "This song is full of a digital key/pad sound taking a lot of space with a harmonic melody slightly panned to the right side of the speakers. The drums are a simple kick and clapping snare sound. Accompanied by a digital one note hit on the kick. A male doubled and panned voice is singing as backing vocals when a male mid ranged voice starts rapping. This song may be playing during a relaxing car ride with friends.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p34_r2.wav",
+     "prompt_index": 34,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a low quality recording. This folk dance song is a fusion of traditional folk song with contemporary dance music. Traditional percussion instruments are played at the beginning of the clip. A female voice sings the main melody. The percussion continues to play in the background. This song has a hip-hop feel. A quirky voice sings high pitched sounds in the background. Other instruments cannot be identified due to the low quality of recording. This song can be played in a club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p35_r0.wav",
+     "prompt_index": 35,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a low quality recording. This folk dance song is a fusion of traditional folk song with contemporary dance music. Traditional percussion instruments are played at the beginning of the clip. A female voice sings the main melody. The percussion continues to play in the background. This song has a hip-hop feel. A quirky voice sings high pitched sounds in the background. Other instruments cannot be identified due to the low quality of recording. This song can be played in a club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p35_r1.wav",
+     "prompt_index": 35,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a low quality recording. This folk dance song is a fusion of traditional folk song with contemporary dance music. Traditional percussion instruments are played at the beginning of the clip. A female voice sings the main melody. The percussion continues to play in the background. This song has a hip-hop feel. A quirky voice sings high pitched sounds in the background. Other instruments cannot be identified due to the low quality of recording. This song can be played in a club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p35_r2.wav",
+     "prompt_index": 35,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a hip-hop music piece. There is a female vocalist singing in a rap-like manner. There is a strong bass in the background. For the rhythm, there is a simple electronic drum beat with heavy use of claps. The keyboard is playing occasional tunes. The atmosphere is groovy. This piece could be playing in the background at a nightclub or at a dance club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p36_r0.wav",
+     "prompt_index": 36,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a hip-hop music piece. There is a female vocalist singing in a rap-like manner. There is a strong bass in the background. For the rhythm, there is a simple electronic drum beat with heavy use of claps. The keyboard is playing occasional tunes. The atmosphere is groovy. This piece could be playing in the background at a nightclub or at a dance club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p36_r1.wav",
+     "prompt_index": 36,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a hip-hop music piece. There is a female vocalist singing in a rap-like manner. There is a strong bass in the background. For the rhythm, there is a simple electronic drum beat with heavy use of claps. The keyboard is playing occasional tunes. The atmosphere is groovy. This piece could be playing in the background at a nightclub or at a dance club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p36_r2.wav",
+     "prompt_index": 36,
+     "replicate": 2
+    },
+    {
+     "caption": "This song has a typical trap-beat with a very overdriven kick/bassline. A synthesizer key sound is playing a melody that repeats itself an octave higher. The male rapper sounds aggressive and is almost shouting along with ad-lips. This song may be playing while working out.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p37_r0.wav",
+     "prompt_index": 37,
+     "replicate": 0
+    },
+    {
+     "caption": "This song has a typical trap-beat with a very overdriven kick/bassline. A synthesizer key sound is playing a melody that repeats itself an octave higher. The male rapper sounds aggressive and is almost shouting along with ad-lips. This song may be playing while working out.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p37_r1.wav",
+     "prompt_index": 37,
+     "replicate": 1
+    },
+    {
+     "caption": "This song has a typical trap-beat with a very overdriven kick/bassline. A synthesizer key sound is playing a melody that repeats itself an octave higher. The male rapper sounds aggressive and is almost shouting along with ad-lips. This song may be playing while working out.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p37_r2.wav",
+     "prompt_index": 37,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a flat male vocal rapping over sustained strings melody, punchy kick, mellow snare, groovy bass and some commentary that can be heard in the background. It sounds emotional, energetic and the recording is noisy.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p38_r0.wav",
+     "prompt_index": 38,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a flat male vocal rapping over sustained strings melody, punchy kick, mellow snare, groovy bass and some commentary that can be heard in the background. It sounds emotional, energetic and the recording is noisy.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p38_r1.wav",
+     "prompt_index": 38,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a flat male vocal rapping over sustained strings melody, punchy kick, mellow snare, groovy bass and some commentary that can be heard in the background. It sounds emotional, energetic and the recording is noisy.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p38_r2.wav",
+     "prompt_index": 38,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a compilation that, in the first half, contains muffled hip hop song and in the second half sad, soft rock song. The rock song contains an arpeggiated acoustic guitar melody located in the right channel of the stereo image - which makes it unbalanced, and reverberant soft male vocal singing over it. It sounds emotional.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p39_r0.wav",
+     "prompt_index": 39,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a compilation that, in the first half, contains muffled hip hop song and in the second half sad, soft rock song. The rock song contains an arpeggiated acoustic guitar melody located in the right channel of the stereo image - which makes it unbalanced, and reverberant soft male vocal singing over it. It sounds emotional.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p39_r1.wav",
+     "prompt_index": 39,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a compilation that, in the first half, contains muffled hip hop song and in the second half sad, soft rock song. The rock song contains an arpeggiated acoustic guitar melody located in the right channel of the stereo image - which makes it unbalanced, and reverberant soft male vocal singing over it. It sounds emotional.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p39_r2.wav",
+     "prompt_index": 39,
+     "replicate": 2
+    },
+    {
+     "caption": "This song contains a digital drum with a soft subbass. A male voice is rapping along to a repeating male and also female voice sample. The male voice sample uses a harmonizer effect. A riser is preparing the next part of the song. A metallophone/marimba melody is repeating itself through the duration of the whole song. This song may be playing in an urban bar.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p40_r0.wav",
+     "prompt_index": 40,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains a digital drum with a soft subbass. A male voice is rapping along to a repeating male and also female voice sample. The male voice sample uses a harmonizer effect. A riser is preparing the next part of the song. A metallophone/marimba melody is repeating itself through the duration of the whole song. This song may be playing in an urban bar.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p40_r1.wav",
+     "prompt_index": 40,
+     "replicate": 1
+    },
+    {
+     "caption": "This song contains a digital drum with a soft subbass. A male voice is rapping along to a repeating male and also female voice sample. The male voice sample uses a harmonizer effect. A riser is preparing the next part of the song. A metallophone/marimba melody is repeating itself through the duration of the whole song. This song may be playing in an urban bar.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p40_r2.wav",
+     "prompt_index": 40,
+     "replicate": 2
+    },
+    {
+     "caption": "A male voice is rapping in a higher pitch while having backing voices creating a harmony. There is some delay in his voice. A synth melody/arpeggio is playing in the middle range getting louder while a warm digital kick sound is holding the rhythm. A cymbal sound is coming in to make it clear that the song will break into the next part. This song may be playing in a music video.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p41_r0.wav",
+     "prompt_index": 41,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice is rapping in a higher pitch while having backing voices creating a harmony. There is some delay in his voice. A synth melody/arpeggio is playing in the middle range getting louder while a warm digital kick sound is holding the rhythm. A cymbal sound is coming in to make it clear that the song will break into the next part. This song may be playing in a music video.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p41_r1.wav",
+     "prompt_index": 41,
+     "replicate": 1
+    },
+    {
+     "caption": "A male voice is rapping in a higher pitch while having backing voices creating a harmony. There is some delay in his voice. A synth melody/arpeggio is playing in the middle range getting louder while a warm digital kick sound is holding the rhythm. A cymbal sound is coming in to make it clear that the song will break into the next part. This song may be playing in a music video.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p41_r2.wav",
+     "prompt_index": 41,
+     "replicate": 2
+    },
+    {
+     "caption": "This song contains someone scratching over a Hip-Hop track. The track contains acoustic drums with a rim-shot as snare and congas playing along. The e-bass and an e-guitar are playing the same lines in the lower register. This song may be playing live at a scratching contest.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p42_r0.wav",
+     "prompt_index": 42,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains someone scratching over a Hip-Hop track. The track contains acoustic drums with a rim-shot as snare and congas playing along. The e-bass and an e-guitar are playing the same lines in the lower register. This song may be playing live at a scratching contest.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p42_r1.wav",
+     "prompt_index": 42,
+     "replicate": 1
+    },
+    {
+     "caption": "This song contains someone scratching over a Hip-Hop track. The track contains acoustic drums with a rim-shot as snare and congas playing along. The e-bass and an e-guitar are playing the same lines in the lower register. This song may be playing live at a scratching contest.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p42_r2.wav",
+     "prompt_index": 42,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists bright, widely spread steel guitar melody, tinny muffled percussive elements, shimmering triangle, reverberant flute melody, claps, soft kick hits, mellow synth pad and groovy bass that glues everything together. It sounds kind of dull, but groovy, energetic and tropical - thanks to those flute and guitar melodies.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p43_r0.wav",
+     "prompt_index": 43,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists bright, widely spread steel guitar melody, tinny muffled percussive elements, shimmering triangle, reverberant flute melody, claps, soft kick hits, mellow synth pad and groovy bass that glues everything together. It sounds kind of dull, but groovy, energetic and tropical - thanks to those flute and guitar melodies.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p43_r1.wav",
+     "prompt_index": 43,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists bright, widely spread steel guitar melody, tinny muffled percussive elements, shimmering triangle, reverberant flute melody, claps, soft kick hits, mellow synth pad and groovy bass that glues everything together. It sounds kind of dull, but groovy, energetic and tropical - thanks to those flute and guitar melodies.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p43_r2.wav",
+     "prompt_index": 43,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features hip hop song that contains a low pitched male vocal singing over some camera shuttering sound effects, after which an echoing male vocal starts rapping over punchy kick and snare hits, low toms, electric guitar melody, reversed crash cymbal riser and shimmering hi hats. It sounds groovy.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p44_r0.wav",
+     "prompt_index": 44,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features hip hop song that contains a low pitched male vocal singing over some camera shuttering sound effects, after which an echoing male vocal starts rapping over punchy kick and snare hits, low toms, electric guitar melody, reversed crash cymbal riser and shimmering hi hats. It sounds groovy.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p44_r1.wav",
+     "prompt_index": 44,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features hip hop song that contains a low pitched male vocal singing over some camera shuttering sound effects, after which an echoing male vocal starts rapping over punchy kick and snare hits, low toms, electric guitar melody, reversed crash cymbal riser and shimmering hi hats. It sounds groovy.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p44_r2.wav",
+     "prompt_index": 44,
+     "replicate": 2
+    },
+    {
+     "caption": "A male vocalist sings this rap. The tempo is medium with the keyboard harmony, digital drum rhythm and boomy bass. The song is passionate, youthful, emotional, buoyant, insightful, intense and story telling in a rhythmic patter. This song is contemporary Rap/Hip.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p45_r0.wav",
+     "prompt_index": 45,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings this rap. The tempo is medium with the keyboard harmony, digital drum rhythm and boomy bass. The song is passionate, youthful, emotional, buoyant, insightful, intense and story telling in a rhythmic patter. This song is contemporary Rap/Hip.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p45_r1.wav",
+     "prompt_index": 45,
+     "replicate": 1
+    },
+    {
+     "caption": "A male vocalist sings this rap. The tempo is medium with the keyboard harmony, digital drum rhythm and boomy bass. The song is passionate, youthful, emotional, buoyant, insightful, intense and story telling in a rhythmic patter. This song is contemporary Rap/Hip.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p45_r2.wav",
+     "prompt_index": 45,
+     "replicate": 2
+    },
+    {
+     "caption": "This hip-hop song features a male voice rapping the main lyrics. This is accompanied by programmed percussion playing a simple beat. Hand claps are played on every alternate count. The synth plays a repetitive melody in loop. The bass plays the root notes of the chords in harmony with the synth. This is a moderate tempo song. This song can be played in a club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p46_r0.wav",
+     "prompt_index": 46,
+     "replicate": 0
+    },
+    {
+     "caption": "This hip-hop song features a male voice rapping the main lyrics. This is accompanied by programmed percussion playing a simple beat. Hand claps are played on every alternate count. The synth plays a repetitive melody in loop. The bass plays the root notes of the chords in harmony with the synth. This is a moderate tempo song. This song can be played in a club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p46_r1.wav",
+     "prompt_index": 46,
+     "replicate": 1
+    },
+    {
+     "caption": "This hip-hop song features a male voice rapping the main lyrics. This is accompanied by programmed percussion playing a simple beat. Hand claps are played on every alternate count. The synth plays a repetitive melody in loop. The bass plays the root notes of the chords in harmony with the synth. This is a moderate tempo song. This song can be played in a club.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p46_r2.wav",
+     "prompt_index": 46,
+     "replicate": 2
+    },
+    {
+     "caption": "A male rapper sings this cool melody with a backup singer in vocal harmony. The song is medium tempo with a groovy bass, keyboard playing harmony, stringed Asian instrument and a steady drumming rhythm. The song is story telling and passionate. The song is in poor audio quality and is a rap music video.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p47_r0.wav",
+     "prompt_index": 47,
+     "replicate": 0
+    },
+    {
+     "caption": "A male rapper sings this cool melody with a backup singer in vocal harmony. The song is medium tempo with a groovy bass, keyboard playing harmony, stringed Asian instrument and a steady drumming rhythm. The song is story telling and passionate. The song is in poor audio quality and is a rap music video.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p47_r1.wav",
+     "prompt_index": 47,
+     "replicate": 1
+    },
+    {
+     "caption": "A male rapper sings this cool melody with a backup singer in vocal harmony. The song is medium tempo with a groovy bass, keyboard playing harmony, stringed Asian instrument and a steady drumming rhythm. The song is story telling and passionate. The song is in poor audio quality and is a rap music video.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p47_r2.wav",
+     "prompt_index": 47,
+     "replicate": 2
+    },
+    {
+     "caption": "This is an R&B/hip-hop music piece. There is a female vocalist singing melodically. The melody is being played by the keyboard which has a crisp sound. There is a strong bass sound in the background. The rhythm is provided by a loud acoustic drum beat. The atmosphere is hip and urban. This piece could be used in the soundtrack of a drama movie that takes place in the big city.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p48_r0.wav",
+     "prompt_index": 48,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an R&B/hip-hop music piece. There is a female vocalist singing melodically. The melody is being played by the keyboard which has a crisp sound. There is a strong bass sound in the background. The rhythm is provided by a loud acoustic drum beat. The atmosphere is hip and urban. This piece could be used in the soundtrack of a drama movie that takes place in the big city.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p48_r1.wav",
+     "prompt_index": 48,
+     "replicate": 1
+    },
+    {
+     "caption": "This is an R&B/hip-hop music piece. There is a female vocalist singing melodically. The melody is being played by the keyboard which has a crisp sound. There is a strong bass sound in the background. The rhythm is provided by a loud acoustic drum beat. The atmosphere is hip and urban. This piece could be used in the soundtrack of a drama movie that takes place in the big city.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p48_r2.wav",
+     "prompt_index": 48,
+     "replicate": 2
+    },
+    {
+     "caption": "This song contains digital drums playing a hiphop kinda feel along with a bassline. The most energy comes from the male voice singing with autotune and a lot of backing voices cheering and singing along: Then a male voice starts rapping. The backing voices are spread across the both sides of the speakers. This song may be playing outside chilling with your friends.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p49_r0.wav",
+     "prompt_index": 49,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains digital drums playing a hiphop kinda feel along with a bassline. The most energy comes from the male voice singing with autotune and a lot of backing voices cheering and singing along: Then a male voice starts rapping. The backing voices are spread across the both sides of the speakers. This song may be playing outside chilling with your friends.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p49_r1.wav",
+     "prompt_index": 49,
+     "replicate": 1
+    },
+    {
+     "caption": "This song contains digital drums playing a hiphop kinda feel along with a bassline. The most energy comes from the male voice singing with autotune and a lot of backing voices cheering and singing along: Then a male voice starts rapping. The backing voices are spread across the both sides of the speakers. This song may be playing outside chilling with your friends.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p49_r2.wav",
+     "prompt_index": 49,
+     "replicate": 2
+    },
+    {
+     "caption": "This beat contains a bassline that stands out also serving as melody. A rather complex digital drum is played along with male and female short vocal samples. A little tabla samples spices up the rhythm section along with a synthesizer hit. This instrumental is full of rhythmic elements. This song may be playing at home practicing rapping.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p50_r0.wav",
+     "prompt_index": 50,
+     "replicate": 0
+    },
+    {
+     "caption": "This beat contains a bassline that stands out also serving as melody. A rather complex digital drum is played along with male and female short vocal samples. A little tabla samples spices up the rhythm section along with a synthesizer hit. This instrumental is full of rhythmic elements. This song may be playing at home practicing rapping.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p50_r1.wav",
+     "prompt_index": 50,
+     "replicate": 1
+    },
+    {
+     "caption": "This beat contains a bassline that stands out also serving as melody. A rather complex digital drum is played along with male and female short vocal samples. A little tabla samples spices up the rhythm section along with a synthesizer hit. This instrumental is full of rhythmic elements. This song may be playing at home practicing rapping.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p50_r2.wav",
+     "prompt_index": 50,
+     "replicate": 2
+    },
+    {
+     "caption": "This audio clip features programmed percussion playing a trap beat. Hi-hats are played at a very fast tempo. The kick drum plays continuously in eighth notes. The sound of racing cars is the main point of focus in this clip. There are no voices. There are no other instruments and no melody.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p51_r0.wav",
+     "prompt_index": 51,
+     "replicate": 0
+    },
+    {
+     "caption": "This audio clip features programmed percussion playing a trap beat. Hi-hats are played at a very fast tempo. The kick drum plays continuously in eighth notes. The sound of racing cars is the main point of focus in this clip. There are no voices. There are no other instruments and no melody.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p51_r1.wav",
+     "prompt_index": 51,
+     "replicate": 1
+    },
+    {
+     "caption": "This audio clip features programmed percussion playing a trap beat. Hi-hats are played at a very fast tempo. The kick drum plays continuously in eighth notes. The sound of racing cars is the main point of focus in this clip. There are no voices. There are no other instruments and no melody.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p51_r2.wav",
+     "prompt_index": 51,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a wide reverberant flat male vocal rapping over synth lead melody, sire sound effects, punchy kick, boomy 808 bass, claps and shimmering hi hats. It sounds exciting, energetic and addictive - like something you would hear in clubs.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p52_r0.wav",
+     "prompt_index": 52,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a wide reverberant flat male vocal rapping over synth lead melody, sire sound effects, punchy kick, boomy 808 bass, claps and shimmering hi hats. It sounds exciting, energetic and addictive - like something you would hear in clubs.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p52_r1.wav",
+     "prompt_index": 52,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a wide reverberant flat male vocal rapping over synth lead melody, sire sound effects, punchy kick, boomy 808 bass, claps and shimmering hi hats. It sounds exciting, energetic and addictive - like something you would hear in clubs.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p52_r2.wav",
+     "prompt_index": 52,
+     "replicate": 2
+    },
+    {
+     "caption": "The song features a steelpan that creates the main melody. The sounds are bright and have a positive atmosphere. The track fits the afrobeat genre. In the background there are drums that play a mix between hip-hop and afrobeat patterns. A percussion synth creates a counter melody that contrasts the whole instrumental. This is a song you would play at a beach party in the caribbean at night.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p53_r0.wav",
+     "prompt_index": 53,
+     "replicate": 0
+    },
+    {
+     "caption": "The song features a steelpan that creates the main melody. The sounds are bright and have a positive atmosphere. The track fits the afrobeat genre. In the background there are drums that play a mix between hip-hop and afrobeat patterns. A percussion synth creates a counter melody that contrasts the whole instrumental. This is a song you would play at a beach party in the caribbean at night.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p53_r1.wav",
+     "prompt_index": 53,
+     "replicate": 1
+    },
+    {
+     "caption": "The song features a steelpan that creates the main melody. The sounds are bright and have a positive atmosphere. The track fits the afrobeat genre. In the background there are drums that play a mix between hip-hop and afrobeat patterns. A percussion synth creates a counter melody that contrasts the whole instrumental. This is a song you would play at a beach party in the caribbean at night.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p53_r2.wav",
+     "prompt_index": 53,
+     "replicate": 2
+    },
+    {
+     "caption": "This slow pop song features a male voice singing the main melody. Another male voice sings backing voices in harmony with the main melody. A synth plays the same melody as the main voice using staccato notes. This is accompanied by percussion playing a trap beat. The bass plays the root notes of the chords and flourishes during chord changes. The bass notes are played without pausing in between notes. Instead, the notes are slid into each other. The mood of this song is romantic. This song can be played in a heartbreak scene in a romantic movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p54_r0.wav",
+     "prompt_index": 54,
+     "replicate": 0
+    },
+    {
+     "caption": "This slow pop song features a male voice singing the main melody. Another male voice sings backing voices in harmony with the main melody. A synth plays the same melody as the main voice using staccato notes. This is accompanied by percussion playing a trap beat. The bass plays the root notes of the chords and flourishes during chord changes. The bass notes are played without pausing in between notes. Instead, the notes are slid into each other. The mood of this song is romantic. This song can be played in a heartbreak scene in a romantic movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p54_r1.wav",
+     "prompt_index": 54,
+     "replicate": 1
+    },
+    {
+     "caption": "This slow pop song features a male voice singing the main melody. Another male voice sings backing voices in harmony with the main melody. A synth plays the same melody as the main voice using staccato notes. This is accompanied by percussion playing a trap beat. The bass plays the root notes of the chords and flourishes during chord changes. The bass notes are played without pausing in between notes. Instead, the notes are slid into each other. The mood of this song is romantic. This song can be played in a heartbreak scene in a romantic movie.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p54_r2.wav",
+     "prompt_index": 54,
+     "replicate": 2
+    },
+    {
+     "caption": "This audio contains digital drums playing along to a male voice singing in a higher key while a synth bass sound and a lead sound are supporting the epic atmosphere. Then another male voice starts rapping with a lot of confidence and a little aggression in his voice. A male voice is providing backing vocals panned to both sides of the speakers. This song may be playing as a motivational mood enhancer.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p55_r0.wav",
+     "prompt_index": 55,
+     "replicate": 0
+    },
+    {
+     "caption": "This audio contains digital drums playing along to a male voice singing in a higher key while a synth bass sound and a lead sound are supporting the epic atmosphere. Then another male voice starts rapping with a lot of confidence and a little aggression in his voice. A male voice is providing backing vocals panned to both sides of the speakers. This song may be playing as a motivational mood enhancer.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p55_r1.wav",
+     "prompt_index": 55,
+     "replicate": 1
+    },
+    {
+     "caption": "This audio contains digital drums playing along to a male voice singing in a higher key while a synth bass sound and a lead sound are supporting the epic atmosphere. Then another male voice starts rapping with a lot of confidence and a little aggression in his voice. A male voice is providing backing vocals panned to both sides of the speakers. This song may be playing as a motivational mood enhancer.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p55_r2.wav",
+     "prompt_index": 55,
+     "replicate": 2
+    },
+    {
+     "caption": "This is the intro part of a hip-hop beat. There is a rising pattern coming from a synth bass that has its low-pass filter getting dragged to higher frequencies. There is a hype feel to it. This part of the beat can be sampled and looped to be used in the soundtrack of a video game when the main character is simply walking around or exploring the area.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p56_r0.wav",
+     "prompt_index": 56,
+     "replicate": 0
+    },
+    {
+     "caption": "This is the intro part of a hip-hop beat. There is a rising pattern coming from a synth bass that has its low-pass filter getting dragged to higher frequencies. There is a hype feel to it. This part of the beat can be sampled and looped to be used in the soundtrack of a video game when the main character is simply walking around or exploring the area.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p56_r1.wav",
+     "prompt_index": 56,
+     "replicate": 1
+    },
+    {
+     "caption": "This is the intro part of a hip-hop beat. There is a rising pattern coming from a synth bass that has its low-pass filter getting dragged to higher frequencies. There is a hype feel to it. This part of the beat can be sampled and looped to be used in the soundtrack of a video game when the main character is simply walking around or exploring the area.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p56_r2.wav",
+     "prompt_index": 56,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a fruity male vocal, alongside processed background male vocal, with autotune and echoing effect on, rapping over repetitive synth melody, groovy synth bass, punchy kick and punchy snare hits. The song is uptempo and it sounds energetic.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p57_r0.wav",
+     "prompt_index": 57,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a fruity male vocal, alongside processed background male vocal, with autotune and echoing effect on, rapping over repetitive synth melody, groovy synth bass, punchy kick and punchy snare hits. The song is uptempo and it sounds energetic.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p57_r1.wav",
+     "prompt_index": 57,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a fruity male vocal, alongside processed background male vocal, with autotune and echoing effect on, rapping over repetitive synth melody, groovy synth bass, punchy kick and punchy snare hits. The song is uptempo and it sounds energetic.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p57_r2.wav",
+     "prompt_index": 57,
+     "replicate": 2
+    },
+    {
+     "caption": "The song is an advertisement jingle. A male singer sings rapping vocals, with a strong drumming rhythm, piano accompaniment, groovy bass line and a distorted guitar playing an aggressive lead. The song is high on adrenaline and energetic. The song is a soundtrack for an ad and is of poor audio quality.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p58_r0.wav",
+     "prompt_index": 58,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is an advertisement jingle. A male singer sings rapping vocals, with a strong drumming rhythm, piano accompaniment, groovy bass line and a distorted guitar playing an aggressive lead. The song is high on adrenaline and energetic. The song is a soundtrack for an ad and is of poor audio quality.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p58_r1.wav",
+     "prompt_index": 58,
+     "replicate": 1
+    },
+    {
+     "caption": "The song is an advertisement jingle. A male singer sings rapping vocals, with a strong drumming rhythm, piano accompaniment, groovy bass line and a distorted guitar playing an aggressive lead. The song is high on adrenaline and energetic. The song is a soundtrack for an ad and is of poor audio quality.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p58_r2.wav",
+     "prompt_index": 58,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a DJ scratching the vinyl of a hip hop song that consists of punchy kick and snare, repetitive wooden percussive elements, shimmering hi hats and open hats and soft crash cymbals. It sounds manic, energetic and kind of muffled, since it was probably recorded with a poor quality microphone.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p59_r0.wav",
+     "prompt_index": 59,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a DJ scratching the vinyl of a hip hop song that consists of punchy kick and snare, repetitive wooden percussive elements, shimmering hi hats and open hats and soft crash cymbals. It sounds manic, energetic and kind of muffled, since it was probably recorded with a poor quality microphone.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p59_r1.wav",
+     "prompt_index": 59,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a DJ scratching the vinyl of a hip hop song that consists of punchy kick and snare, repetitive wooden percussive elements, shimmering hi hats and open hats and soft crash cymbals. It sounds manic, energetic and kind of muffled, since it was probably recorded with a poor quality microphone.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p59_r2.wav",
+     "prompt_index": 59,
+     "replicate": 2
+    },
+    {
+     "caption": "The female voice sings in the mid range. The drums is playing a fast rock/hiphop groove along with an acoustic bass breaking along with it into another part of the song. One of the e-guitars is playing some chords running through a strong tremolo effect. While the other guitar sounds distorted and takes the lead. One is panned to the left, the other to the right side of the speakers. This song may be playing at a birthday party.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p60_r0.wav",
+     "prompt_index": 60,
+     "replicate": 0
+    },
+    {
+     "caption": "The female voice sings in the mid range. The drums is playing a fast rock/hiphop groove along with an acoustic bass breaking along with it into another part of the song. One of the e-guitars is playing some chords running through a strong tremolo effect. While the other guitar sounds distorted and takes the lead. One is panned to the left, the other to the right side of the speakers. This song may be playing at a birthday party.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p60_r1.wav",
+     "prompt_index": 60,
+     "replicate": 1
+    },
+    {
+     "caption": "The female voice sings in the mid range. The drums is playing a fast rock/hiphop groove along with an acoustic bass breaking along with it into another part of the song. One of the e-guitars is playing some chords running through a strong tremolo effect. While the other guitar sounds distorted and takes the lead. One is panned to the left, the other to the right side of the speakers. This song may be playing at a birthday party.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p60_r2.wav",
+     "prompt_index": 60,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a hip-hop music piece. There is a duo of one male and one female vocal singing in a way that resembles rapping. The beat has an electric guitar and a bass guitar playing a groovy tune. The rhythmic background consists of an electronic drum beat. The atmosphere is urban. This piece could be playing in the soundtrack of a crime movie where the characters are doubting their actions.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p61_r0.wav",
+     "prompt_index": 61,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a hip-hop music piece. There is a duo of one male and one female vocal singing in a way that resembles rapping. The beat has an electric guitar and a bass guitar playing a groovy tune. The rhythmic background consists of an electronic drum beat. The atmosphere is urban. This piece could be playing in the soundtrack of a crime movie where the characters are doubting their actions.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p61_r1.wav",
+     "prompt_index": 61,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a hip-hop music piece. There is a duo of one male and one female vocal singing in a way that resembles rapping. The beat has an electric guitar and a bass guitar playing a groovy tune. The rhythmic background consists of an electronic drum beat. The atmosphere is urban. This piece could be playing in the soundtrack of a crime movie where the characters are doubting their actions.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p61_r2.wav",
+     "prompt_index": 61,
+     "replicate": 2
+    },
+    {
+     "caption": "This is a rap rock song that fuses elements from each genre. The rapper has a charismatic and fiery approach, and after his rap verse we hear a blues-rock electric guitar solo. There's a sustained warm synth with a flanger that supports the whole melodic aspect of the track. The mood of this song feels motivating.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p62_r0.wav",
+     "prompt_index": 62,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a rap rock song that fuses elements from each genre. The rapper has a charismatic and fiery approach, and after his rap verse we hear a blues-rock electric guitar solo. There's a sustained warm synth with a flanger that supports the whole melodic aspect of the track. The mood of this song feels motivating.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p62_r1.wav",
+     "prompt_index": 62,
+     "replicate": 1
+    },
+    {
+     "caption": "This is a rap rock song that fuses elements from each genre. The rapper has a charismatic and fiery approach, and after his rap verse we hear a blues-rock electric guitar solo. There's a sustained warm synth with a flanger that supports the whole melodic aspect of the track. The mood of this song feels motivating.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p62_r2.wav",
+     "prompt_index": 62,
+     "replicate": 2
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a flat male vocal, alongside some background male vocals, rapping over punchy kick and snare hits, shimmering hi hats, funky electric guitar, brass melody, groovy synth keys melody and groovy bass. It sounds energetic, groovy and exciting.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p63_r0.wav",
+     "prompt_index": 63,
+     "replicate": 0
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a flat male vocal, alongside some background male vocals, rapping over punchy kick and snare hits, shimmering hi hats, funky electric guitar, brass melody, groovy synth keys melody and groovy bass. It sounds energetic, groovy and exciting.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p63_r1.wav",
+     "prompt_index": 63,
+     "replicate": 1
+    },
+    {
+     "caption": "The low quality recording features a hip hop song that consists of a flat male vocal, alongside some background male vocals, rapping over punchy kick and snare hits, shimmering hi hats, funky electric guitar, brass melody, groovy synth keys melody and groovy bass. It sounds energetic, groovy and exciting.",
+     "wav": "/teamspace/jobs/gate0-gen-1/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/gen_gate0/dense_noadapter_p63_r2.wav",
+     "prompt_index": 63,
+     "replicate": 2
+    }
+   ],
+   "reps": 3
+  },
+  {
+   "name": "kim193_real__hiphop",
+   "items": [
+    {
+     "caption": "A male singer sings this cool hip hop love song with backup singers in vocal harmony. The tempo is medium with keyboard accompaniment, piano accompaniment, steady drumming rhythm, clapping percussion and other sonic effects. The song is emotional and romantic with a cool dance  groove, The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_000.wav",
+     "prompt_index": 0,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop love song with backup singers in vocal harmony. The tempo is medium with keyboard accompaniment, piano accompaniment, steady drumming rhythm, clapping percussion and other sonic effects. The song is emotional and romantic with a cool dance  groove, The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_001.wav",
+     "prompt_index": 1,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop love song with backup singers in vocal harmony. The tempo is medium with keyboard accompaniment, piano accompaniment, steady drumming rhythm, clapping percussion and other sonic effects. The song is emotional and romantic with a cool dance  groove, The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_002.wav",
+     "prompt_index": 2,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop love song with backup singers in vocal harmony. The tempo is medium with keyboard accompaniment, piano accompaniment, steady drumming rhythm, clapping percussion and other sonic effects. The song is emotional and romantic with a cool dance  groove, The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_003.wav",
+     "prompt_index": 3,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop love song with backup singers in vocal harmony. The tempo is medium with keyboard accompaniment, piano accompaniment, steady drumming rhythm, clapping percussion and other sonic effects. The song is emotional and romantic with a cool dance  groove, The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_004.wav",
+     "prompt_index": 4,
+     "replicate": 0
+    },
+    {
+     "caption": "hip hop music featuring a young male rapper over a minimalist beat with only percussion such as cowbell, kick drum, shaker, and triangle. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_005.wav",
+     "prompt_index": 5,
+     "replicate": 0
+    },
+    {
+     "caption": "hip hop music featuring a young male rapper over a minimalist beat with only percussion such as cowbell, kick drum, shaker, and triangle. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_006.wav",
+     "prompt_index": 6,
+     "replicate": 0
+    },
+    {
+     "caption": "hip hop music featuring a young male rapper over a minimalist beat with only percussion such as cowbell, kick drum, shaker, and triangle. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_007.wav",
+     "prompt_index": 7,
+     "replicate": 0
+    },
+    {
+     "caption": "hip hop music featuring a young male rapper over a minimalist beat with only percussion such as cowbell, kick drum, shaker, and triangle. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_008.wav",
+     "prompt_index": 8,
+     "replicate": 0
+    },
+    {
+     "caption": "hip hop music featuring a young male rapper over a minimalist beat with only percussion such as cowbell, kick drum, shaker, and triangle. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_009.wav",
+     "prompt_index": 9,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a live recording of a DJ doing deck scratching on a hip hop song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_010.wav",
+     "prompt_index": 10,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a live recording of a DJ doing deck scratching on a hip hop song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_011.wav",
+     "prompt_index": 11,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a live recording of a DJ doing deck scratching on a hip hop song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_012.wav",
+     "prompt_index": 12,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a live recording of a DJ doing deck scratching on a hip hop song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_013.wav",
+     "prompt_index": 13,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a live recording of a DJ doing deck scratching on a hip hop song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_014.wav",
+     "prompt_index": 14,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over repetitive, echoing piano melody, claps and punchy kick hits. At the very beginning of the loop, there are stuttering hi hats, sustained synth bass and filtered, pitched up female chant playing. It sounds groovy and addictive - thanks to the way rappers are rapping. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_015.wav",
+     "prompt_index": 15,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over repetitive, echoing piano melody, claps and punchy kick hits. At the very beginning of the loop, there are stuttering hi hats, sustained synth bass and filtered, pitched up female chant playing. It sounds groovy and addictive - thanks to the way rappers are rapping. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_016.wav",
+     "prompt_index": 16,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over repetitive, echoing piano melody, claps and punchy kick hits. At the very beginning of the loop, there are stuttering hi hats, sustained synth bass and filtered, pitched up female chant playing. It sounds groovy and addictive - thanks to the way rappers are rapping. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_017.wav",
+     "prompt_index": 17,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over repetitive, echoing piano melody, claps and punchy kick hits. At the very beginning of the loop, there are stuttering hi hats, sustained synth bass and filtered, pitched up female chant playing. It sounds groovy and addictive - thanks to the way rappers are rapping. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_018.wav",
+     "prompt_index": 18,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over repetitive, echoing piano melody, claps and punchy kick hits. At the very beginning of the loop, there are stuttering hi hats, sustained synth bass and filtered, pitched up female chant playing. It sounds groovy and addictive - thanks to the way rappers are rapping. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_019.wav",
+     "prompt_index": 19,
+     "replicate": 0
+    },
+    {
+     "caption": "Mostly ambient sounds of a rotary phone ringing and someone picking up the phone. In the background there is an ethereal sounding high, gliding synth melody and muffled autotuned vocals. Sounds like an intro to a hip hop song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_020.wav",
+     "prompt_index": 20,
+     "replicate": 0
+    },
+    {
+     "caption": "Mostly ambient sounds of a rotary phone ringing and someone picking up the phone. In the background there is an ethereal sounding high, gliding synth melody and muffled autotuned vocals. Sounds like an intro to a hip hop song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_021.wav",
+     "prompt_index": 21,
+     "replicate": 0
+    },
+    {
+     "caption": "A male artist talks and makes drilling noises. The song is a modern hip hop song with male rap vocals, hip hop drumming rhythm, heavy bass drops and keyboard harmony. The track has ambient room noises and the music track is very faint. The audio quality is very average. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_022.wav",
+     "prompt_index": 22,
+     "replicate": 0
+    },
+    {
+     "caption": "A male artist talks and makes drilling noises. The song is a modern hip hop song with male rap vocals, hip hop drumming rhythm, heavy bass drops and keyboard harmony. The track has ambient room noises and the music track is very faint. The audio quality is very average. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_023.wav",
+     "prompt_index": 23,
+     "replicate": 0
+    },
+    {
+     "caption": "A male artist talks and makes drilling noises. The song is a modern hip hop song with male rap vocals, hip hop drumming rhythm, heavy bass drops and keyboard harmony. The track has ambient room noises and the music track is very faint. The audio quality is very average. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_024.wav",
+     "prompt_index": 24,
+     "replicate": 0
+    },
+    {
+     "caption": "A male artist talks and makes drilling noises. The song is a modern hip hop song with male rap vocals, hip hop drumming rhythm, heavy bass drops and keyboard harmony. The track has ambient room noises and the music track is very faint. The audio quality is very average. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_025.wav",
+     "prompt_index": 25,
+     "replicate": 0
+    },
+    {
+     "caption": "A male artist talks and makes drilling noises. The song is a modern hip hop song with male rap vocals, hip hop drumming rhythm, heavy bass drops and keyboard harmony. The track has ambient room noises and the music track is very faint. The audio quality is very average. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_026.wav",
+     "prompt_index": 26,
+     "replicate": 0
+    },
+    {
+     "caption": "A four chord modern hip hop/ R&B production featuring synthesizer pads, electronic drums, a female vocalist in a minor key. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_027.wav",
+     "prompt_index": 27,
+     "replicate": 0
+    },
+    {
+     "caption": "A four chord modern hip hop/ R&B production featuring synthesizer pads, electronic drums, a female vocalist in a minor key. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_028.wav",
+     "prompt_index": 28,
+     "replicate": 0
+    },
+    {
+     "caption": "A four chord modern hip hop/ R&B production featuring synthesizer pads, electronic drums, a female vocalist in a minor key. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_029.wav",
+     "prompt_index": 29,
+     "replicate": 0
+    },
+    {
+     "caption": "A four chord modern hip hop/ R&B production featuring synthesizer pads, electronic drums, a female vocalist in a minor key. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_030.wav",
+     "prompt_index": 30,
+     "replicate": 0
+    },
+    {
+     "caption": "A four chord modern hip hop/ R&B production featuring synthesizer pads, electronic drums, a female vocalist in a minor key. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_031.wav",
+     "prompt_index": 31,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is an instrumental piece. The song is medium tempo with a steady rhythm, groovy bass line, retro keyboard tones. The song is dance-like and entertaining. The song is a hip hop tune and an amateur production. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_032.wav",
+     "prompt_index": 32,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is an instrumental piece. The song is medium tempo with a steady rhythm, groovy bass line, retro keyboard tones. The song is dance-like and entertaining. The song is a hip hop tune and an amateur production. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_033.wav",
+     "prompt_index": 33,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop melody with backup singers in vocal harmony. The song is medium tempo with a groovy drum rhythm, steady bass line and a grunge keyboard harmony. The song is exciting and energetic. The song has average audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_034.wav",
+     "prompt_index": 34,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop melody with backup singers in vocal harmony. The song is medium tempo with a groovy drum rhythm, steady bass line and a grunge keyboard harmony. The song is exciting and energetic. The song has average audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_035.wav",
+     "prompt_index": 35,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop melody with backup singers in vocal harmony. The song is medium tempo with a groovy drum rhythm, steady bass line and a grunge keyboard harmony. The song is exciting and energetic. The song has average audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_036.wav",
+     "prompt_index": 36,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop melody with backup singers in vocal harmony. The song is medium tempo with a groovy drum rhythm, steady bass line and a grunge keyboard harmony. The song is exciting and energetic. The song has average audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_037.wav",
+     "prompt_index": 37,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop melody with backup singers in vocal harmony. The song is medium tempo with a groovy drum rhythm, steady bass line and a grunge keyboard harmony. The song is exciting and energetic. The song has average audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_038.wav",
+     "prompt_index": 38,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip has a relaxing, chill, mellow vibe. It is a live recording outdoors, and features various sounds of skateboarders doing tricks. The song itself is a hip hop song that's relaxing and chill. There's an electric guitar riff, and a high pitched soulful vocal refrain. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_039.wav",
+     "prompt_index": 39,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip has a relaxing, chill, mellow vibe. It is a live recording outdoors, and features various sounds of skateboarders doing tricks. The song itself is a hip hop song that's relaxing and chill. There's an electric guitar riff, and a high pitched soulful vocal refrain. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_040.wav",
+     "prompt_index": 40,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip has a relaxing, chill, mellow vibe. It is a live recording outdoors, and features various sounds of skateboarders doing tricks. The song itself is a hip hop song that's relaxing and chill. There's an electric guitar riff, and a high pitched soulful vocal refrain. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_041.wav",
+     "prompt_index": 41,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip has a relaxing, chill, mellow vibe. It is a live recording outdoors, and features various sounds of skateboarders doing tricks. The song itself is a hip hop song that's relaxing and chill. There's an electric guitar riff, and a high pitched soulful vocal refrain. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_042.wav",
+     "prompt_index": 42,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip has a relaxing, chill, mellow vibe. It is a live recording outdoors, and features various sounds of skateboarders doing tricks. The song itself is a hip hop song that's relaxing and chill. There's an electric guitar riff, and a high pitched soulful vocal refrain. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_043.wav",
+     "prompt_index": 43,
+     "replicate": 0
+    },
+    {
+     "caption": "Live, amateur recording of record scratching over an instrumental old-school hip hop beat. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_044.wav",
+     "prompt_index": 44,
+     "replicate": 0
+    },
+    {
+     "caption": "Live, amateur recording of record scratching over an instrumental old-school hip hop beat. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_045.wav",
+     "prompt_index": 45,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop song with backup singers in vocal harmony. The song is medium tempo with slick drumming rhythm, groovy bass line, and keyboard harmony. The song is story telling and emotional in nature. The song has poor audio quality with ambient noises like squeaking wheel tones. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_046.wav",
+     "prompt_index": 46,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop song with backup singers in vocal harmony. The song is medium tempo with slick drumming rhythm, groovy bass line, and keyboard harmony. The song is story telling and emotional in nature. The song has poor audio quality with ambient noises like squeaking wheel tones. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_047.wav",
+     "prompt_index": 47,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop song with backup singers in vocal harmony. The song is medium tempo with slick drumming rhythm, groovy bass line, and keyboard harmony. The song is story telling and emotional in nature. The song has poor audio quality with ambient noises like squeaking wheel tones. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_048.wav",
+     "prompt_index": 48,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop song with backup singers in vocal harmony. The song is medium tempo with slick drumming rhythm, groovy bass line, and keyboard harmony. The song is story telling and emotional in nature. The song has poor audio quality with ambient noises like squeaking wheel tones. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_049.wav",
+     "prompt_index": 49,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop song with backup singers in vocal harmony. The song is medium tempo with slick drumming rhythm, groovy bass line, and keyboard harmony. The song is story telling and emotional in nature. The song has poor audio quality with ambient noises like squeaking wheel tones. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_050.wav",
+     "prompt_index": 50,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a passionate female vocal singing and flat male vocal rapping over piano chords, punchy kick and snare hits, repetitive synth hits and sustained strings melody. At the end of the first section there is an echoing effect on vocals. It sounds energetic and addictive, even though the audio cuts out in the middle of the chorus, straight to the verse. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_051.wav",
+     "prompt_index": 51,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a passionate female vocal singing and flat male vocal rapping over piano chords, punchy kick and snare hits, repetitive synth hits and sustained strings melody. At the end of the first section there is an echoing effect on vocals. It sounds energetic and addictive, even though the audio cuts out in the middle of the chorus, straight to the verse. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_052.wav",
+     "prompt_index": 52,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a passionate female vocal singing and flat male vocal rapping over piano chords, punchy kick and snare hits, repetitive synth hits and sustained strings melody. At the end of the first section there is an echoing effect on vocals. It sounds energetic and addictive, even though the audio cuts out in the middle of the chorus, straight to the verse. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_053.wav",
+     "prompt_index": 53,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a passionate female vocal singing and flat male vocal rapping over piano chords, punchy kick and snare hits, repetitive synth hits and sustained strings melody. At the end of the first section there is an echoing effect on vocals. It sounds energetic and addictive, even though the audio cuts out in the middle of the chorus, straight to the verse. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_054.wav",
+     "prompt_index": 54,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a passionate female vocal singing and flat male vocal rapping over piano chords, punchy kick and snare hits, repetitive synth hits and sustained strings melody. At the end of the first section there is an echoing effect on vocals. It sounds energetic and addictive, even though the audio cuts out in the middle of the chorus, straight to the verse. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_055.wav",
+     "prompt_index": 55,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings a lively hip hop. The tempo is fast with energetic drumming, groovy bass lines and keyboard accompaniment with female backup vocals. The song is incoherent and muffled with a loud scratching like sound dominating the audio. The audio is chaotic, confusing, incoherent and unpleasant to the ears. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_056.wav",
+     "prompt_index": 56,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings a lively hip hop. The tempo is fast with energetic drumming, groovy bass lines and keyboard accompaniment with female backup vocals. The song is incoherent and muffled with a loud scratching like sound dominating the audio. The audio is chaotic, confusing, incoherent and unpleasant to the ears. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_057.wav",
+     "prompt_index": 57,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings a lively hip hop. The tempo is fast with energetic drumming, groovy bass lines and keyboard accompaniment with female backup vocals. The song is incoherent and muffled with a loud scratching like sound dominating the audio. The audio is chaotic, confusing, incoherent and unpleasant to the ears. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_058.wav",
+     "prompt_index": 58,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings a lively hip hop. The tempo is fast with energetic drumming, groovy bass lines and keyboard accompaniment with female backup vocals. The song is incoherent and muffled with a loud scratching like sound dominating the audio. The audio is chaotic, confusing, incoherent and unpleasant to the ears. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_059.wav",
+     "prompt_index": 59,
+     "replicate": 0
+    },
+    {
+     "caption": "A male vocalist sings a lively hip hop. The tempo is fast with energetic drumming, groovy bass lines and keyboard accompaniment with female backup vocals. The song is incoherent and muffled with a loud scratching like sound dominating the audio. The audio is chaotic, confusing, incoherent and unpleasant to the ears. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_060.wav",
+     "prompt_index": 60,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a hip hop song which features a young and energetic rapper who raps his lines with passion. The instrumental is minimal, and features a high pitched percussive type of synth which has a transient element. Then we hear a deep 808 sub bass. There's a snare once a bar throughout the clip. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_061.wav",
+     "prompt_index": 61,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a hip hop song which features a young and energetic rapper who raps his lines with passion. The instrumental is minimal, and features a high pitched percussive type of synth which has a transient element. Then we hear a deep 808 sub bass. There's a snare once a bar throughout the clip. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_062.wav",
+     "prompt_index": 62,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a hip hop song which features a young and energetic rapper who raps his lines with passion. The instrumental is minimal, and features a high pitched percussive type of synth which has a transient element. Then we hear a deep 808 sub bass. There's a snare once a bar throughout the clip. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_063.wav",
+     "prompt_index": 63,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a hip hop song which features a young and energetic rapper who raps his lines with passion. The instrumental is minimal, and features a high pitched percussive type of synth which has a transient element. Then we hear a deep 808 sub bass. There's a snare once a bar throughout the clip. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_064.wav",
+     "prompt_index": 64,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a hip hop song which features a young and energetic rapper who raps his lines with passion. The instrumental is minimal, and features a high pitched percussive type of synth which has a transient element. Then we hear a deep 808 sub bass. There's a snare once a bar throughout the clip. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_065.wav",
+     "prompt_index": 65,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is an upbeat pop song with a slight hip hop influence. It's a live performance and features a breathy, seductive female vocalist. The backup singers almost chant or laugh in a staccato way that creates a vocal riff. There are string instruments in the background. This is a live performance. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_066.wav",
+     "prompt_index": 66,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is an upbeat pop song with a slight hip hop influence. It's a live performance and features a breathy, seductive female vocalist. The backup singers almost chant or laugh in a staccato way that creates a vocal riff. There are string instruments in the background. This is a live performance. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_067.wav",
+     "prompt_index": 67,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is an upbeat pop song with a slight hip hop influence. It's a live performance and features a breathy, seductive female vocalist. The backup singers almost chant or laugh in a staccato way that creates a vocal riff. There are string instruments in the background. This is a live performance. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_068.wav",
+     "prompt_index": 68,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is an upbeat pop song with a slight hip hop influence. It's a live performance and features a breathy, seductive female vocalist. The backup singers almost chant or laugh in a staccato way that creates a vocal riff. There are string instruments in the background. This is a live performance. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_069.wav",
+     "prompt_index": 69,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is an upbeat pop song with a slight hip hop influence. It's a live performance and features a breathy, seductive female vocalist. The backup singers almost chant or laugh in a staccato way that creates a vocal riff. There are string instruments in the background. This is a live performance. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_070.wav",
+     "prompt_index": 70,
+     "replicate": 0
+    },
+    {
+     "caption": "Serious music in the gangster rap genre that features a strong male rapper with doubled vocals over a 90's hip hop beat. Deep bass drives the beat along with hand percussion, clap, electric piano, synth flute, and tambourine. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_071.wav",
+     "prompt_index": 71,
+     "replicate": 0
+    },
+    {
+     "caption": "Serious music in the gangster rap genre that features a strong male rapper with doubled vocals over a 90's hip hop beat. Deep bass drives the beat along with hand percussion, clap, electric piano, synth flute, and tambourine. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_072.wav",
+     "prompt_index": 72,
+     "replicate": 0
+    },
+    {
+     "caption": "Serious music in the gangster rap genre that features a strong male rapper with doubled vocals over a 90's hip hop beat. Deep bass drives the beat along with hand percussion, clap, electric piano, synth flute, and tambourine. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_073.wav",
+     "prompt_index": 73,
+     "replicate": 0
+    },
+    {
+     "caption": "Serious music in the gangster rap genre that features a strong male rapper with doubled vocals over a 90's hip hop beat. Deep bass drives the beat along with hand percussion, clap, electric piano, synth flute, and tambourine. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_074.wav",
+     "prompt_index": 74,
+     "replicate": 0
+    },
+    {
+     "caption": "Serious music in the gangster rap genre that features a strong male rapper with doubled vocals over a 90's hip hop beat. Deep bass drives the beat along with hand percussion, clap, electric piano, synth flute, and tambourine. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_075.wav",
+     "prompt_index": 75,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching over a hip hop backing-track containing digital drums, a subby bassline and some pad sounds samples playing a melody. A male voice sample is shouting something. This song may be playing at home practicing scratching. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_076.wav",
+     "prompt_index": 76,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching over a hip hop backing-track containing digital drums, a subby bassline and some pad sounds samples playing a melody. A male voice sample is shouting something. This song may be playing at home practicing scratching. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_077.wav",
+     "prompt_index": 77,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching over a hip hop backing-track containing digital drums, a subby bassline and some pad sounds samples playing a melody. A male voice sample is shouting something. This song may be playing at home practicing scratching. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_078.wav",
+     "prompt_index": 78,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching over a hip hop backing-track containing digital drums, a subby bassline and some pad sounds samples playing a melody. A male voice sample is shouting something. This song may be playing at home practicing scratching. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_079.wav",
+     "prompt_index": 79,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching over a hip hop backing-track containing digital drums, a subby bassline and some pad sounds samples playing a melody. A male voice sample is shouting something. This song may be playing at home practicing scratching. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_080.wav",
+     "prompt_index": 80,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this passionate melody backed up by singers in vocal harmony. The tempo is slow with a strong bass line, steady percussive rhythm and keyboard accompaniment. The song is emotional and spirited. The song is a modern hip hop hit. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_081.wav",
+     "prompt_index": 81,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this passionate melody backed up by singers in vocal harmony. The tempo is slow with a strong bass line, steady percussive rhythm and keyboard accompaniment. The song is emotional and spirited. The song is a modern hip hop hit. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_082.wav",
+     "prompt_index": 82,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this passionate melody backed up by singers in vocal harmony. The tempo is slow with a strong bass line, steady percussive rhythm and keyboard accompaniment. The song is emotional and spirited. The song is a modern hip hop hit. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_083.wav",
+     "prompt_index": 83,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this passionate melody backed up by singers in vocal harmony. The tempo is slow with a strong bass line, steady percussive rhythm and keyboard accompaniment. The song is emotional and spirited. The song is a modern hip hop hit. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_084.wav",
+     "prompt_index": 84,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this passionate melody backed up by singers in vocal harmony. The tempo is slow with a strong bass line, steady percussive rhythm and keyboard accompaniment. The song is emotional and spirited. The song is a modern hip hop hit. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_085.wav",
+     "prompt_index": 85,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop melody with backup singers in vocal harmony and screaming vocals. The song is medium tempo with a piano accompaniment, percussive bass line, steady drumming rhythm, clapping percussions, and keyboard accompaniment. The song is passionate like a courtship song. The song has bad audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_086.wav",
+     "prompt_index": 86,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop melody with backup singers in vocal harmony and screaming vocals. The song is medium tempo with a piano accompaniment, percussive bass line, steady drumming rhythm, clapping percussions, and keyboard accompaniment. The song is passionate like a courtship song. The song has bad audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_087.wav",
+     "prompt_index": 87,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop melody with backup singers in vocal harmony and screaming vocals. The song is medium tempo with a piano accompaniment, percussive bass line, steady drumming rhythm, clapping percussions, and keyboard accompaniment. The song is passionate like a courtship song. The song has bad audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_088.wav",
+     "prompt_index": 88,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop melody with backup singers in vocal harmony and screaming vocals. The song is medium tempo with a piano accompaniment, percussive bass line, steady drumming rhythm, clapping percussions, and keyboard accompaniment. The song is passionate like a courtship song. The song has bad audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_089.wav",
+     "prompt_index": 89,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this cool hip hop melody with backup singers in vocal harmony and screaming vocals. The song is medium tempo with a piano accompaniment, percussive bass line, steady drumming rhythm, clapping percussions, and keyboard accompaniment. The song is passionate like a courtship song. The song has bad audio quality. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_090.wav",
+     "prompt_index": 90,
+     "replicate": 0
+    },
+    {
+     "caption": "a pop hip hop track in a boy band style with harmonized male vocals, skittering hi-hat pattern, and an 808 style bass. Would appeal to international teens. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_091.wav",
+     "prompt_index": 91,
+     "replicate": 0
+    },
+    {
+     "caption": "a pop hip hop track in a boy band style with harmonized male vocals, skittering hi-hat pattern, and an 808 style bass. Would appeal to international teens. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_092.wav",
+     "prompt_index": 92,
+     "replicate": 0
+    },
+    {
+     "caption": "Here we have an early 2000s hip hop song which features a grungy guitar and a high pitched synth riff. The recording is done live, and thus the poor audio quality. There is a lower bass-synth which has the characteristics of a trumpet and a repeated riff is played on it. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_093.wav",
+     "prompt_index": 93,
+     "replicate": 0
+    },
+    {
+     "caption": "Here we have an early 2000s hip hop song which features a grungy guitar and a high pitched synth riff. The recording is done live, and thus the poor audio quality. There is a lower bass-synth which has the characteristics of a trumpet and a repeated riff is played on it. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_094.wav",
+     "prompt_index": 94,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this cool melody with male backup singer in harmony. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard harmony and other percussion hits. The song is groovy with a story telling nature. The song is a retro hip hop dance hit. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_095.wav",
+     "prompt_index": 95,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this cool melody with male backup singer in harmony. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard harmony and other percussion hits. The song is groovy with a story telling nature. The song is a retro hip hop dance hit. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_096.wav",
+     "prompt_index": 96,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this cool melody with male backup singer in harmony. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard harmony and other percussion hits. The song is groovy with a story telling nature. The song is a retro hip hop dance hit. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_097.wav",
+     "prompt_index": 97,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this cool melody with male backup singer in harmony. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard harmony and other percussion hits. The song is groovy with a story telling nature. The song is a retro hip hop dance hit. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_098.wav",
+     "prompt_index": 98,
+     "replicate": 0
+    },
+    {
+     "caption": "A female singer sings this cool melody with male backup singer in harmony. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard harmony and other percussion hits. The song is groovy with a story telling nature. The song is a retro hip hop dance hit. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_099.wav",
+     "prompt_index": 99,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a mellow, groovy hip hop beat. Its distinguishing factor is a vinyl scratching technique used by DJs. It also consists of what sounds like a brass instrument and forms a chord progression along with the bass that plays at the same cadence. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_100.wav",
+     "prompt_index": 100,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a mellow, groovy hip hop beat. Its distinguishing factor is a vinyl scratching technique used by DJs. It also consists of what sounds like a brass instrument and forms a chord progression along with the bass that plays at the same cadence. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_101.wav",
+     "prompt_index": 101,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a mellow, groovy hip hop beat. Its distinguishing factor is a vinyl scratching technique used by DJs. It also consists of what sounds like a brass instrument and forms a chord progression along with the bass that plays at the same cadence. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_102.wav",
+     "prompt_index": 102,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a mellow, groovy hip hop beat. Its distinguishing factor is a vinyl scratching technique used by DJs. It also consists of what sounds like a brass instrument and forms a chord progression along with the bass that plays at the same cadence. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_103.wav",
+     "prompt_index": 103,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a mellow, groovy hip hop beat. Its distinguishing factor is a vinyl scratching technique used by DJs. It also consists of what sounds like a brass instrument and forms a chord progression along with the bass that plays at the same cadence. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_104.wav",
+     "prompt_index": 104,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an intimate and warm R&B instrumental. We hear fuzzy synth melodies driving the crux of the sound, and in this particular instrumental we are able to appreciate the crossovers between hip hop and R&B - as the drum beat is complex and hip hop inspired, with punchy snare action. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_105.wav",
+     "prompt_index": 105,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an intimate and warm R&B instrumental. We hear fuzzy synth melodies driving the crux of the sound, and in this particular instrumental we are able to appreciate the crossovers between hip hop and R&B - as the drum beat is complex and hip hop inspired, with punchy snare action. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_106.wav",
+     "prompt_index": 106,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an intimate and warm R&B instrumental. We hear fuzzy synth melodies driving the crux of the sound, and in this particular instrumental we are able to appreciate the crossovers between hip hop and R&B - as the drum beat is complex and hip hop inspired, with punchy snare action. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_107.wav",
+     "prompt_index": 107,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an intimate and warm R&B instrumental. We hear fuzzy synth melodies driving the crux of the sound, and in this particular instrumental we are able to appreciate the crossovers between hip hop and R&B - as the drum beat is complex and hip hop inspired, with punchy snare action. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_108.wav",
+     "prompt_index": 108,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an intimate and warm R&B instrumental. We hear fuzzy synth melodies driving the crux of the sound, and in this particular instrumental we are able to appreciate the crossovers between hip hop and R&B - as the drum beat is complex and hip hop inspired, with punchy snare action. The subgenre of hip-hop is New jack swing",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_109.wav",
+     "prompt_index": 109,
+     "replicate": 0
+    },
+    {
+     "caption": "Instrumental modern hip hop beat featuring a clap, low kick, and record scratching with virtuosity. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_110.wav",
+     "prompt_index": 110,
+     "replicate": 0
+    },
+    {
+     "caption": "Instrumental modern hip hop beat featuring a clap, low kick, and record scratching with virtuosity. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_111.wav",
+     "prompt_index": 111,
+     "replicate": 0
+    },
+    {
+     "caption": "Instrumental modern hip hop beat featuring a clap, low kick, and record scratching with virtuosity. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_112.wav",
+     "prompt_index": 112,
+     "replicate": 0
+    },
+    {
+     "caption": "Instrumental modern hip hop beat featuring a clap, low kick, and record scratching with virtuosity. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_113.wav",
+     "prompt_index": 113,
+     "replicate": 0
+    },
+    {
+     "caption": "Instrumental modern hip hop beat featuring a clap, low kick, and record scratching with virtuosity. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_114.wav",
+     "prompt_index": 114,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains acoustic drums playing a simple hip hop groove along with a e-bass and e-guitars playing a simple repeating line. A male voice with a deeper voice is rapping on top of it. The song may be playing while having a BBQ in the garden with your friends. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_115.wav",
+     "prompt_index": 115,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains acoustic drums playing a simple hip hop groove along with a e-bass and e-guitars playing a simple repeating line. A male voice with a deeper voice is rapping on top of it. The song may be playing while having a BBQ in the garden with your friends. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_116.wav",
+     "prompt_index": 116,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains acoustic drums playing a simple hip hop groove along with a e-bass and e-guitars playing a simple repeating line. A male voice with a deeper voice is rapping on top of it. The song may be playing while having a BBQ in the garden with your friends. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_117.wav",
+     "prompt_index": 117,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains acoustic drums playing a simple hip hop groove along with a e-bass and e-guitars playing a simple repeating line. A male voice with a deeper voice is rapping on top of it. The song may be playing while having a BBQ in the garden with your friends. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_118.wav",
+     "prompt_index": 118,
+     "replicate": 0
+    },
+    {
+     "caption": "This song contains acoustic drums playing a simple hip hop groove along with a e-bass and e-guitars playing a simple repeating line. A male voice with a deeper voice is rapping on top of it. The song may be playing while having a BBQ in the garden with your friends. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_119.wav",
+     "prompt_index": 119,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this exciting melody with female backup singers in vocal harmony. The song is medium fast tempo with a strong bass line, steady drumming rhythm, keyboard accompaniment and a car horn playing percussively. The song has pretty bad audio quality. The song is a retro hip hop dance tune. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_120.wav",
+     "prompt_index": 120,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this exciting melody with female backup singers in vocal harmony. The song is medium fast tempo with a strong bass line, steady drumming rhythm, keyboard accompaniment and a car horn playing percussively. The song has pretty bad audio quality. The song is a retro hip hop dance tune. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_121.wav",
+     "prompt_index": 121,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this exciting melody with female backup singers in vocal harmony. The song is medium fast tempo with a strong bass line, steady drumming rhythm, keyboard accompaniment and a car horn playing percussively. The song has pretty bad audio quality. The song is a retro hip hop dance tune. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_122.wav",
+     "prompt_index": 122,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this exciting melody with female backup singers in vocal harmony. The song is medium fast tempo with a strong bass line, steady drumming rhythm, keyboard accompaniment and a car horn playing percussively. The song has pretty bad audio quality. The song is a retro hip hop dance tune. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_123.wav",
+     "prompt_index": 123,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this exciting melody with female backup singers in vocal harmony. The song is medium fast tempo with a strong bass line, steady drumming rhythm, keyboard accompaniment and a car horn playing percussively. The song has pretty bad audio quality. The song is a retro hip hop dance tune. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_124.wav",
+     "prompt_index": 124,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip features calm instrumentation, led by a theremin. The percussion is simple and derivative of hip hop. The tune is a sort of calm, soothing kind. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_125.wav",
+     "prompt_index": 125,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip features calm instrumentation, led by a theremin. The percussion is simple and derivative of hip hop. The tune is a sort of calm, soothing kind. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_126.wav",
+     "prompt_index": 126,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip features calm instrumentation, led by a theremin. The percussion is simple and derivative of hip hop. The tune is a sort of calm, soothing kind. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_127.wav",
+     "prompt_index": 127,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip features calm instrumentation, led by a theremin. The percussion is simple and derivative of hip hop. The tune is a sort of calm, soothing kind. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_128.wav",
+     "prompt_index": 128,
+     "replicate": 0
+    },
+    {
+     "caption": "The clip features calm instrumentation, led by a theremin. The percussion is simple and derivative of hip hop. The tune is a sort of calm, soothing kind. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_129.wav",
+     "prompt_index": 129,
+     "replicate": 0
+    },
+    {
+     "caption": "A male rapper sings this emotional melody. The song is medium tempo with a steady techno drumming rhythm, strong bass line, various percussion hits, piano playing accompaniment and synth horns playing countermelody. The song is emotional and storytelling in nature. The song is a modern hip hop song. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_130.wav",
+     "prompt_index": 130,
+     "replicate": 0
+    },
+    {
+     "caption": "A male rapper sings this emotional melody. The song is medium tempo with a steady techno drumming rhythm, strong bass line, various percussion hits, piano playing accompaniment and synth horns playing countermelody. The song is emotional and storytelling in nature. The song is a modern hip hop song. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_131.wav",
+     "prompt_index": 131,
+     "replicate": 0
+    },
+    {
+     "caption": "A male rapper sings this emotional melody. The song is medium tempo with a steady techno drumming rhythm, strong bass line, various percussion hits, piano playing accompaniment and synth horns playing countermelody. The song is emotional and storytelling in nature. The song is a modern hip hop song. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_132.wav",
+     "prompt_index": 132,
+     "replicate": 0
+    },
+    {
+     "caption": "A male rapper sings this emotional melody. The song is medium tempo with a steady techno drumming rhythm, strong bass line, various percussion hits, piano playing accompaniment and synth horns playing countermelody. The song is emotional and storytelling in nature. The song is a modern hip hop song. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_133.wav",
+     "prompt_index": 133,
+     "replicate": 0
+    },
+    {
+     "caption": "A male rapper sings this emotional melody. The song is medium tempo with a steady techno drumming rhythm, strong bass line, various percussion hits, piano playing accompaniment and synth horns playing countermelody. The song is emotional and storytelling in nature. The song is a modern hip hop song. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_134.wav",
+     "prompt_index": 134,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching along to a hip hop style backing song containing digital drums and a synth arpeggio sound playing in the midrange. Two male voices are speaking. This song may be playing while practicing scratching. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_135.wav",
+     "prompt_index": 135,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching along to a hip hop style backing song containing digital drums and a synth arpeggio sound playing in the midrange. Two male voices are speaking. This song may be playing while practicing scratching. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_136.wav",
+     "prompt_index": 136,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching along to a hip hop style backing song containing digital drums and a synth arpeggio sound playing in the midrange. Two male voices are speaking. This song may be playing while practicing scratching. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_137.wav",
+     "prompt_index": 137,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching along to a hip hop style backing song containing digital drums and a synth arpeggio sound playing in the midrange. Two male voices are speaking. This song may be playing while practicing scratching. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_138.wav",
+     "prompt_index": 138,
+     "replicate": 0
+    },
+    {
+     "caption": "Someone is scratching along to a hip hop style backing song containing digital drums and a synth arpeggio sound playing in the midrange. Two male voices are speaking. This song may be playing while practicing scratching. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_139.wav",
+     "prompt_index": 139,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop dance song. The tempo is medium tempo with a groovy bass line, keyboard harmony and  reggae inspired drumming rhythm. The song is story telling and romantic in nature. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_140.wav",
+     "prompt_index": 140,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop dance song. The tempo is medium tempo with a groovy bass line, keyboard harmony and  reggae inspired drumming rhythm. The song is story telling and romantic in nature. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_141.wav",
+     "prompt_index": 141,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop dance song. The tempo is medium tempo with a groovy bass line, keyboard harmony and  reggae inspired drumming rhythm. The song is story telling and romantic in nature. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_142.wav",
+     "prompt_index": 142,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop dance song. The tempo is medium tempo with a groovy bass line, keyboard harmony and  reggae inspired drumming rhythm. The song is story telling and romantic in nature. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_143.wav",
+     "prompt_index": 143,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer sings this hip hop dance song. The tempo is medium tempo with a groovy bass line, keyboard harmony and  reggae inspired drumming rhythm. The song is story telling and romantic in nature. The subgenre of hip-hop is Pop Rap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_144.wav",
+     "prompt_index": 144,
+     "replicate": 0
+    },
+    {
+     "caption": "A hip hop dance song with female vocals plays as a dance track for three dancers. The song is fast tempo with faint audio signal with a lot of ambient room noises like footsteps sounds,body movements sounds and ambient room noise. The audio quality is very poor. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_145.wav",
+     "prompt_index": 145,
+     "replicate": 0
+    },
+    {
+     "caption": "A hip hop dance song with female vocals plays as a dance track for three dancers. The song is fast tempo with faint audio signal with a lot of ambient room noises like footsteps sounds,body movements sounds and ambient room noise. The audio quality is very poor. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_146.wav",
+     "prompt_index": 146,
+     "replicate": 0
+    },
+    {
+     "caption": "A hip hop dance song with female vocals plays as a dance track for three dancers. The song is fast tempo with faint audio signal with a lot of ambient room noises like footsteps sounds,body movements sounds and ambient room noise. The audio quality is very poor. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_147.wav",
+     "prompt_index": 147,
+     "replicate": 0
+    },
+    {
+     "caption": "A hip hop dance song with female vocals plays as a dance track for three dancers. The song is fast tempo with faint audio signal with a lot of ambient room noises like footsteps sounds,body movements sounds and ambient room noise. The audio quality is very poor. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_148.wav",
+     "prompt_index": 148,
+     "replicate": 0
+    },
+    {
+     "caption": "A hip hop dance song with female vocals plays as a dance track for three dancers. The song is fast tempo with faint audio signal with a lot of ambient room noises like footsteps sounds,body movements sounds and ambient room noise. The audio quality is very poor. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_149.wav",
+     "prompt_index": 149,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is a hip hop song with a violin motif playing the most prominent role in the instrumental. The drum beat is a simple boom bap beat. The rapper has a raspy voice and he sounds emboldened regarding his message. The violin riff is repeated throughout the song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_150.wav",
+     "prompt_index": 150,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is a hip hop song with a violin motif playing the most prominent role in the instrumental. The drum beat is a simple boom bap beat. The rapper has a raspy voice and he sounds emboldened regarding his message. The violin riff is repeated throughout the song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_151.wav",
+     "prompt_index": 151,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is a hip hop song with a violin motif playing the most prominent role in the instrumental. The drum beat is a simple boom bap beat. The rapper has a raspy voice and he sounds emboldened regarding his message. The violin riff is repeated throughout the song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_152.wav",
+     "prompt_index": 152,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is a hip hop song with a violin motif playing the most prominent role in the instrumental. The drum beat is a simple boom bap beat. The rapper has a raspy voice and he sounds emboldened regarding his message. The violin riff is repeated throughout the song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_153.wav",
+     "prompt_index": 153,
+     "replicate": 0
+    },
+    {
+     "caption": "The song is a hip hop song with a violin motif playing the most prominent role in the instrumental. The drum beat is a simple boom bap beat. The rapper has a raspy voice and he sounds emboldened regarding his message. The violin riff is repeated throughout the song. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_154.wav",
+     "prompt_index": 154,
+     "replicate": 0
+    },
+    {
+     "caption": "Amateur produced hip hop music with out of tune male and female vocals and amateur vocal production. The backing track is a trap beat with a synthesizer arpeggio. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_155.wav",
+     "prompt_index": 155,
+     "replicate": 0
+    },
+    {
+     "caption": "Amateur produced hip hop music with out of tune male and female vocals and amateur vocal production. The backing track is a trap beat with a synthesizer arpeggio. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_156.wav",
+     "prompt_index": 156,
+     "replicate": 0
+    },
+    {
+     "caption": "Amateur produced hip hop music with out of tune male and female vocals and amateur vocal production. The backing track is a trap beat with a synthesizer arpeggio. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_157.wav",
+     "prompt_index": 157,
+     "replicate": 0
+    },
+    {
+     "caption": "Amateur produced hip hop music with out of tune male and female vocals and amateur vocal production. The backing track is a trap beat with a synthesizer arpeggio. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_158.wav",
+     "prompt_index": 158,
+     "replicate": 0
+    },
+    {
+     "caption": "Amateur produced hip hop music with out of tune male and female vocals and amateur vocal production. The backing track is a trap beat with a synthesizer arpeggio. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_159.wav",
+     "prompt_index": 159,
+     "replicate": 0
+    },
+    {
+     "caption": "The ambient auto shop sounds with the sound of compressed air hissing over the background of muffled radio music of what sounds to be a hip hop drum beat. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_160.wav",
+     "prompt_index": 160,
+     "replicate": 0
+    },
+    {
+     "caption": "The ambient auto shop sounds with the sound of compressed air hissing over the background of muffled radio music of what sounds to be a hip hop drum beat. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_161.wav",
+     "prompt_index": 161,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a clip containing vinyl or deck scratching. The DJ manipulates the deck back and forth to create scratching sound effects which have a melodic and percussive type of vibe. There's a mellow synth on which a simple progression is being played, and a simple hip hop drum beat is being played. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_162.wav",
+     "prompt_index": 162,
+     "replicate": 0
+    },
+    {
+     "caption": "This is a clip containing vinyl or deck scratching. The DJ manipulates the deck back and forth to create scratching sound effects which have a melodic and percussive type of vibe. There's a mellow synth on which a simple progression is being played, and a simple hip hop drum beat is being played. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_163.wav",
+     "prompt_index": 163,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice is rapping in a higher pitch and with reverb and delay on his voice. An acoustic drum sample is playing a simple hip hop groove along with a tambourine like sound. The hihat is panned to the right side of the speakers. An e-bass is playing along. A clean e-guitar sample is being repeated as a melodic and rhythmic element. This song may be playing at home while cleaning the house. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_164.wav",
+     "prompt_index": 164,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice is rapping in a higher pitch and with reverb and delay on his voice. An acoustic drum sample is playing a simple hip hop groove along with a tambourine like sound. The hihat is panned to the right side of the speakers. An e-bass is playing along. A clean e-guitar sample is being repeated as a melodic and rhythmic element. This song may be playing at home while cleaning the house. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_165.wav",
+     "prompt_index": 165,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice is rapping in a higher pitch and with reverb and delay on his voice. An acoustic drum sample is playing a simple hip hop groove along with a tambourine like sound. The hihat is panned to the right side of the speakers. An e-bass is playing along. A clean e-guitar sample is being repeated as a melodic and rhythmic element. This song may be playing at home while cleaning the house. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_166.wav",
+     "prompt_index": 166,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice is rapping in a higher pitch and with reverb and delay on his voice. An acoustic drum sample is playing a simple hip hop groove along with a tambourine like sound. The hihat is panned to the right side of the speakers. An e-bass is playing along. A clean e-guitar sample is being repeated as a melodic and rhythmic element. This song may be playing at home while cleaning the house. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_167.wav",
+     "prompt_index": 167,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice is rapping in a higher pitch and with reverb and delay on his voice. An acoustic drum sample is playing a simple hip hop groove along with a tambourine like sound. The hihat is panned to the right side of the speakers. An e-bass is playing along. A clean e-guitar sample is being repeated as a melodic and rhythmic element. This song may be playing at home while cleaning the house. The subgenre of hip-hop is Jazz",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_168.wav",
+     "prompt_index": 168,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over reverberant snaps, reverberant addictive plucked synth melody, smooth sub bass, punchy kick, low toms roll and a riser. It sounds smooth, groovy and easygoing - like something you would listen to in a car. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_169.wav",
+     "prompt_index": 169,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over reverberant snaps, reverberant addictive plucked synth melody, smooth sub bass, punchy kick, low toms roll and a riser. It sounds smooth, groovy and easygoing - like something you would listen to in a car. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_170.wav",
+     "prompt_index": 170,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer with a rough voice sings this hip hop dance song. The song is medium tempo with a distorted electric guitar playing rhythm, keyboard accompaniment, slick drumming rhythm, telephone ring tones and various percussion hits. The song ends with a fade . The song has poor audio quality. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_171.wav",
+     "prompt_index": 171,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer with a rough voice sings this hip hop dance song. The song is medium tempo with a distorted electric guitar playing rhythm, keyboard accompaniment, slick drumming rhythm, telephone ring tones and various percussion hits. The song ends with a fade . The song has poor audio quality. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_172.wav",
+     "prompt_index": 172,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer with a rough voice sings this hip hop dance song. The song is medium tempo with a distorted electric guitar playing rhythm, keyboard accompaniment, slick drumming rhythm, telephone ring tones and various percussion hits. The song ends with a fade . The song has poor audio quality. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_173.wav",
+     "prompt_index": 173,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer with a rough voice sings this hip hop dance song. The song is medium tempo with a distorted electric guitar playing rhythm, keyboard accompaniment, slick drumming rhythm, telephone ring tones and various percussion hits. The song ends with a fade . The song has poor audio quality. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_174.wav",
+     "prompt_index": 174,
+     "replicate": 0
+    },
+    {
+     "caption": "A male singer with a rough voice sings this hip hop dance song. The song is medium tempo with a distorted electric guitar playing rhythm, keyboard accompaniment, slick drumming rhythm, telephone ring tones and various percussion hits. The song ends with a fade . The song has poor audio quality. The subgenre of hip-hop is G-funk",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_175.wav",
+     "prompt_index": 175,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over arpeggiated piano melody, sustained high pitched violin melody, punchy snare and kick hits, simple hi hats, boomy bass and soft crash cymbal. It sounds heartfelt, emotional and sad. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_176.wav",
+     "prompt_index": 176,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over arpeggiated piano melody, sustained high pitched violin melody, punchy snare and kick hits, simple hi hats, boomy bass and soft crash cymbal. It sounds heartfelt, emotional and sad. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_177.wav",
+     "prompt_index": 177,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over arpeggiated piano melody, sustained high pitched violin melody, punchy snare and kick hits, simple hi hats, boomy bass and soft crash cymbal. It sounds heartfelt, emotional and sad. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_178.wav",
+     "prompt_index": 178,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over arpeggiated piano melody, sustained high pitched violin melody, punchy snare and kick hits, simple hi hats, boomy bass and soft crash cymbal. It sounds heartfelt, emotional and sad. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_179.wav",
+     "prompt_index": 179,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features a flat male vocal rapping over arpeggiated piano melody, sustained high pitched violin melody, punchy snare and kick hits, simple hi hats, boomy bass and soft crash cymbal. It sounds heartfelt, emotional and sad. The subgenre of hip-hop is Neo Soul",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_180.wav",
+     "prompt_index": 180,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an R&B and hip hop inspired instrumental. The drum pattern is 808 kick heavy and typically found in hip hop. The main melodic instruments are the fuzzy bass which plays long sustained notes, and there's also a beeping synth which sounds like the tones of old morse code machines. There are sound effects like a laughing man, children chanting, and a muffled shouting sound. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_181.wav",
+     "prompt_index": 181,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an R&B and hip hop inspired instrumental. The drum pattern is 808 kick heavy and typically found in hip hop. The main melodic instruments are the fuzzy bass which plays long sustained notes, and there's also a beeping synth which sounds like the tones of old morse code machines. There are sound effects like a laughing man, children chanting, and a muffled shouting sound. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_182.wav",
+     "prompt_index": 182,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an R&B and hip hop inspired instrumental. The drum pattern is 808 kick heavy and typically found in hip hop. The main melodic instruments are the fuzzy bass which plays long sustained notes, and there's also a beeping synth which sounds like the tones of old morse code machines. There are sound effects like a laughing man, children chanting, and a muffled shouting sound. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_183.wav",
+     "prompt_index": 183,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an R&B and hip hop inspired instrumental. The drum pattern is 808 kick heavy and typically found in hip hop. The main melodic instruments are the fuzzy bass which plays long sustained notes, and there's also a beeping synth which sounds like the tones of old morse code machines. There are sound effects like a laughing man, children chanting, and a muffled shouting sound. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_184.wav",
+     "prompt_index": 184,
+     "replicate": 0
+    },
+    {
+     "caption": "This is an R&B and hip hop inspired instrumental. The drum pattern is 808 kick heavy and typically found in hip hop. The main melodic instruments are the fuzzy bass which plays long sustained notes, and there's also a beeping synth which sounds like the tones of old morse code machines. There are sound effects like a laughing man, children chanting, and a muffled shouting sound. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_185.wav",
+     "prompt_index": 185,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features an echoing male vocal, alongside exciting background male vocals, singing over shimmering bells, echoing synth lead melody, punchy kick, snaps and short 808 bass. It sounds groovy and addictive - like something you would hear in clubs and on a radio. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_186.wav",
+     "prompt_index": 186,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features an echoing male vocal, alongside exciting background male vocals, singing over shimmering bells, echoing synth lead melody, punchy kick, snaps and short 808 bass. It sounds groovy and addictive - like something you would hear in clubs and on a radio. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_187.wav",
+     "prompt_index": 187,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features an echoing male vocal, alongside exciting background male vocals, singing over shimmering bells, echoing synth lead melody, punchy kick, snaps and short 808 bass. It sounds groovy and addictive - like something you would hear in clubs and on a radio. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_188.wav",
+     "prompt_index": 188,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features an echoing male vocal, alongside exciting background male vocals, singing over shimmering bells, echoing synth lead melody, punchy kick, snaps and short 808 bass. It sounds groovy and addictive - like something you would hear in clubs and on a radio. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_189.wav",
+     "prompt_index": 189,
+     "replicate": 0
+    },
+    {
+     "caption": "The Hip Hop song features an echoing male vocal, alongside exciting background male vocals, singing over shimmering bells, echoing synth lead melody, punchy kick, snaps and short 808 bass. It sounds groovy and addictive - like something you would hear in clubs and on a radio. The subgenre of hip-hop is Trap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_190.wav",
+     "prompt_index": 190,
+     "replicate": 0
+    },
+    {
+     "caption": "This recording has been done live in a room with speakers. It features a DJ scratching the desks live to create these squeaky scratching sound effects. The song is a mellow hip hop song featuring a  relaxed drum beat and bassline. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_191.wav",
+     "prompt_index": 191,
+     "replicate": 0
+    },
+    {
+     "caption": "This recording has been done live in a room with speakers. It features a DJ scratching the desks live to create these squeaky scratching sound effects. The song is a mellow hip hop song featuring a  relaxed drum beat and bassline. The subgenre of hip-hop is boom bap",
+     "wav": "artifacts/icassp_gate0/kim193_wav_3p84s/kim_192.wav",
+     "prompt_index": 192,
+     "replicate": 0
+    }
+   ],
+   "reps": 1
+  }
+ ],
+ "gate0_manifest_sha256": "ceba6fe0b26be06cce84370ec30dc6b1811359fa36df0fcc96cf9de06af2b0ac",
+ "kim_manifest_sha256": "02dc4aeac228654adb9d76201e412122746261a82c638cff49c6130190b22959"
+}

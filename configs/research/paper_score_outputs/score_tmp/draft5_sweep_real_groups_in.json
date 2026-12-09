@@ -1,0 +1,1947 @@
+{
+ "groups": [
+  {
+   "name": "real_d128__sev2_192",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p0.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p0.wav"
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p1.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p1.wav"
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p2.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p2.wav"
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p3.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p3.wav"
+    },
+    {
+     "caption": "Leaves rustling in the wind with dogs barking and birds chirping",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p4.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p4.wav"
+    },
+    {
+     "caption": "Birds chirping in the foreground and background as a dog barks in the distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p5.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p5.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p6.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p6.wav"
+    },
+    {
+     "caption": "A woman is speaking as surface is scratched followed by ticktock sounds",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p7.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p7.wav"
+    },
+    {
+     "caption": "A toy helicopter flying followed by wind blowing into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p8.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p8.wav"
+    },
+    {
+     "caption": "Hissing and clinking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p9.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p9.wav"
+    },
+    {
+     "caption": "Hissing with people speaking and some rattling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p10.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p10.wav"
+    },
+    {
+     "caption": "Echoing male speech, laughter and applause",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p11.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p11.wav"
+    },
+    {
+     "caption": "Wind blows and a man speaks followed by a goat bleating",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p12.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p12.wav"
+    },
+    {
+     "caption": "Male voice speaking briefly followed by drilling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p13.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p13.wav"
+    },
+    {
+     "caption": "Continuous rainfall",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p14.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p14.wav"
+    },
+    {
+     "caption": "People speak with passing traffic",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p15.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p15.wav"
+    },
+    {
+     "caption": "Food and oil sizzling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p16.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p16.wav"
+    },
+    {
+     "caption": "A vehicle running idle then stuttering",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p17.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p17.wav"
+    },
+    {
+     "caption": "An adult male is speaking and an audience is laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p18.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p18.wav"
+    },
+    {
+     "caption": "An engine running with a male speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p19.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p19.wav"
+    },
+    {
+     "caption": "An engine running and a horn",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p20.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p20.wav"
+    },
+    {
+     "caption": "An engine idling consistently",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p21.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p21.wav"
+    },
+    {
+     "caption": "A bird sings followed by drumming",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p22.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p22.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a person blowing air then a man speaking as light rock music plays in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p23.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p23.wav"
+    },
+    {
+     "caption": "A man talking as a kid yells followed by an aircraft flying in the distance as wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p24.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p24.wav"
+    },
+    {
+     "caption": "A man talking as another man speaks through a megaphone as wind blows into a microphone and a vehicle engine runs",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p25.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p25.wav"
+    },
+    {
+     "caption": "An baby laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p26.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p26.wav"
+    },
+    {
+     "caption": "A man speaking with intermittent metal scraping.",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p27.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p27.wav"
+    },
+    {
+     "caption": "Oinking and squealing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p28.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p28.wav"
+    },
+    {
+     "caption": "A car engine revs and then shuts off",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p29.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p29.wav"
+    },
+    {
+     "caption": "High frequency humming slows down and stops then begins again",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p30.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p30.wav"
+    },
+    {
+     "caption": "Several loud burps",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p31.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p31.wav"
+    },
+    {
+     "caption": "Sheep bleat and a woman speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p32.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p32.wav"
+    },
+    {
+     "caption": "Rain noise on surface as men are speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p33.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p33.wav"
+    },
+    {
+     "caption": "Motorboat motor and high winds",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p34.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p34.wav"
+    },
+    {
+     "caption": "A stream burbles while a man speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p35.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p35.wav"
+    },
+    {
+     "caption": "A man screaming followed by slamming against a metal object proceeded by a man talking cardboard tumbles on a hard surface as a truck engine runs idle in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p36.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p36.wav"
+    },
+    {
+     "caption": "A person breathes heavily and sneezes",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p37.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p37.wav"
+    },
+    {
+     "caption": "A vehicle accelerates and then slows down",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p38.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p38.wav"
+    },
+    {
+     "caption": "A crowd applauds, and faint speech occurs",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p39.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p39.wav"
+    },
+    {
+     "caption": "An adult male is speaking and a bus hisses",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p40.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p40.wav"
+    },
+    {
+     "caption": "Sheep baaing with young female voice and wind gusts",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p41.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p41.wav"
+    },
+    {
+     "caption": "An adult female is speaking and her voice is amplified",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p42.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p42.wav"
+    },
+    {
+     "caption": "A girl speaking with plastic crinkling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p43.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p43.wav"
+    },
+    {
+     "caption": "Distant humming followed by men speaking over a radio",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p44.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p44.wav"
+    },
+    {
+     "caption": "Hissing of a steam engine train",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p45.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p45.wav"
+    },
+    {
+     "caption": "A truck revs up and moves, then men talk",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p46.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p46.wav"
+    },
+    {
+     "caption": "A man mimics goat bleating",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p47.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p47.wav"
+    },
+    {
+     "caption": "An engine revs several times",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p48.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p48.wav"
+    },
+    {
+     "caption": "A man speaking on a microphone followed by a crowd of people laughing then applauding",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p49.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p49.wav"
+    },
+    {
+     "caption": "A person briefly talks followed quickly by toilet flushing and another voice from another person",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p50.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p50.wav"
+    },
+    {
+     "caption": "A car idling and revving",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p51.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p51.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a large motor running as wood is being sawed",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p52.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p52.wav"
+    },
+    {
+     "caption": "Wind blowing hard and waves crashing and splashing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p53.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p53.wav"
+    },
+    {
+     "caption": "A train running on railroad tracks as a train horn blows and steam hisses",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p54.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p54.wav"
+    },
+    {
+     "caption": "Cat meowing sadly",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p55.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p55.wav"
+    },
+    {
+     "caption": "A loud engine idles followed by an increase and decrease in the engine sounds",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p56.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p56.wav"
+    },
+    {
+     "caption": "Several ducks quack and chirp as men speak and wind blows",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p57.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p57.wav"
+    },
+    {
+     "caption": "A liquid gurgles as it drains",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p58.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p58.wav"
+    },
+    {
+     "caption": "Rain lightly falling while water trickles and splashes followed by wind blowing into a microphone then thunder roaring in the distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p59.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p59.wav"
+    },
+    {
+     "caption": "Vehicles driving by as people talk in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p60.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p60.wav"
+    },
+    {
+     "caption": "People are whispering, and a horn sounds followed by laughter",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p61.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p61.wav"
+    },
+    {
+     "caption": "A young boy talking as a baby is yelling with several slaps on a hard surface",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p62.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p62.wav"
+    },
+    {
+     "caption": "Artillery cannons firing several times",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p63.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p63.wav"
+    },
+    {
+     "caption": "Birds chirping and tweeting",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p64.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p64.wav"
+    },
+    {
+     "caption": "An adult male speaks, after which clattering, thumping, metal pinging and a whistle occur, liquid splashes, and the adult male speaks again",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p65.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p65.wav"
+    },
+    {
+     "caption": "A train horn blows several times with leaves rustling in the wind",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p66.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p66.wav"
+    },
+    {
+     "caption": "A short loud vibration",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p67.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p67.wav"
+    },
+    {
+     "caption": "Rain and thunder in a storm",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p68.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p68.wav"
+    },
+    {
+     "caption": "A woman coughing and sneezing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p69.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p69.wav"
+    },
+    {
+     "caption": "Birds are chirping, ducks are quacking and other bird whistling noises",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p70.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p70.wav"
+    },
+    {
+     "caption": "A male voice speaks and a bird coos and flaps its wings",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p71.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p71.wav"
+    },
+    {
+     "caption": "A person whistling as wind blows lightly into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p72.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p72.wav"
+    },
+    {
+     "caption": "An engine revving continuously",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p73.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p73.wav"
+    },
+    {
+     "caption": "A train running on train tracks while a steam engine horn whistles",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p74.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p74.wav"
+    },
+    {
+     "caption": "A crowd of people talking as dinner plates and glasses clank followed by light knocking on wood",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p75.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p75.wav"
+    },
+    {
+     "caption": "A distant explosion followed by steam hissing and fire igniting then a person speaking in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p76.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p76.wav"
+    },
+    {
+     "caption": "A man shouts followed by rapid gunfire",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p77.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p77.wav"
+    },
+    {
+     "caption": "Typing on a keyboard with a man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p78.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p78.wav"
+    },
+    {
+     "caption": "A vehicle horn is repeatedly tooting followed by a passing engine rumble",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p79.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p79.wav"
+    },
+    {
+     "caption": "A helicopter is flying above while a man is talking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p80.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p80.wav"
+    },
+    {
+     "caption": "Computer keyboard clicks as typing occurs",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p81.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p81.wav"
+    },
+    {
+     "caption": "Distant humming gets louder as a train passes after honking a horn",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p82.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p82.wav"
+    },
+    {
+     "caption": "A motorcycle engine is running, and a man is talking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p83.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p83.wav"
+    },
+    {
+     "caption": "A baby crying over a radio as a man is talking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p84.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p84.wav"
+    },
+    {
+     "caption": "Car engine running and then slowly turning off with a loud stuttering noise going off twice with slight pause between",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p85.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p85.wav"
+    },
+    {
+     "caption": "Low humming and vibrating with a spray and a man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p86.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p86.wav"
+    },
+    {
+     "caption": "Water splashes and wind blows as men speak",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p87.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p87.wav"
+    },
+    {
+     "caption": "Two women are talking, and a baby cries",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p88.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p88.wav"
+    },
+    {
+     "caption": "Fabric rustling followed by wood clanking then knocking on a hollow wooden surface as dirt and gravel pour out while crows caw in the background and wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p89.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p89.wav"
+    },
+    {
+     "caption": "A man speaks, and a goat bleats",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p90.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p90.wav"
+    },
+    {
+     "caption": "A person burps loudly",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p91.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p91.wav"
+    },
+    {
+     "caption": "A woman speaks with some rustling and hissing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p92.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p92.wav"
+    },
+    {
+     "caption": "A toilet flushing as an air ventilation system runs and a woman yells in the distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p93.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p93.wav"
+    },
+    {
+     "caption": "The sound of horn from a car approaching from a distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p94.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p94.wav"
+    },
+    {
+     "caption": "A duck quacks while a rooster crows and a crowd chatters followed by a girl laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p95.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p95.wav"
+    },
+    {
+     "caption": "Water trickling and lightly splashing followed by an animal hooting in the distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p96.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p96.wav"
+    },
+    {
+     "caption": "A baby crying and breathing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p97.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p97.wav"
+    },
+    {
+     "caption": "Water splashing and then a speech.",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p98.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p98.wav"
+    },
+    {
+     "caption": "A helicopter is in motion",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p99.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p99.wav"
+    },
+    {
+     "caption": "A man speaks with some light crinkling of plastic",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p100.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p100.wav"
+    },
+    {
+     "caption": "A child speaking and then an adult speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p101.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p101.wav"
+    },
+    {
+     "caption": "Baby cries and then man speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p102.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p102.wav"
+    },
+    {
+     "caption": "Heavy machinery operating followed by wood crunching and cracking as wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p103.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p103.wav"
+    },
+    {
+     "caption": "Sheep bleating with a baby sheep baaing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p104.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p104.wav"
+    },
+    {
+     "caption": "Footsteps walking on a hard surface followed by a person snoring",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p105.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p105.wav"
+    },
+    {
+     "caption": "A vehicle is making a thudding noise",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p106.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p106.wav"
+    },
+    {
+     "caption": "Multiple gun shots woman screaming",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p107.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p107.wav"
+    },
+    {
+     "caption": "A man talking followed by footsteps on gravel as guitar music is playing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p108.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p108.wav"
+    },
+    {
+     "caption": "Rockets igniting followed by an electronic beep then footsteps on concrete as idle vehicle engines run in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p109.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p109.wav"
+    },
+    {
+     "caption": "Hissing and vibrating from an idling engine",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p110.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p110.wav"
+    },
+    {
+     "caption": "A man speaks with some clicking followed by wind blowing and a door opening",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p111.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p111.wav"
+    },
+    {
+     "caption": "A man speaks during rhythmic cutting",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p112.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p112.wav"
+    },
+    {
+     "caption": "Humming sounds from a distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p113.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p113.wav"
+    },
+    {
+     "caption": "Squealing and rustling with a man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p114.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p114.wav"
+    },
+    {
+     "caption": "A baby crying with a television on in background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p115.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p115.wav"
+    },
+    {
+     "caption": "Humming of an engine with people speaking in the distance followed by hissing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p116.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p116.wav"
+    },
+    {
+     "caption": "A muffled motorboat engine running as a group of people are laughing and screaming while water splashes and sprays",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p117.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p117.wav"
+    },
+    {
+     "caption": "Traffic hums and beeps with revving engines and a man speaking nearby",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p118.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p118.wav"
+    },
+    {
+     "caption": "A man briefly talks followed by a loud burst then laughter",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p119.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p119.wav"
+    },
+    {
+     "caption": "A man talks and insects buzz",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p120.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p120.wav"
+    },
+    {
+     "caption": "Plastic rattling as a vehicle engine accelerates",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p121.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p121.wav"
+    },
+    {
+     "caption": "A motorboat engine turns on",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p122.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p122.wav"
+    },
+    {
+     "caption": "Men speak and laugh with humming of an engine",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p123.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p123.wav"
+    },
+    {
+     "caption": "Some claps followed by a man speaking then glass breaking and people laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p124.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p124.wav"
+    },
+    {
+     "caption": "A man speaks and then whistles",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p125.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p125.wav"
+    },
+    {
+     "caption": "Race car racing by some people laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p126.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p126.wav"
+    },
+    {
+     "caption": "Metal clanking followed by steam hissing as a truck engine is running then accelerating",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p127.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p127.wav"
+    },
+    {
+     "caption": "Two men speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p128.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p128.wav"
+    },
+    {
+     "caption": "Birds are cooing, and wings flap",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p129.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p129.wav"
+    },
+    {
+     "caption": "Buzzing sound moving nearer and further",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p130.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p130.wav"
+    },
+    {
+     "caption": "Rapid clicking occurs, a motor vehicle engine attempts to start and grinds, then the engine fully engages and begins to run and vibrate",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p131.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p131.wav"
+    },
+    {
+     "caption": "A cat is meowing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p132.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p132.wav"
+    },
+    {
+     "caption": "Short spraying that stops near the end",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p133.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p133.wav"
+    },
+    {
+     "caption": "An adult female speaks, and muted speech occurs briefly in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p134.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p134.wav"
+    },
+    {
+     "caption": "Gusts of wind blowing as leaves rustle and birds chirp in the distance while wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p135.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p135.wav"
+    },
+    {
+     "caption": "A car skidding its tires and racing away",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p136.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p136.wav"
+    },
+    {
+     "caption": "Female speech and rubbing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p137.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p137.wav"
+    },
+    {
+     "caption": "Church bells tolling followed by a smaller bell ringing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p138.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p138.wav"
+    },
+    {
+     "caption": "A baby whining and crying",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p139.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p139.wav"
+    },
+    {
+     "caption": "A child talking then a man speaking with bird sounds in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p140.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p140.wav"
+    },
+    {
+     "caption": "A bleeping noise followed by a static noise",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p141.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p141.wav"
+    },
+    {
+     "caption": "Baby crying and person tapping his mouth",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p142.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p142.wav"
+    },
+    {
+     "caption": "A woman talking followed by a young girl talking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p143.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p143.wav"
+    },
+    {
+     "caption": "Loud vibrating followed by revving",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p144.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p144.wav"
+    },
+    {
+     "caption": "A man speaks while bees are buzzing all around",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p145.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p145.wav"
+    },
+    {
+     "caption": "The wind is blowing, a motor is buzzing and vibration is present, and an adult male is speaking in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p146.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p146.wav"
+    },
+    {
+     "caption": "A person snores while people communicate",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p147.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p147.wav"
+    },
+    {
+     "caption": "A vehicle engine running as water is splashing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p148.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p148.wav"
+    },
+    {
+     "caption": "Metal clacking followed by a man talking as metal rattles while light guitar music plays in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p149.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p149.wav"
+    },
+    {
+     "caption": "Rattling is followed by pigeon wing flapping and vocalization",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p150.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p150.wav"
+    },
+    {
+     "caption": "A woman speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p151.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p151.wav"
+    },
+    {
+     "caption": "A duck quacking as birds chirp and a pigeon cooing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p152.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p152.wav"
+    },
+    {
+     "caption": "Water trickling, plastic crinkling, followed by a male speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p153.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p153.wav"
+    },
+    {
+     "caption": "A pretend duck quacks in cartoon fashion while an adult female speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p154.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p154.wav"
+    },
+    {
+     "caption": "A low loud hum gets lower followed by an explosion",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p155.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p155.wav"
+    },
+    {
+     "caption": "Scrapping and filing of wood followed by a man talking as a dog barks in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p156.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p156.wav"
+    },
+    {
+     "caption": "Gurgling water with men singing in background metal scraping metal",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p157.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p157.wav"
+    },
+    {
+     "caption": "An elderly man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p158.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p158.wav"
+    },
+    {
+     "caption": "Dog yapping and panting",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p159.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p159.wav"
+    },
+    {
+     "caption": "A series of doors slamming open as footsteps shuffle and plastic clack while a woman speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p160.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p160.wav"
+    },
+    {
+     "caption": "Muffled speech and insect buzzing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p161.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p161.wav"
+    },
+    {
+     "caption": "Praying with mechanical noise in background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p162.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p162.wav"
+    },
+    {
+     "caption": "A young girl talks followed by another young girl laughing then a young man yelling as a river stream splashes and flows with a crowd of people talking in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p163.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p163.wav"
+    },
+    {
+     "caption": "Distant humming of engines with people speaking and whistling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p164.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p164.wav"
+    },
+    {
+     "caption": "A man speaks followed by heavy sizzling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p165.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p165.wav"
+    },
+    {
+     "caption": "Dog whimpering and barking together with rustling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p166.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p166.wav"
+    },
+    {
+     "caption": "Burping and then laughing with continuous burping",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p167.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p167.wav"
+    },
+    {
+     "caption": "An aircraft engine is running smoothly and consistently",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p168.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p168.wav"
+    },
+    {
+     "caption": "A swarm of insects buzzing as birds chirp in the background while wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p169.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p169.wav"
+    },
+    {
+     "caption": "A large truck engine running idle as a man is talking and wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p170.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p170.wav"
+    },
+    {
+     "caption": "A power tool drill operating continuously",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p171.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p171.wav"
+    },
+    {
+     "caption": "Cup being set down followed a man talking and mixing something in the cup",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p172.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p172.wav"
+    },
+    {
+     "caption": "Pigeons coo and flap their wings",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p173.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p173.wav"
+    },
+    {
+     "caption": "A rustling followed by a soulful whistling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p174.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p174.wav"
+    },
+    {
+     "caption": "A man talking followed by a toilet flushing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p175.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p175.wav"
+    },
+    {
+     "caption": "A fire truck sounds the siren as it travels",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p176.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p176.wav"
+    },
+    {
+     "caption": "Continuous crinkling in a quiet environment",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p177.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p177.wav"
+    },
+    {
+     "caption": "Pigeons cooing as wood clanks and an animal hisses",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p178.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p178.wav"
+    },
+    {
+     "caption": "Whistling with wings flapping, birds chirping, and pigeons cooing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p179.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p179.wav"
+    },
+    {
+     "caption": "Wind blows hard",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p180.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p180.wav"
+    },
+    {
+     "caption": "An adult female speaks and an animal growls playfully",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p181.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p181.wav"
+    },
+    {
+     "caption": "A motorboat engine running as a man is talking followed by a plastic clank while wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p182.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p182.wav"
+    },
+    {
+     "caption": "A crowd of people applauding and cheering",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p183.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p183.wav"
+    },
+    {
+     "caption": "Water sloshes as a motor runs, then a man briefly speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p184.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p184.wav"
+    },
+    {
+     "caption": "A man talking during footsteps on leaves as birds chirp in the background.",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p185.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p185.wav"
+    },
+    {
+     "caption": "Water trickles down followed by some rattling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p186.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p186.wav"
+    },
+    {
+     "caption": "Aircraft engine revs and creates propeller which",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p187.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p187.wav"
+    },
+    {
+     "caption": "Vehicle running with a far away voice in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p188.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p188.wav"
+    },
+    {
+     "caption": "Camera rattling and muffling as a woman speaks in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p189.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p189.wav"
+    },
+    {
+     "caption": "A man speaking as someone hisses while pigeons are cooing and bird wings are flapping",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p190.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p190.wav"
+    },
+    {
+     "caption": "A truck engine running while warning beeps sound followed by a man yelling then compressed air releasing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d128_p191.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p191.wav"
+    }
+   ]
+  },
+  {
+   "name": "real_d192__sev2_192",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p0.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p0.wav"
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p1.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p1.wav"
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p2.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p2.wav"
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p3.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p3.wav"
+    },
+    {
+     "caption": "Leaves rustling in the wind with dogs barking and birds chirping",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p4.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p4.wav"
+    },
+    {
+     "caption": "Birds chirping in the foreground and background as a dog barks in the distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p5.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p5.wav"
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p6.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p6.wav"
+    },
+    {
+     "caption": "A woman is speaking as surface is scratched followed by ticktock sounds",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p7.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p7.wav"
+    },
+    {
+     "caption": "A toy helicopter flying followed by wind blowing into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p8.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p8.wav"
+    },
+    {
+     "caption": "Hissing and clinking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p9.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p9.wav"
+    },
+    {
+     "caption": "Hissing with people speaking and some rattling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p10.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p10.wav"
+    },
+    {
+     "caption": "Echoing male speech, laughter and applause",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p11.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p11.wav"
+    },
+    {
+     "caption": "Wind blows and a man speaks followed by a goat bleating",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p12.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p12.wav"
+    },
+    {
+     "caption": "Male voice speaking briefly followed by drilling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p13.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p13.wav"
+    },
+    {
+     "caption": "Continuous rainfall",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p14.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p14.wav"
+    },
+    {
+     "caption": "People speak with passing traffic",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p15.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p15.wav"
+    },
+    {
+     "caption": "Food and oil sizzling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p16.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p16.wav"
+    },
+    {
+     "caption": "A vehicle running idle then stuttering",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p17.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p17.wav"
+    },
+    {
+     "caption": "An adult male is speaking and an audience is laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p18.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p18.wav"
+    },
+    {
+     "caption": "An engine running with a male speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p19.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p19.wav"
+    },
+    {
+     "caption": "An engine running and a horn",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p20.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p20.wav"
+    },
+    {
+     "caption": "An engine idling consistently",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p21.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p21.wav"
+    },
+    {
+     "caption": "A bird sings followed by drumming",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p22.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p22.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a person blowing air then a man speaking as light rock music plays in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p23.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p23.wav"
+    },
+    {
+     "caption": "A man talking as a kid yells followed by an aircraft flying in the distance as wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p24.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p24.wav"
+    },
+    {
+     "caption": "A man talking as another man speaks through a megaphone as wind blows into a microphone and a vehicle engine runs",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p25.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p25.wav"
+    },
+    {
+     "caption": "An baby laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p26.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p26.wav"
+    },
+    {
+     "caption": "A man speaking with intermittent metal scraping.",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p27.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p27.wav"
+    },
+    {
+     "caption": "Oinking and squealing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p28.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p28.wav"
+    },
+    {
+     "caption": "A car engine revs and then shuts off",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p29.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p29.wav"
+    },
+    {
+     "caption": "High frequency humming slows down and stops then begins again",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p30.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p30.wav"
+    },
+    {
+     "caption": "Several loud burps",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p31.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p31.wav"
+    },
+    {
+     "caption": "Sheep bleat and a woman speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p32.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p32.wav"
+    },
+    {
+     "caption": "Rain noise on surface as men are speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p33.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p33.wav"
+    },
+    {
+     "caption": "Motorboat motor and high winds",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p34.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p34.wav"
+    },
+    {
+     "caption": "A stream burbles while a man speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p35.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p35.wav"
+    },
+    {
+     "caption": "A man screaming followed by slamming against a metal object proceeded by a man talking cardboard tumbles on a hard surface as a truck engine runs idle in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p36.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p36.wav"
+    },
+    {
+     "caption": "A person breathes heavily and sneezes",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p37.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p37.wav"
+    },
+    {
+     "caption": "A vehicle accelerates and then slows down",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p38.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p38.wav"
+    },
+    {
+     "caption": "A crowd applauds, and faint speech occurs",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p39.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p39.wav"
+    },
+    {
+     "caption": "An adult male is speaking and a bus hisses",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p40.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p40.wav"
+    },
+    {
+     "caption": "Sheep baaing with young female voice and wind gusts",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p41.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p41.wav"
+    },
+    {
+     "caption": "An adult female is speaking and her voice is amplified",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p42.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p42.wav"
+    },
+    {
+     "caption": "A girl speaking with plastic crinkling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p43.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p43.wav"
+    },
+    {
+     "caption": "Distant humming followed by men speaking over a radio",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p44.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p44.wav"
+    },
+    {
+     "caption": "Hissing of a steam engine train",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p45.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p45.wav"
+    },
+    {
+     "caption": "A truck revs up and moves, then men talk",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p46.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p46.wav"
+    },
+    {
+     "caption": "A man mimics goat bleating",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p47.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p47.wav"
+    },
+    {
+     "caption": "An engine revs several times",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p48.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p48.wav"
+    },
+    {
+     "caption": "A man speaking on a microphone followed by a crowd of people laughing then applauding",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p49.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p49.wav"
+    },
+    {
+     "caption": "A person briefly talks followed quickly by toilet flushing and another voice from another person",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p50.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p50.wav"
+    },
+    {
+     "caption": "A car idling and revving",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p51.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p51.wav"
+    },
+    {
+     "caption": "A power tool drilling followed by a large motor running as wood is being sawed",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p52.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p52.wav"
+    },
+    {
+     "caption": "Wind blowing hard and waves crashing and splashing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p53.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p53.wav"
+    },
+    {
+     "caption": "A train running on railroad tracks as a train horn blows and steam hisses",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p54.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p54.wav"
+    },
+    {
+     "caption": "Cat meowing sadly",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p55.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p55.wav"
+    },
+    {
+     "caption": "A loud engine idles followed by an increase and decrease in the engine sounds",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p56.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p56.wav"
+    },
+    {
+     "caption": "Several ducks quack and chirp as men speak and wind blows",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p57.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p57.wav"
+    },
+    {
+     "caption": "A liquid gurgles as it drains",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p58.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p58.wav"
+    },
+    {
+     "caption": "Rain lightly falling while water trickles and splashes followed by wind blowing into a microphone then thunder roaring in the distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p59.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p59.wav"
+    },
+    {
+     "caption": "Vehicles driving by as people talk in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p60.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p60.wav"
+    },
+    {
+     "caption": "People are whispering, and a horn sounds followed by laughter",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p61.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p61.wav"
+    },
+    {
+     "caption": "A young boy talking as a baby is yelling with several slaps on a hard surface",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p62.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p62.wav"
+    },
+    {
+     "caption": "Artillery cannons firing several times",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p63.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p63.wav"
+    },
+    {
+     "caption": "Birds chirping and tweeting",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p64.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p64.wav"
+    },
+    {
+     "caption": "An adult male speaks, after which clattering, thumping, metal pinging and a whistle occur, liquid splashes, and the adult male speaks again",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p65.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p65.wav"
+    },
+    {
+     "caption": "A train horn blows several times with leaves rustling in the wind",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p66.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p66.wav"
+    },
+    {
+     "caption": "A short loud vibration",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p67.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p67.wav"
+    },
+    {
+     "caption": "Rain and thunder in a storm",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p68.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p68.wav"
+    },
+    {
+     "caption": "A woman coughing and sneezing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p69.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p69.wav"
+    },
+    {
+     "caption": "Birds are chirping, ducks are quacking and other bird whistling noises",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p70.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p70.wav"
+    },
+    {
+     "caption": "A male voice speaks and a bird coos and flaps its wings",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p71.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p71.wav"
+    },
+    {
+     "caption": "A person whistling as wind blows lightly into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p72.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p72.wav"
+    },
+    {
+     "caption": "An engine revving continuously",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p73.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p73.wav"
+    },
+    {
+     "caption": "A train running on train tracks while a steam engine horn whistles",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p74.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p74.wav"
+    },
+    {
+     "caption": "A crowd of people talking as dinner plates and glasses clank followed by light knocking on wood",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p75.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p75.wav"
+    },
+    {
+     "caption": "A distant explosion followed by steam hissing and fire igniting then a person speaking in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p76.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p76.wav"
+    },
+    {
+     "caption": "A man shouts followed by rapid gunfire",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p77.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p77.wav"
+    },
+    {
+     "caption": "Typing on a keyboard with a man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p78.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p78.wav"
+    },
+    {
+     "caption": "A vehicle horn is repeatedly tooting followed by a passing engine rumble",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p79.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p79.wav"
+    },
+    {
+     "caption": "A helicopter is flying above while a man is talking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p80.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p80.wav"
+    },
+    {
+     "caption": "Computer keyboard clicks as typing occurs",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p81.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p81.wav"
+    },
+    {
+     "caption": "Distant humming gets louder as a train passes after honking a horn",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p82.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p82.wav"
+    },
+    {
+     "caption": "A motorcycle engine is running, and a man is talking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p83.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p83.wav"
+    },
+    {
+     "caption": "A baby crying over a radio as a man is talking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p84.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p84.wav"
+    },
+    {
+     "caption": "Car engine running and then slowly turning off with a loud stuttering noise going off twice with slight pause between",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p85.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p85.wav"
+    },
+    {
+     "caption": "Low humming and vibrating with a spray and a man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p86.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p86.wav"
+    },
+    {
+     "caption": "Water splashes and wind blows as men speak",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p87.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p87.wav"
+    },
+    {
+     "caption": "Two women are talking, and a baby cries",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p88.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p88.wav"
+    },
+    {
+     "caption": "Fabric rustling followed by wood clanking then knocking on a hollow wooden surface as dirt and gravel pour out while crows caw in the background and wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p89.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p89.wav"
+    },
+    {
+     "caption": "A man speaks, and a goat bleats",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p90.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p90.wav"
+    },
+    {
+     "caption": "A person burps loudly",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p91.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p91.wav"
+    },
+    {
+     "caption": "A woman speaks with some rustling and hissing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p92.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p92.wav"
+    },
+    {
+     "caption": "A toilet flushing as an air ventilation system runs and a woman yells in the distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p93.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p93.wav"
+    },
+    {
+     "caption": "The sound of horn from a car approaching from a distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p94.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p94.wav"
+    },
+    {
+     "caption": "A duck quacks while a rooster crows and a crowd chatters followed by a girl laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p95.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p95.wav"
+    },
+    {
+     "caption": "Water trickling and lightly splashing followed by an animal hooting in the distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p96.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p96.wav"
+    },
+    {
+     "caption": "A baby crying and breathing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p97.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p97.wav"
+    },
+    {
+     "caption": "Water splashing and then a speech.",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p98.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p98.wav"
+    },
+    {
+     "caption": "A helicopter is in motion",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p99.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p99.wav"
+    },
+    {
+     "caption": "A man speaks with some light crinkling of plastic",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p100.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p100.wav"
+    },
+    {
+     "caption": "A child speaking and then an adult speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p101.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p101.wav"
+    },
+    {
+     "caption": "Baby cries and then man speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p102.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p102.wav"
+    },
+    {
+     "caption": "Heavy machinery operating followed by wood crunching and cracking as wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p103.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p103.wav"
+    },
+    {
+     "caption": "Sheep bleating with a baby sheep baaing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p104.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p104.wav"
+    },
+    {
+     "caption": "Footsteps walking on a hard surface followed by a person snoring",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p105.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p105.wav"
+    },
+    {
+     "caption": "A vehicle is making a thudding noise",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p106.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p106.wav"
+    },
+    {
+     "caption": "Multiple gun shots woman screaming",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p107.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p107.wav"
+    },
+    {
+     "caption": "A man talking followed by footsteps on gravel as guitar music is playing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p108.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p108.wav"
+    },
+    {
+     "caption": "Rockets igniting followed by an electronic beep then footsteps on concrete as idle vehicle engines run in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p109.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p109.wav"
+    },
+    {
+     "caption": "Hissing and vibrating from an idling engine",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p110.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p110.wav"
+    },
+    {
+     "caption": "A man speaks with some clicking followed by wind blowing and a door opening",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p111.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p111.wav"
+    },
+    {
+     "caption": "A man speaks during rhythmic cutting",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p112.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p112.wav"
+    },
+    {
+     "caption": "Humming sounds from a distance",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p113.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p113.wav"
+    },
+    {
+     "caption": "Squealing and rustling with a man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p114.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p114.wav"
+    },
+    {
+     "caption": "A baby crying with a television on in background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p115.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p115.wav"
+    },
+    {
+     "caption": "Humming of an engine with people speaking in the distance followed by hissing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p116.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p116.wav"
+    },
+    {
+     "caption": "A muffled motorboat engine running as a group of people are laughing and screaming while water splashes and sprays",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p117.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p117.wav"
+    },
+    {
+     "caption": "Traffic hums and beeps with revving engines and a man speaking nearby",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p118.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p118.wav"
+    },
+    {
+     "caption": "A man briefly talks followed by a loud burst then laughter",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p119.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p119.wav"
+    },
+    {
+     "caption": "A man talks and insects buzz",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p120.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p120.wav"
+    },
+    {
+     "caption": "Plastic rattling as a vehicle engine accelerates",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p121.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p121.wav"
+    },
+    {
+     "caption": "A motorboat engine turns on",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p122.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p122.wav"
+    },
+    {
+     "caption": "Men speak and laugh with humming of an engine",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p123.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p123.wav"
+    },
+    {
+     "caption": "Some claps followed by a man speaking then glass breaking and people laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p124.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p124.wav"
+    },
+    {
+     "caption": "A man speaks and then whistles",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p125.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p125.wav"
+    },
+    {
+     "caption": "Race car racing by some people laughing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p126.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p126.wav"
+    },
+    {
+     "caption": "Metal clanking followed by steam hissing as a truck engine is running then accelerating",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p127.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p127.wav"
+    },
+    {
+     "caption": "Two men speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p128.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p128.wav"
+    },
+    {
+     "caption": "Birds are cooing, and wings flap",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p129.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p129.wav"
+    },
+    {
+     "caption": "Buzzing sound moving nearer and further",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p130.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p130.wav"
+    },
+    {
+     "caption": "Rapid clicking occurs, a motor vehicle engine attempts to start and grinds, then the engine fully engages and begins to run and vibrate",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p131.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p131.wav"
+    },
+    {
+     "caption": "A cat is meowing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p132.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p132.wav"
+    },
+    {
+     "caption": "Short spraying that stops near the end",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p133.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p133.wav"
+    },
+    {
+     "caption": "An adult female speaks, and muted speech occurs briefly in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p134.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p134.wav"
+    },
+    {
+     "caption": "Gusts of wind blowing as leaves rustle and birds chirp in the distance while wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p135.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p135.wav"
+    },
+    {
+     "caption": "A car skidding its tires and racing away",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p136.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p136.wav"
+    },
+    {
+     "caption": "Female speech and rubbing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p137.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p137.wav"
+    },
+    {
+     "caption": "Church bells tolling followed by a smaller bell ringing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p138.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p138.wav"
+    },
+    {
+     "caption": "A baby whining and crying",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p139.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p139.wav"
+    },
+    {
+     "caption": "A child talking then a man speaking with bird sounds in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p140.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p140.wav"
+    },
+    {
+     "caption": "A bleeping noise followed by a static noise",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p141.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p141.wav"
+    },
+    {
+     "caption": "Baby crying and person tapping his mouth",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p142.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p142.wav"
+    },
+    {
+     "caption": "A woman talking followed by a young girl talking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p143.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p143.wav"
+    },
+    {
+     "caption": "Loud vibrating followed by revving",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p144.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p144.wav"
+    },
+    {
+     "caption": "A man speaks while bees are buzzing all around",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p145.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p145.wav"
+    },
+    {
+     "caption": "The wind is blowing, a motor is buzzing and vibration is present, and an adult male is speaking in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p146.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p146.wav"
+    },
+    {
+     "caption": "A person snores while people communicate",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p147.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p147.wav"
+    },
+    {
+     "caption": "A vehicle engine running as water is splashing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p148.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p148.wav"
+    },
+    {
+     "caption": "Metal clacking followed by a man talking as metal rattles while light guitar music plays in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p149.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p149.wav"
+    },
+    {
+     "caption": "Rattling is followed by pigeon wing flapping and vocalization",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p150.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p150.wav"
+    },
+    {
+     "caption": "A woman speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p151.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p151.wav"
+    },
+    {
+     "caption": "A duck quacking as birds chirp and a pigeon cooing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p152.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p152.wav"
+    },
+    {
+     "caption": "Water trickling, plastic crinkling, followed by a male speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p153.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p153.wav"
+    },
+    {
+     "caption": "A pretend duck quacks in cartoon fashion while an adult female speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p154.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p154.wav"
+    },
+    {
+     "caption": "A low loud hum gets lower followed by an explosion",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p155.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p155.wav"
+    },
+    {
+     "caption": "Scrapping and filing of wood followed by a man talking as a dog barks in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p156.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p156.wav"
+    },
+    {
+     "caption": "Gurgling water with men singing in background metal scraping metal",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p157.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p157.wav"
+    },
+    {
+     "caption": "An elderly man speaking",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p158.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p158.wav"
+    },
+    {
+     "caption": "Dog yapping and panting",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p159.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p159.wav"
+    },
+    {
+     "caption": "A series of doors slamming open as footsteps shuffle and plastic clack while a woman speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p160.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p160.wav"
+    },
+    {
+     "caption": "Muffled speech and insect buzzing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p161.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p161.wav"
+    },
+    {
+     "caption": "Praying with mechanical noise in background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p162.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p162.wav"
+    },
+    {
+     "caption": "A young girl talks followed by another young girl laughing then a young man yelling as a river stream splashes and flows with a crowd of people talking in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p163.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p163.wav"
+    },
+    {
+     "caption": "Distant humming of engines with people speaking and whistling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p164.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p164.wav"
+    },
+    {
+     "caption": "A man speaks followed by heavy sizzling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p165.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p165.wav"
+    },
+    {
+     "caption": "Dog whimpering and barking together with rustling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p166.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p166.wav"
+    },
+    {
+     "caption": "Burping and then laughing with continuous burping",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p167.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p167.wav"
+    },
+    {
+     "caption": "An aircraft engine is running smoothly and consistently",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p168.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p168.wav"
+    },
+    {
+     "caption": "A swarm of insects buzzing as birds chirp in the background while wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p169.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p169.wav"
+    },
+    {
+     "caption": "A large truck engine running idle as a man is talking and wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p170.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p170.wav"
+    },
+    {
+     "caption": "A power tool drill operating continuously",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p171.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p171.wav"
+    },
+    {
+     "caption": "Cup being set down followed a man talking and mixing something in the cup",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p172.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p172.wav"
+    },
+    {
+     "caption": "Pigeons coo and flap their wings",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p173.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p173.wav"
+    },
+    {
+     "caption": "A rustling followed by a soulful whistling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p174.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p174.wav"
+    },
+    {
+     "caption": "A man talking followed by a toilet flushing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p175.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p175.wav"
+    },
+    {
+     "caption": "A fire truck sounds the siren as it travels",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p176.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p176.wav"
+    },
+    {
+     "caption": "Continuous crinkling in a quiet environment",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p177.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p177.wav"
+    },
+    {
+     "caption": "Pigeons cooing as wood clanks and an animal hisses",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p178.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p178.wav"
+    },
+    {
+     "caption": "Whistling with wings flapping, birds chirping, and pigeons cooing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p179.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p179.wav"
+    },
+    {
+     "caption": "Wind blows hard",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p180.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p180.wav"
+    },
+    {
+     "caption": "An adult female speaks and an animal growls playfully",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p181.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p181.wav"
+    },
+    {
+     "caption": "A motorboat engine running as a man is talking followed by a plastic clank while wind blows into a microphone",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p182.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p182.wav"
+    },
+    {
+     "caption": "A crowd of people applauding and cheering",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p183.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p183.wav"
+    },
+    {
+     "caption": "Water sloshes as a motor runs, then a man briefly speaks",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p184.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p184.wav"
+    },
+    {
+     "caption": "A man talking during footsteps on leaves as birds chirp in the background.",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p185.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p185.wav"
+    },
+    {
+     "caption": "Water trickles down followed by some rattling",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p186.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p186.wav"
+    },
+    {
+     "caption": "Aircraft engine revs and creates propeller which",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p187.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p187.wav"
+    },
+    {
+     "caption": "Vehicle running with a far away voice in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p188.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p188.wav"
+    },
+    {
+     "caption": "Camera rattling and muffling as a woman speaks in the background",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p189.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p189.wav"
+    },
+    {
+     "caption": "A man speaking as someone hisses while pigeons are cooing and bird wings are flapping",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p190.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p190.wav"
+    },
+    {
+     "caption": "A truck engine running while warning beeps sound followed by a man yelling then compressed air releasing",
+     "wav": "artifacts/icassp_gate0/real_refs/real_sev2_192_d192_p191.wav",
+     "src": "artifacts/icassp_gate0/real_refs/real_sev2_192_full_p191.wav"
+    }
+   ]
+  }
+ ],
+ "real_refs": {
+  "d128": {
+   "samples": 81952,
+   "n": 192,
+   "n_shorter_than_target": 0
+  },
+  "d192": {
+   "samples": 122912,
+   "n": 192,
+   "n_shorter_than_target": 1
+  }
+ },
+ "convention": "as --score (rev 365dea6e, one seed-once call per group)"
+}

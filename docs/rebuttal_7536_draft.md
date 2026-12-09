@@ -753,3 +753,10 @@ We used AudioLDM-M because it provides checkpoints before and after fine-tuning.
 AAA3 and 752C. Training pilot
 Longer training clips narrowed the difference in gains. If fine-tuning helped most at the training length, the difference would have grown. We will discuss this alongside the duration response and label the pilot exploratory (one run per duration, smaller budget).
 ```
+
+
+## SUBMITTED (2026-12-09)
+
+Gabriel submitted the author response on 2026-12-09. The last text reviewed and approved here is "Gabriel's scannable
+version 3" (399 words, above). The exact submitted text is held in the ICASSP system. The local working file
+`ICASSP2027_7536_rebuttal.txt` (2026-12-08 13:25) is an older 385-word version and is not the submitted text.

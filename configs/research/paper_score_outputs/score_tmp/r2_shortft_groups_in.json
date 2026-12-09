@@ -1,0 +1,2371 @@
+{
+ "groups": [
+  {
+   "name": "shortft__ac_short",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p0_r0.wav",
+     "prompt_index": 0,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p1_r0.wav",
+     "prompt_index": 1,
+     "replicate": 0
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p2_r0.wav",
+     "prompt_index": 2,
+     "replicate": 0
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p3_r0.wav",
+     "prompt_index": 3,
+     "replicate": 0
+    },
+    {
+     "caption": "Leaves rustling in the wind with dogs barking and birds chirping",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p4_r0.wav",
+     "prompt_index": 4,
+     "replicate": 0
+    },
+    {
+     "caption": "Birds chirping in the foreground and background as a dog barks in the distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p5_r0.wav",
+     "prompt_index": 5,
+     "replicate": 0
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p6_r0.wav",
+     "prompt_index": 6,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman is speaking as surface is scratched followed by ticktock sounds",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p7_r0.wav",
+     "prompt_index": 7,
+     "replicate": 0
+    },
+    {
+     "caption": "A toy helicopter flying followed by wind blowing into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p8_r0.wav",
+     "prompt_index": 8,
+     "replicate": 0
+    },
+    {
+     "caption": "Hissing and clinking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p9_r0.wav",
+     "prompt_index": 9,
+     "replicate": 0
+    },
+    {
+     "caption": "Hissing with people speaking and some rattling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p10_r0.wav",
+     "prompt_index": 10,
+     "replicate": 0
+    },
+    {
+     "caption": "Echoing male speech, laughter and applause",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p11_r0.wav",
+     "prompt_index": 11,
+     "replicate": 0
+    },
+    {
+     "caption": "Wind blows and a man speaks followed by a goat bleating",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p12_r0.wav",
+     "prompt_index": 12,
+     "replicate": 0
+    },
+    {
+     "caption": "Male voice speaking briefly followed by drilling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p13_r0.wav",
+     "prompt_index": 13,
+     "replicate": 0
+    },
+    {
+     "caption": "Continuous rainfall",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p14_r0.wav",
+     "prompt_index": 14,
+     "replicate": 0
+    },
+    {
+     "caption": "People speak with passing traffic",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p15_r0.wav",
+     "prompt_index": 15,
+     "replicate": 0
+    },
+    {
+     "caption": "Food and oil sizzling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p16_r0.wav",
+     "prompt_index": 16,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle running idle then stuttering",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p17_r0.wav",
+     "prompt_index": 17,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult male is speaking and an audience is laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p18_r0.wav",
+     "prompt_index": 18,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine running with a male speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p19_r0.wav",
+     "prompt_index": 19,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine running and a horn",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p20_r0.wav",
+     "prompt_index": 20,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine idling consistently",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p21_r0.wav",
+     "prompt_index": 21,
+     "replicate": 0
+    },
+    {
+     "caption": "A bird sings followed by drumming",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p22_r0.wav",
+     "prompt_index": 22,
+     "replicate": 0
+    },
+    {
+     "caption": "A power tool drilling followed by a person blowing air then a man speaking as light rock music plays in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p23_r0.wav",
+     "prompt_index": 23,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking as a kid yells followed by an aircraft flying in the distance as wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p24_r0.wav",
+     "prompt_index": 24,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking as another man speaks through a megaphone as wind blows into a microphone and a vehicle engine runs",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p25_r0.wav",
+     "prompt_index": 25,
+     "replicate": 0
+    },
+    {
+     "caption": "An baby laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p26_r0.wav",
+     "prompt_index": 26,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaking with intermittent metal scraping.",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p27_r0.wav",
+     "prompt_index": 27,
+     "replicate": 0
+    },
+    {
+     "caption": "Oinking and squealing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p28_r0.wav",
+     "prompt_index": 28,
+     "replicate": 0
+    },
+    {
+     "caption": "A car engine revs and then shuts off",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p29_r0.wav",
+     "prompt_index": 29,
+     "replicate": 0
+    },
+    {
+     "caption": "High frequency humming slows down and stops then begins again",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p30_r0.wav",
+     "prompt_index": 30,
+     "replicate": 0
+    },
+    {
+     "caption": "Several loud burps",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p31_r0.wav",
+     "prompt_index": 31,
+     "replicate": 0
+    },
+    {
+     "caption": "Sheep bleat and a woman speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p32_r0.wav",
+     "prompt_index": 32,
+     "replicate": 0
+    },
+    {
+     "caption": "Rain noise on surface as men are speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p33_r0.wav",
+     "prompt_index": 33,
+     "replicate": 0
+    },
+    {
+     "caption": "Motorboat motor and high winds",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p34_r0.wav",
+     "prompt_index": 34,
+     "replicate": 0
+    },
+    {
+     "caption": "A stream burbles while a man speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p35_r0.wav",
+     "prompt_index": 35,
+     "replicate": 0
+    },
+    {
+     "caption": "A man screaming followed by slamming against a metal object proceeded by a man talking cardboard tumbles on a hard surface as a truck engine runs idle in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p36_r0.wav",
+     "prompt_index": 36,
+     "replicate": 0
+    },
+    {
+     "caption": "A person breathes heavily and sneezes",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p37_r0.wav",
+     "prompt_index": 37,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle accelerates and then slows down",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p38_r0.wav",
+     "prompt_index": 38,
+     "replicate": 0
+    },
+    {
+     "caption": "A crowd applauds, and faint speech occurs",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p39_r0.wav",
+     "prompt_index": 39,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult male is speaking and a bus hisses",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p40_r0.wav",
+     "prompt_index": 40,
+     "replicate": 0
+    },
+    {
+     "caption": "Sheep baaing with young female voice and wind gusts",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p41_r0.wav",
+     "prompt_index": 41,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult female is speaking and her voice is amplified",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p42_r0.wav",
+     "prompt_index": 42,
+     "replicate": 0
+    },
+    {
+     "caption": "A girl speaking with plastic crinkling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p43_r0.wav",
+     "prompt_index": 43,
+     "replicate": 0
+    },
+    {
+     "caption": "Distant humming followed by men speaking over a radio",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p44_r0.wav",
+     "prompt_index": 44,
+     "replicate": 0
+    },
+    {
+     "caption": "Hissing of a steam engine train",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p45_r0.wav",
+     "prompt_index": 45,
+     "replicate": 0
+    },
+    {
+     "caption": "A truck revs up and moves, then men talk",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p46_r0.wav",
+     "prompt_index": 46,
+     "replicate": 0
+    },
+    {
+     "caption": "A man mimics goat bleating",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p47_r0.wav",
+     "prompt_index": 47,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine revs several times",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p48_r0.wav",
+     "prompt_index": 48,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaking on a microphone followed by a crowd of people laughing then applauding",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p49_r0.wav",
+     "prompt_index": 49,
+     "replicate": 0
+    },
+    {
+     "caption": "A person briefly talks followed quickly by toilet flushing and another voice from another person",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p50_r0.wav",
+     "prompt_index": 50,
+     "replicate": 0
+    },
+    {
+     "caption": "A car idling and revving",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p51_r0.wav",
+     "prompt_index": 51,
+     "replicate": 0
+    },
+    {
+     "caption": "A power tool drilling followed by a large motor running as wood is being sawed",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p52_r0.wav",
+     "prompt_index": 52,
+     "replicate": 0
+    },
+    {
+     "caption": "Wind blowing hard and waves crashing and splashing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p53_r0.wav",
+     "prompt_index": 53,
+     "replicate": 0
+    },
+    {
+     "caption": "A train running on railroad tracks as a train horn blows and steam hisses",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p54_r0.wav",
+     "prompt_index": 54,
+     "replicate": 0
+    },
+    {
+     "caption": "Cat meowing sadly",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p55_r0.wav",
+     "prompt_index": 55,
+     "replicate": 0
+    },
+    {
+     "caption": "A loud engine idles followed by an increase and decrease in the engine sounds",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p56_r0.wav",
+     "prompt_index": 56,
+     "replicate": 0
+    },
+    {
+     "caption": "Several ducks quack and chirp as men speak and wind blows",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p57_r0.wav",
+     "prompt_index": 57,
+     "replicate": 0
+    },
+    {
+     "caption": "A liquid gurgles as it drains",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p58_r0.wav",
+     "prompt_index": 58,
+     "replicate": 0
+    },
+    {
+     "caption": "Rain lightly falling while water trickles and splashes followed by wind blowing into a microphone then thunder roaring in the distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p59_r0.wav",
+     "prompt_index": 59,
+     "replicate": 0
+    },
+    {
+     "caption": "Vehicles driving by as people talk in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p60_r0.wav",
+     "prompt_index": 60,
+     "replicate": 0
+    },
+    {
+     "caption": "People are whispering, and a horn sounds followed by laughter",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p61_r0.wav",
+     "prompt_index": 61,
+     "replicate": 0
+    },
+    {
+     "caption": "A young boy talking as a baby is yelling with several slaps on a hard surface",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p62_r0.wav",
+     "prompt_index": 62,
+     "replicate": 0
+    },
+    {
+     "caption": "Artillery cannons firing several times",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p63_r0.wav",
+     "prompt_index": 63,
+     "replicate": 0
+    },
+    {
+     "caption": "Birds chirping and tweeting",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p64_r0.wav",
+     "prompt_index": 64,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult male speaks, after which clattering, thumping, metal pinging and a whistle occur, liquid splashes, and the adult male speaks again",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p65_r0.wav",
+     "prompt_index": 65,
+     "replicate": 0
+    },
+    {
+     "caption": "A train horn blows several times with leaves rustling in the wind",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p66_r0.wav",
+     "prompt_index": 66,
+     "replicate": 0
+    },
+    {
+     "caption": "A short loud vibration",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p67_r0.wav",
+     "prompt_index": 67,
+     "replicate": 0
+    },
+    {
+     "caption": "Rain and thunder in a storm",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p68_r0.wav",
+     "prompt_index": 68,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman coughing and sneezing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p69_r0.wav",
+     "prompt_index": 69,
+     "replicate": 0
+    },
+    {
+     "caption": "Birds are chirping, ducks are quacking and other bird whistling noises",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p70_r0.wav",
+     "prompt_index": 70,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice speaks and a bird coos and flaps its wings",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p71_r0.wav",
+     "prompt_index": 71,
+     "replicate": 0
+    },
+    {
+     "caption": "A person whistling as wind blows lightly into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p72_r0.wav",
+     "prompt_index": 72,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine revving continuously",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p73_r0.wav",
+     "prompt_index": 73,
+     "replicate": 0
+    },
+    {
+     "caption": "A train running on train tracks while a steam engine horn whistles",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p74_r0.wav",
+     "prompt_index": 74,
+     "replicate": 0
+    },
+    {
+     "caption": "A crowd of people talking as dinner plates and glasses clank followed by light knocking on wood",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p75_r0.wav",
+     "prompt_index": 75,
+     "replicate": 0
+    },
+    {
+     "caption": "A distant explosion followed by steam hissing and fire igniting then a person speaking in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p76_r0.wav",
+     "prompt_index": 76,
+     "replicate": 0
+    },
+    {
+     "caption": "A man shouts followed by rapid gunfire",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p77_r0.wav",
+     "prompt_index": 77,
+     "replicate": 0
+    },
+    {
+     "caption": "Typing on a keyboard with a man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p78_r0.wav",
+     "prompt_index": 78,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle horn is repeatedly tooting followed by a passing engine rumble",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p79_r0.wav",
+     "prompt_index": 79,
+     "replicate": 0
+    },
+    {
+     "caption": "A helicopter is flying above while a man is talking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p80_r0.wav",
+     "prompt_index": 80,
+     "replicate": 0
+    },
+    {
+     "caption": "Computer keyboard clicks as typing occurs",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p81_r0.wav",
+     "prompt_index": 81,
+     "replicate": 0
+    },
+    {
+     "caption": "Distant humming gets louder as a train passes after honking a horn",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p82_r0.wav",
+     "prompt_index": 82,
+     "replicate": 0
+    },
+    {
+     "caption": "A motorcycle engine is running, and a man is talking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p83_r0.wav",
+     "prompt_index": 83,
+     "replicate": 0
+    },
+    {
+     "caption": "A baby crying over a radio as a man is talking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p84_r0.wav",
+     "prompt_index": 84,
+     "replicate": 0
+    },
+    {
+     "caption": "Car engine running and then slowly turning off with a loud stuttering noise going off twice with slight pause between",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p85_r0.wav",
+     "prompt_index": 85,
+     "replicate": 0
+    },
+    {
+     "caption": "Low humming and vibrating with a spray and a man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p86_r0.wav",
+     "prompt_index": 86,
+     "replicate": 0
+    },
+    {
+     "caption": "Water splashes and wind blows as men speak",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p87_r0.wav",
+     "prompt_index": 87,
+     "replicate": 0
+    },
+    {
+     "caption": "Two women are talking, and a baby cries",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p88_r0.wav",
+     "prompt_index": 88,
+     "replicate": 0
+    },
+    {
+     "caption": "Fabric rustling followed by wood clanking then knocking on a hollow wooden surface as dirt and gravel pour out while crows caw in the background and wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p89_r0.wav",
+     "prompt_index": 89,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks, and a goat bleats",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p90_r0.wav",
+     "prompt_index": 90,
+     "replicate": 0
+    },
+    {
+     "caption": "A person burps loudly",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p91_r0.wav",
+     "prompt_index": 91,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman speaks with some rustling and hissing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p92_r0.wav",
+     "prompt_index": 92,
+     "replicate": 0
+    },
+    {
+     "caption": "A toilet flushing as an air ventilation system runs and a woman yells in the distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p93_r0.wav",
+     "prompt_index": 93,
+     "replicate": 0
+    },
+    {
+     "caption": "The sound of horn from a car approaching from a distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p94_r0.wav",
+     "prompt_index": 94,
+     "replicate": 0
+    },
+    {
+     "caption": "A duck quacks while a rooster crows and a crowd chatters followed by a girl laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p95_r0.wav",
+     "prompt_index": 95,
+     "replicate": 0
+    },
+    {
+     "caption": "Water trickling and lightly splashing followed by an animal hooting in the distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p96_r0.wav",
+     "prompt_index": 96,
+     "replicate": 0
+    },
+    {
+     "caption": "A baby crying and breathing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p97_r0.wav",
+     "prompt_index": 97,
+     "replicate": 0
+    },
+    {
+     "caption": "Water splashing and then a speech.",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p98_r0.wav",
+     "prompt_index": 98,
+     "replicate": 0
+    },
+    {
+     "caption": "A helicopter is in motion",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p99_r0.wav",
+     "prompt_index": 99,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks with some light crinkling of plastic",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p100_r0.wav",
+     "prompt_index": 100,
+     "replicate": 0
+    },
+    {
+     "caption": "A child speaking and then an adult speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p101_r0.wav",
+     "prompt_index": 101,
+     "replicate": 0
+    },
+    {
+     "caption": "Baby cries and then man speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p102_r0.wav",
+     "prompt_index": 102,
+     "replicate": 0
+    },
+    {
+     "caption": "Heavy machinery operating followed by wood crunching and cracking as wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p103_r0.wav",
+     "prompt_index": 103,
+     "replicate": 0
+    },
+    {
+     "caption": "Sheep bleating with a baby sheep baaing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p104_r0.wav",
+     "prompt_index": 104,
+     "replicate": 0
+    },
+    {
+     "caption": "Footsteps walking on a hard surface followed by a person snoring",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p105_r0.wav",
+     "prompt_index": 105,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle is making a thudding noise",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p106_r0.wav",
+     "prompt_index": 106,
+     "replicate": 0
+    },
+    {
+     "caption": "Multiple gun shots woman screaming",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p107_r0.wav",
+     "prompt_index": 107,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking followed by footsteps on gravel as guitar music is playing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p108_r0.wav",
+     "prompt_index": 108,
+     "replicate": 0
+    },
+    {
+     "caption": "Rockets igniting followed by an electronic beep then footsteps on concrete as idle vehicle engines run in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p109_r0.wav",
+     "prompt_index": 109,
+     "replicate": 0
+    },
+    {
+     "caption": "Hissing and vibrating from an idling engine",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p110_r0.wav",
+     "prompt_index": 110,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks with some clicking followed by wind blowing and a door opening",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p111_r0.wav",
+     "prompt_index": 111,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks during rhythmic cutting",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p112_r0.wav",
+     "prompt_index": 112,
+     "replicate": 0
+    },
+    {
+     "caption": "Humming sounds from a distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p113_r0.wav",
+     "prompt_index": 113,
+     "replicate": 0
+    },
+    {
+     "caption": "Squealing and rustling with a man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p114_r0.wav",
+     "prompt_index": 114,
+     "replicate": 0
+    },
+    {
+     "caption": "A baby crying with a television on in background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p115_r0.wav",
+     "prompt_index": 115,
+     "replicate": 0
+    },
+    {
+     "caption": "Humming of an engine with people speaking in the distance followed by hissing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p116_r0.wav",
+     "prompt_index": 116,
+     "replicate": 0
+    },
+    {
+     "caption": "A muffled motorboat engine running as a group of people are laughing and screaming while water splashes and sprays",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p117_r0.wav",
+     "prompt_index": 117,
+     "replicate": 0
+    },
+    {
+     "caption": "Traffic hums and beeps with revving engines and a man speaking nearby",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p118_r0.wav",
+     "prompt_index": 118,
+     "replicate": 0
+    },
+    {
+     "caption": "A man briefly talks followed by a loud burst then laughter",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p119_r0.wav",
+     "prompt_index": 119,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talks and insects buzz",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p120_r0.wav",
+     "prompt_index": 120,
+     "replicate": 0
+    },
+    {
+     "caption": "Plastic rattling as a vehicle engine accelerates",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p121_r0.wav",
+     "prompt_index": 121,
+     "replicate": 0
+    },
+    {
+     "caption": "A motorboat engine turns on",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p122_r0.wav",
+     "prompt_index": 122,
+     "replicate": 0
+    },
+    {
+     "caption": "Men speak and laugh with humming of an engine",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p123_r0.wav",
+     "prompt_index": 123,
+     "replicate": 0
+    },
+    {
+     "caption": "Some claps followed by a man speaking then glass breaking and people laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p124_r0.wav",
+     "prompt_index": 124,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks and then whistles",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p125_r0.wav",
+     "prompt_index": 125,
+     "replicate": 0
+    },
+    {
+     "caption": "Race car racing by some people laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p126_r0.wav",
+     "prompt_index": 126,
+     "replicate": 0
+    },
+    {
+     "caption": "Metal clanking followed by steam hissing as a truck engine is running then accelerating",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p127_r0.wav",
+     "prompt_index": 127,
+     "replicate": 0
+    },
+    {
+     "caption": "Two men speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p128_r0.wav",
+     "prompt_index": 128,
+     "replicate": 0
+    },
+    {
+     "caption": "Birds are cooing, and wings flap",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p129_r0.wav",
+     "prompt_index": 129,
+     "replicate": 0
+    },
+    {
+     "caption": "Buzzing sound moving nearer and further",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p130_r0.wav",
+     "prompt_index": 130,
+     "replicate": 0
+    },
+    {
+     "caption": "Rapid clicking occurs, a motor vehicle engine attempts to start and grinds, then the engine fully engages and begins to run and vibrate",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p131_r0.wav",
+     "prompt_index": 131,
+     "replicate": 0
+    },
+    {
+     "caption": "A cat is meowing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p132_r0.wav",
+     "prompt_index": 132,
+     "replicate": 0
+    },
+    {
+     "caption": "Short spraying that stops near the end",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p133_r0.wav",
+     "prompt_index": 133,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult female speaks, and muted speech occurs briefly in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p134_r0.wav",
+     "prompt_index": 134,
+     "replicate": 0
+    },
+    {
+     "caption": "Gusts of wind blowing as leaves rustle and birds chirp in the distance while wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p135_r0.wav",
+     "prompt_index": 135,
+     "replicate": 0
+    },
+    {
+     "caption": "A car skidding its tires and racing away",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p136_r0.wav",
+     "prompt_index": 136,
+     "replicate": 0
+    },
+    {
+     "caption": "Female speech and rubbing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p137_r0.wav",
+     "prompt_index": 137,
+     "replicate": 0
+    },
+    {
+     "caption": "Church bells tolling followed by a smaller bell ringing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p138_r0.wav",
+     "prompt_index": 138,
+     "replicate": 0
+    },
+    {
+     "caption": "A baby whining and crying",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p139_r0.wav",
+     "prompt_index": 139,
+     "replicate": 0
+    },
+    {
+     "caption": "A child talking then a man speaking with bird sounds in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p140_r0.wav",
+     "prompt_index": 140,
+     "replicate": 0
+    },
+    {
+     "caption": "A bleeping noise followed by a static noise",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p141_r0.wav",
+     "prompt_index": 141,
+     "replicate": 0
+    },
+    {
+     "caption": "Baby crying and person tapping his mouth",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p142_r0.wav",
+     "prompt_index": 142,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman talking followed by a young girl talking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p143_r0.wav",
+     "prompt_index": 143,
+     "replicate": 0
+    },
+    {
+     "caption": "Loud vibrating followed by revving",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p144_r0.wav",
+     "prompt_index": 144,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks while bees are buzzing all around",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p145_r0.wav",
+     "prompt_index": 145,
+     "replicate": 0
+    },
+    {
+     "caption": "The wind is blowing, a motor is buzzing and vibration is present, and an adult male is speaking in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p146_r0.wav",
+     "prompt_index": 146,
+     "replicate": 0
+    },
+    {
+     "caption": "A person snores while people communicate",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p147_r0.wav",
+     "prompt_index": 147,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle engine running as water is splashing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p148_r0.wav",
+     "prompt_index": 148,
+     "replicate": 0
+    },
+    {
+     "caption": "Metal clacking followed by a man talking as metal rattles while light guitar music plays in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p149_r0.wav",
+     "prompt_index": 149,
+     "replicate": 0
+    },
+    {
+     "caption": "Rattling is followed by pigeon wing flapping and vocalization",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p150_r0.wav",
+     "prompt_index": 150,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p151_r0.wav",
+     "prompt_index": 151,
+     "replicate": 0
+    },
+    {
+     "caption": "A duck quacking as birds chirp and a pigeon cooing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p152_r0.wav",
+     "prompt_index": 152,
+     "replicate": 0
+    },
+    {
+     "caption": "Water trickling, plastic crinkling, followed by a male speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p153_r0.wav",
+     "prompt_index": 153,
+     "replicate": 0
+    },
+    {
+     "caption": "A pretend duck quacks in cartoon fashion while an adult female speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p154_r0.wav",
+     "prompt_index": 154,
+     "replicate": 0
+    },
+    {
+     "caption": "A low loud hum gets lower followed by an explosion",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p155_r0.wav",
+     "prompt_index": 155,
+     "replicate": 0
+    },
+    {
+     "caption": "Scrapping and filing of wood followed by a man talking as a dog barks in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p156_r0.wav",
+     "prompt_index": 156,
+     "replicate": 0
+    },
+    {
+     "caption": "Gurgling water with men singing in background metal scraping metal",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p157_r0.wav",
+     "prompt_index": 157,
+     "replicate": 0
+    },
+    {
+     "caption": "An elderly man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p158_r0.wav",
+     "prompt_index": 158,
+     "replicate": 0
+    },
+    {
+     "caption": "Dog yapping and panting",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p159_r0.wav",
+     "prompt_index": 159,
+     "replicate": 0
+    },
+    {
+     "caption": "A series of doors slamming open as footsteps shuffle and plastic clack while a woman speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p160_r0.wav",
+     "prompt_index": 160,
+     "replicate": 0
+    },
+    {
+     "caption": "Muffled speech and insect buzzing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p161_r0.wav",
+     "prompt_index": 161,
+     "replicate": 0
+    },
+    {
+     "caption": "Praying with mechanical noise in background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p162_r0.wav",
+     "prompt_index": 162,
+     "replicate": 0
+    },
+    {
+     "caption": "A young girl talks followed by another young girl laughing then a young man yelling as a river stream splashes and flows with a crowd of people talking in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p163_r0.wav",
+     "prompt_index": 163,
+     "replicate": 0
+    },
+    {
+     "caption": "Distant humming of engines with people speaking and whistling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p164_r0.wav",
+     "prompt_index": 164,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks followed by heavy sizzling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p165_r0.wav",
+     "prompt_index": 165,
+     "replicate": 0
+    },
+    {
+     "caption": "Dog whimpering and barking together with rustling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p166_r0.wav",
+     "prompt_index": 166,
+     "replicate": 0
+    },
+    {
+     "caption": "Burping and then laughing with continuous burping",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p167_r0.wav",
+     "prompt_index": 167,
+     "replicate": 0
+    },
+    {
+     "caption": "An aircraft engine is running smoothly and consistently",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p168_r0.wav",
+     "prompt_index": 168,
+     "replicate": 0
+    },
+    {
+     "caption": "A swarm of insects buzzing as birds chirp in the background while wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p169_r0.wav",
+     "prompt_index": 169,
+     "replicate": 0
+    },
+    {
+     "caption": "A large truck engine running idle as a man is talking and wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p170_r0.wav",
+     "prompt_index": 170,
+     "replicate": 0
+    },
+    {
+     "caption": "A power tool drill operating continuously",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p171_r0.wav",
+     "prompt_index": 171,
+     "replicate": 0
+    },
+    {
+     "caption": "Cup being set down followed a man talking and mixing something in the cup",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p172_r0.wav",
+     "prompt_index": 172,
+     "replicate": 0
+    },
+    {
+     "caption": "Pigeons coo and flap their wings",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p173_r0.wav",
+     "prompt_index": 173,
+     "replicate": 0
+    },
+    {
+     "caption": "A rustling followed by a soulful whistling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p174_r0.wav",
+     "prompt_index": 174,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking followed by a toilet flushing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p175_r0.wav",
+     "prompt_index": 175,
+     "replicate": 0
+    },
+    {
+     "caption": "A fire truck sounds the siren as it travels",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p176_r0.wav",
+     "prompt_index": 176,
+     "replicate": 0
+    },
+    {
+     "caption": "Continuous crinkling in a quiet environment",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p177_r0.wav",
+     "prompt_index": 177,
+     "replicate": 0
+    },
+    {
+     "caption": "Pigeons cooing as wood clanks and an animal hisses",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p178_r0.wav",
+     "prompt_index": 178,
+     "replicate": 0
+    },
+    {
+     "caption": "Whistling with wings flapping, birds chirping, and pigeons cooing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p179_r0.wav",
+     "prompt_index": 179,
+     "replicate": 0
+    },
+    {
+     "caption": "Wind blows hard",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p180_r0.wav",
+     "prompt_index": 180,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult female speaks and an animal growls playfully",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p181_r0.wav",
+     "prompt_index": 181,
+     "replicate": 0
+    },
+    {
+     "caption": "A motorboat engine running as a man is talking followed by a plastic clank while wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p182_r0.wav",
+     "prompt_index": 182,
+     "replicate": 0
+    },
+    {
+     "caption": "A crowd of people applauding and cheering",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p183_r0.wav",
+     "prompt_index": 183,
+     "replicate": 0
+    },
+    {
+     "caption": "Water sloshes as a motor runs, then a man briefly speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p184_r0.wav",
+     "prompt_index": 184,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking during footsteps on leaves as birds chirp in the background.",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p185_r0.wav",
+     "prompt_index": 185,
+     "replicate": 0
+    },
+    {
+     "caption": "Water trickles down followed by some rattling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p186_r0.wav",
+     "prompt_index": 186,
+     "replicate": 0
+    },
+    {
+     "caption": "Aircraft engine revs and creates propeller which",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p187_r0.wav",
+     "prompt_index": 187,
+     "replicate": 0
+    },
+    {
+     "caption": "Vehicle running with a far away voice in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p188_r0.wav",
+     "prompt_index": 188,
+     "replicate": 0
+    },
+    {
+     "caption": "Camera rattling and muffling as a woman speaks in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p189_r0.wav",
+     "prompt_index": 189,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaking as someone hisses while pigeons are cooing and bird wings are flapping",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p190_r0.wav",
+     "prompt_index": 190,
+     "replicate": 0
+    },
+    {
+     "caption": "A truck engine running while warning beeps sound followed by a man yelling then compressed air releasing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_short_p191_r0.wav",
+     "prompt_index": 191,
+     "replicate": 0
+    }
+   ],
+   "reps": 1
+  },
+  {
+   "name": "shortft__ac_native",
+   "items": [
+    {
+     "caption": "Church bells ringing during audio static",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p0_r0.wav",
+     "prompt_index": 0,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle engine revving a few times",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p1_r0.wav",
+     "prompt_index": 1,
+     "replicate": 0
+    },
+    {
+     "caption": "Footsteps followed by creaking and a man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p2_r0.wav",
+     "prompt_index": 2,
+     "replicate": 0
+    },
+    {
+     "caption": "Some men speeches low followed by an explosion, then the man speeches louder and laugh",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p3_r0.wav",
+     "prompt_index": 3,
+     "replicate": 0
+    },
+    {
+     "caption": "Leaves rustling in the wind with dogs barking and birds chirping",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p4_r0.wav",
+     "prompt_index": 4,
+     "replicate": 0
+    },
+    {
+     "caption": "Birds chirping in the foreground and background as a dog barks in the distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p5_r0.wav",
+     "prompt_index": 5,
+     "replicate": 0
+    },
+    {
+     "caption": "A toilet flushing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p6_r0.wav",
+     "prompt_index": 6,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman is speaking as surface is scratched followed by ticktock sounds",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p7_r0.wav",
+     "prompt_index": 7,
+     "replicate": 0
+    },
+    {
+     "caption": "A toy helicopter flying followed by wind blowing into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p8_r0.wav",
+     "prompt_index": 8,
+     "replicate": 0
+    },
+    {
+     "caption": "Hissing and clinking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p9_r0.wav",
+     "prompt_index": 9,
+     "replicate": 0
+    },
+    {
+     "caption": "Hissing with people speaking and some rattling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p10_r0.wav",
+     "prompt_index": 10,
+     "replicate": 0
+    },
+    {
+     "caption": "Echoing male speech, laughter and applause",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p11_r0.wav",
+     "prompt_index": 11,
+     "replicate": 0
+    },
+    {
+     "caption": "Wind blows and a man speaks followed by a goat bleating",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p12_r0.wav",
+     "prompt_index": 12,
+     "replicate": 0
+    },
+    {
+     "caption": "Male voice speaking briefly followed by drilling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p13_r0.wav",
+     "prompt_index": 13,
+     "replicate": 0
+    },
+    {
+     "caption": "Continuous rainfall",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p14_r0.wav",
+     "prompt_index": 14,
+     "replicate": 0
+    },
+    {
+     "caption": "People speak with passing traffic",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p15_r0.wav",
+     "prompt_index": 15,
+     "replicate": 0
+    },
+    {
+     "caption": "Food and oil sizzling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p16_r0.wav",
+     "prompt_index": 16,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle running idle then stuttering",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p17_r0.wav",
+     "prompt_index": 17,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult male is speaking and an audience is laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p18_r0.wav",
+     "prompt_index": 18,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine running with a male speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p19_r0.wav",
+     "prompt_index": 19,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine running and a horn",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p20_r0.wav",
+     "prompt_index": 20,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine idling consistently",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p21_r0.wav",
+     "prompt_index": 21,
+     "replicate": 0
+    },
+    {
+     "caption": "A bird sings followed by drumming",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p22_r0.wav",
+     "prompt_index": 22,
+     "replicate": 0
+    },
+    {
+     "caption": "A power tool drilling followed by a person blowing air then a man speaking as light rock music plays in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p23_r0.wav",
+     "prompt_index": 23,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking as a kid yells followed by an aircraft flying in the distance as wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p24_r0.wav",
+     "prompt_index": 24,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking as another man speaks through a megaphone as wind blows into a microphone and a vehicle engine runs",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p25_r0.wav",
+     "prompt_index": 25,
+     "replicate": 0
+    },
+    {
+     "caption": "An baby laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p26_r0.wav",
+     "prompt_index": 26,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaking with intermittent metal scraping.",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p27_r0.wav",
+     "prompt_index": 27,
+     "replicate": 0
+    },
+    {
+     "caption": "Oinking and squealing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p28_r0.wav",
+     "prompt_index": 28,
+     "replicate": 0
+    },
+    {
+     "caption": "A car engine revs and then shuts off",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p29_r0.wav",
+     "prompt_index": 29,
+     "replicate": 0
+    },
+    {
+     "caption": "High frequency humming slows down and stops then begins again",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p30_r0.wav",
+     "prompt_index": 30,
+     "replicate": 0
+    },
+    {
+     "caption": "Several loud burps",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p31_r0.wav",
+     "prompt_index": 31,
+     "replicate": 0
+    },
+    {
+     "caption": "Sheep bleat and a woman speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p32_r0.wav",
+     "prompt_index": 32,
+     "replicate": 0
+    },
+    {
+     "caption": "Rain noise on surface as men are speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p33_r0.wav",
+     "prompt_index": 33,
+     "replicate": 0
+    },
+    {
+     "caption": "Motorboat motor and high winds",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p34_r0.wav",
+     "prompt_index": 34,
+     "replicate": 0
+    },
+    {
+     "caption": "A stream burbles while a man speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p35_r0.wav",
+     "prompt_index": 35,
+     "replicate": 0
+    },
+    {
+     "caption": "A man screaming followed by slamming against a metal object proceeded by a man talking cardboard tumbles on a hard surface as a truck engine runs idle in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p36_r0.wav",
+     "prompt_index": 36,
+     "replicate": 0
+    },
+    {
+     "caption": "A person breathes heavily and sneezes",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p37_r0.wav",
+     "prompt_index": 37,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle accelerates and then slows down",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p38_r0.wav",
+     "prompt_index": 38,
+     "replicate": 0
+    },
+    {
+     "caption": "A crowd applauds, and faint speech occurs",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p39_r0.wav",
+     "prompt_index": 39,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult male is speaking and a bus hisses",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p40_r0.wav",
+     "prompt_index": 40,
+     "replicate": 0
+    },
+    {
+     "caption": "Sheep baaing with young female voice and wind gusts",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p41_r0.wav",
+     "prompt_index": 41,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult female is speaking and her voice is amplified",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p42_r0.wav",
+     "prompt_index": 42,
+     "replicate": 0
+    },
+    {
+     "caption": "A girl speaking with plastic crinkling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p43_r0.wav",
+     "prompt_index": 43,
+     "replicate": 0
+    },
+    {
+     "caption": "Distant humming followed by men speaking over a radio",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p44_r0.wav",
+     "prompt_index": 44,
+     "replicate": 0
+    },
+    {
+     "caption": "Hissing of a steam engine train",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p45_r0.wav",
+     "prompt_index": 45,
+     "replicate": 0
+    },
+    {
+     "caption": "A truck revs up and moves, then men talk",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p46_r0.wav",
+     "prompt_index": 46,
+     "replicate": 0
+    },
+    {
+     "caption": "A man mimics goat bleating",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p47_r0.wav",
+     "prompt_index": 47,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine revs several times",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p48_r0.wav",
+     "prompt_index": 48,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaking on a microphone followed by a crowd of people laughing then applauding",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p49_r0.wav",
+     "prompt_index": 49,
+     "replicate": 0
+    },
+    {
+     "caption": "A person briefly talks followed quickly by toilet flushing and another voice from another person",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p50_r0.wav",
+     "prompt_index": 50,
+     "replicate": 0
+    },
+    {
+     "caption": "A car idling and revving",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p51_r0.wav",
+     "prompt_index": 51,
+     "replicate": 0
+    },
+    {
+     "caption": "A power tool drilling followed by a large motor running as wood is being sawed",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p52_r0.wav",
+     "prompt_index": 52,
+     "replicate": 0
+    },
+    {
+     "caption": "Wind blowing hard and waves crashing and splashing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p53_r0.wav",
+     "prompt_index": 53,
+     "replicate": 0
+    },
+    {
+     "caption": "A train running on railroad tracks as a train horn blows and steam hisses",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p54_r0.wav",
+     "prompt_index": 54,
+     "replicate": 0
+    },
+    {
+     "caption": "Cat meowing sadly",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p55_r0.wav",
+     "prompt_index": 55,
+     "replicate": 0
+    },
+    {
+     "caption": "A loud engine idles followed by an increase and decrease in the engine sounds",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p56_r0.wav",
+     "prompt_index": 56,
+     "replicate": 0
+    },
+    {
+     "caption": "Several ducks quack and chirp as men speak and wind blows",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p57_r0.wav",
+     "prompt_index": 57,
+     "replicate": 0
+    },
+    {
+     "caption": "A liquid gurgles as it drains",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p58_r0.wav",
+     "prompt_index": 58,
+     "replicate": 0
+    },
+    {
+     "caption": "Rain lightly falling while water trickles and splashes followed by wind blowing into a microphone then thunder roaring in the distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p59_r0.wav",
+     "prompt_index": 59,
+     "replicate": 0
+    },
+    {
+     "caption": "Vehicles driving by as people talk in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p60_r0.wav",
+     "prompt_index": 60,
+     "replicate": 0
+    },
+    {
+     "caption": "People are whispering, and a horn sounds followed by laughter",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p61_r0.wav",
+     "prompt_index": 61,
+     "replicate": 0
+    },
+    {
+     "caption": "A young boy talking as a baby is yelling with several slaps on a hard surface",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p62_r0.wav",
+     "prompt_index": 62,
+     "replicate": 0
+    },
+    {
+     "caption": "Artillery cannons firing several times",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p63_r0.wav",
+     "prompt_index": 63,
+     "replicate": 0
+    },
+    {
+     "caption": "Birds chirping and tweeting",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p64_r0.wav",
+     "prompt_index": 64,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult male speaks, after which clattering, thumping, metal pinging and a whistle occur, liquid splashes, and the adult male speaks again",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p65_r0.wav",
+     "prompt_index": 65,
+     "replicate": 0
+    },
+    {
+     "caption": "A train horn blows several times with leaves rustling in the wind",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p66_r0.wav",
+     "prompt_index": 66,
+     "replicate": 0
+    },
+    {
+     "caption": "A short loud vibration",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p67_r0.wav",
+     "prompt_index": 67,
+     "replicate": 0
+    },
+    {
+     "caption": "Rain and thunder in a storm",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p68_r0.wav",
+     "prompt_index": 68,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman coughing and sneezing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p69_r0.wav",
+     "prompt_index": 69,
+     "replicate": 0
+    },
+    {
+     "caption": "Birds are chirping, ducks are quacking and other bird whistling noises",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p70_r0.wav",
+     "prompt_index": 70,
+     "replicate": 0
+    },
+    {
+     "caption": "A male voice speaks and a bird coos and flaps its wings",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p71_r0.wav",
+     "prompt_index": 71,
+     "replicate": 0
+    },
+    {
+     "caption": "A person whistling as wind blows lightly into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p72_r0.wav",
+     "prompt_index": 72,
+     "replicate": 0
+    },
+    {
+     "caption": "An engine revving continuously",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p73_r0.wav",
+     "prompt_index": 73,
+     "replicate": 0
+    },
+    {
+     "caption": "A train running on train tracks while a steam engine horn whistles",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p74_r0.wav",
+     "prompt_index": 74,
+     "replicate": 0
+    },
+    {
+     "caption": "A crowd of people talking as dinner plates and glasses clank followed by light knocking on wood",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p75_r0.wav",
+     "prompt_index": 75,
+     "replicate": 0
+    },
+    {
+     "caption": "A distant explosion followed by steam hissing and fire igniting then a person speaking in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p76_r0.wav",
+     "prompt_index": 76,
+     "replicate": 0
+    },
+    {
+     "caption": "A man shouts followed by rapid gunfire",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p77_r0.wav",
+     "prompt_index": 77,
+     "replicate": 0
+    },
+    {
+     "caption": "Typing on a keyboard with a man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p78_r0.wav",
+     "prompt_index": 78,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle horn is repeatedly tooting followed by a passing engine rumble",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p79_r0.wav",
+     "prompt_index": 79,
+     "replicate": 0
+    },
+    {
+     "caption": "A helicopter is flying above while a man is talking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p80_r0.wav",
+     "prompt_index": 80,
+     "replicate": 0
+    },
+    {
+     "caption": "Computer keyboard clicks as typing occurs",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p81_r0.wav",
+     "prompt_index": 81,
+     "replicate": 0
+    },
+    {
+     "caption": "Distant humming gets louder as a train passes after honking a horn",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p82_r0.wav",
+     "prompt_index": 82,
+     "replicate": 0
+    },
+    {
+     "caption": "A motorcycle engine is running, and a man is talking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p83_r0.wav",
+     "prompt_index": 83,
+     "replicate": 0
+    },
+    {
+     "caption": "A baby crying over a radio as a man is talking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p84_r0.wav",
+     "prompt_index": 84,
+     "replicate": 0
+    },
+    {
+     "caption": "Car engine running and then slowly turning off with a loud stuttering noise going off twice with slight pause between",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p85_r0.wav",
+     "prompt_index": 85,
+     "replicate": 0
+    },
+    {
+     "caption": "Low humming and vibrating with a spray and a man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p86_r0.wav",
+     "prompt_index": 86,
+     "replicate": 0
+    },
+    {
+     "caption": "Water splashes and wind blows as men speak",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p87_r0.wav",
+     "prompt_index": 87,
+     "replicate": 0
+    },
+    {
+     "caption": "Two women are talking, and a baby cries",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p88_r0.wav",
+     "prompt_index": 88,
+     "replicate": 0
+    },
+    {
+     "caption": "Fabric rustling followed by wood clanking then knocking on a hollow wooden surface as dirt and gravel pour out while crows caw in the background and wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p89_r0.wav",
+     "prompt_index": 89,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks, and a goat bleats",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p90_r0.wav",
+     "prompt_index": 90,
+     "replicate": 0
+    },
+    {
+     "caption": "A person burps loudly",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p91_r0.wav",
+     "prompt_index": 91,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman speaks with some rustling and hissing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p92_r0.wav",
+     "prompt_index": 92,
+     "replicate": 0
+    },
+    {
+     "caption": "A toilet flushing as an air ventilation system runs and a woman yells in the distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p93_r0.wav",
+     "prompt_index": 93,
+     "replicate": 0
+    },
+    {
+     "caption": "The sound of horn from a car approaching from a distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p94_r0.wav",
+     "prompt_index": 94,
+     "replicate": 0
+    },
+    {
+     "caption": "A duck quacks while a rooster crows and a crowd chatters followed by a girl laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p95_r0.wav",
+     "prompt_index": 95,
+     "replicate": 0
+    },
+    {
+     "caption": "Water trickling and lightly splashing followed by an animal hooting in the distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p96_r0.wav",
+     "prompt_index": 96,
+     "replicate": 0
+    },
+    {
+     "caption": "A baby crying and breathing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p97_r0.wav",
+     "prompt_index": 97,
+     "replicate": 0
+    },
+    {
+     "caption": "Water splashing and then a speech.",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p98_r0.wav",
+     "prompt_index": 98,
+     "replicate": 0
+    },
+    {
+     "caption": "A helicopter is in motion",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p99_r0.wav",
+     "prompt_index": 99,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks with some light crinkling of plastic",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p100_r0.wav",
+     "prompt_index": 100,
+     "replicate": 0
+    },
+    {
+     "caption": "A child speaking and then an adult speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p101_r0.wav",
+     "prompt_index": 101,
+     "replicate": 0
+    },
+    {
+     "caption": "Baby cries and then man speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p102_r0.wav",
+     "prompt_index": 102,
+     "replicate": 0
+    },
+    {
+     "caption": "Heavy machinery operating followed by wood crunching and cracking as wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p103_r0.wav",
+     "prompt_index": 103,
+     "replicate": 0
+    },
+    {
+     "caption": "Sheep bleating with a baby sheep baaing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p104_r0.wav",
+     "prompt_index": 104,
+     "replicate": 0
+    },
+    {
+     "caption": "Footsteps walking on a hard surface followed by a person snoring",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p105_r0.wav",
+     "prompt_index": 105,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle is making a thudding noise",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p106_r0.wav",
+     "prompt_index": 106,
+     "replicate": 0
+    },
+    {
+     "caption": "Multiple gun shots woman screaming",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p107_r0.wav",
+     "prompt_index": 107,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking followed by footsteps on gravel as guitar music is playing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p108_r0.wav",
+     "prompt_index": 108,
+     "replicate": 0
+    },
+    {
+     "caption": "Rockets igniting followed by an electronic beep then footsteps on concrete as idle vehicle engines run in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p109_r0.wav",
+     "prompt_index": 109,
+     "replicate": 0
+    },
+    {
+     "caption": "Hissing and vibrating from an idling engine",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p110_r0.wav",
+     "prompt_index": 110,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks with some clicking followed by wind blowing and a door opening",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p111_r0.wav",
+     "prompt_index": 111,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks during rhythmic cutting",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p112_r0.wav",
+     "prompt_index": 112,
+     "replicate": 0
+    },
+    {
+     "caption": "Humming sounds from a distance",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p113_r0.wav",
+     "prompt_index": 113,
+     "replicate": 0
+    },
+    {
+     "caption": "Squealing and rustling with a man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p114_r0.wav",
+     "prompt_index": 114,
+     "replicate": 0
+    },
+    {
+     "caption": "A baby crying with a television on in background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p115_r0.wav",
+     "prompt_index": 115,
+     "replicate": 0
+    },
+    {
+     "caption": "Humming of an engine with people speaking in the distance followed by hissing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p116_r0.wav",
+     "prompt_index": 116,
+     "replicate": 0
+    },
+    {
+     "caption": "A muffled motorboat engine running as a group of people are laughing and screaming while water splashes and sprays",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p117_r0.wav",
+     "prompt_index": 117,
+     "replicate": 0
+    },
+    {
+     "caption": "Traffic hums and beeps with revving engines and a man speaking nearby",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p118_r0.wav",
+     "prompt_index": 118,
+     "replicate": 0
+    },
+    {
+     "caption": "A man briefly talks followed by a loud burst then laughter",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p119_r0.wav",
+     "prompt_index": 119,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talks and insects buzz",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p120_r0.wav",
+     "prompt_index": 120,
+     "replicate": 0
+    },
+    {
+     "caption": "Plastic rattling as a vehicle engine accelerates",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p121_r0.wav",
+     "prompt_index": 121,
+     "replicate": 0
+    },
+    {
+     "caption": "A motorboat engine turns on",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p122_r0.wav",
+     "prompt_index": 122,
+     "replicate": 0
+    },
+    {
+     "caption": "Men speak and laugh with humming of an engine",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p123_r0.wav",
+     "prompt_index": 123,
+     "replicate": 0
+    },
+    {
+     "caption": "Some claps followed by a man speaking then glass breaking and people laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p124_r0.wav",
+     "prompt_index": 124,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks and then whistles",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p125_r0.wav",
+     "prompt_index": 125,
+     "replicate": 0
+    },
+    {
+     "caption": "Race car racing by some people laughing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p126_r0.wav",
+     "prompt_index": 126,
+     "replicate": 0
+    },
+    {
+     "caption": "Metal clanking followed by steam hissing as a truck engine is running then accelerating",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p127_r0.wav",
+     "prompt_index": 127,
+     "replicate": 0
+    },
+    {
+     "caption": "Two men speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p128_r0.wav",
+     "prompt_index": 128,
+     "replicate": 0
+    },
+    {
+     "caption": "Birds are cooing, and wings flap",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p129_r0.wav",
+     "prompt_index": 129,
+     "replicate": 0
+    },
+    {
+     "caption": "Buzzing sound moving nearer and further",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p130_r0.wav",
+     "prompt_index": 130,
+     "replicate": 0
+    },
+    {
+     "caption": "Rapid clicking occurs, a motor vehicle engine attempts to start and grinds, then the engine fully engages and begins to run and vibrate",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p131_r0.wav",
+     "prompt_index": 131,
+     "replicate": 0
+    },
+    {
+     "caption": "A cat is meowing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p132_r0.wav",
+     "prompt_index": 132,
+     "replicate": 0
+    },
+    {
+     "caption": "Short spraying that stops near the end",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p133_r0.wav",
+     "prompt_index": 133,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult female speaks, and muted speech occurs briefly in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p134_r0.wav",
+     "prompt_index": 134,
+     "replicate": 0
+    },
+    {
+     "caption": "Gusts of wind blowing as leaves rustle and birds chirp in the distance while wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p135_r0.wav",
+     "prompt_index": 135,
+     "replicate": 0
+    },
+    {
+     "caption": "A car skidding its tires and racing away",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p136_r0.wav",
+     "prompt_index": 136,
+     "replicate": 0
+    },
+    {
+     "caption": "Female speech and rubbing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p137_r0.wav",
+     "prompt_index": 137,
+     "replicate": 0
+    },
+    {
+     "caption": "Church bells tolling followed by a smaller bell ringing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p138_r0.wav",
+     "prompt_index": 138,
+     "replicate": 0
+    },
+    {
+     "caption": "A baby whining and crying",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p139_r0.wav",
+     "prompt_index": 139,
+     "replicate": 0
+    },
+    {
+     "caption": "A child talking then a man speaking with bird sounds in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p140_r0.wav",
+     "prompt_index": 140,
+     "replicate": 0
+    },
+    {
+     "caption": "A bleeping noise followed by a static noise",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p141_r0.wav",
+     "prompt_index": 141,
+     "replicate": 0
+    },
+    {
+     "caption": "Baby crying and person tapping his mouth",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p142_r0.wav",
+     "prompt_index": 142,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman talking followed by a young girl talking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p143_r0.wav",
+     "prompt_index": 143,
+     "replicate": 0
+    },
+    {
+     "caption": "Loud vibrating followed by revving",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p144_r0.wav",
+     "prompt_index": 144,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks while bees are buzzing all around",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p145_r0.wav",
+     "prompt_index": 145,
+     "replicate": 0
+    },
+    {
+     "caption": "The wind is blowing, a motor is buzzing and vibration is present, and an adult male is speaking in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p146_r0.wav",
+     "prompt_index": 146,
+     "replicate": 0
+    },
+    {
+     "caption": "A person snores while people communicate",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p147_r0.wav",
+     "prompt_index": 147,
+     "replicate": 0
+    },
+    {
+     "caption": "A vehicle engine running as water is splashing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p148_r0.wav",
+     "prompt_index": 148,
+     "replicate": 0
+    },
+    {
+     "caption": "Metal clacking followed by a man talking as metal rattles while light guitar music plays in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p149_r0.wav",
+     "prompt_index": 149,
+     "replicate": 0
+    },
+    {
+     "caption": "Rattling is followed by pigeon wing flapping and vocalization",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p150_r0.wav",
+     "prompt_index": 150,
+     "replicate": 0
+    },
+    {
+     "caption": "A woman speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p151_r0.wav",
+     "prompt_index": 151,
+     "replicate": 0
+    },
+    {
+     "caption": "A duck quacking as birds chirp and a pigeon cooing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p152_r0.wav",
+     "prompt_index": 152,
+     "replicate": 0
+    },
+    {
+     "caption": "Water trickling, plastic crinkling, followed by a male speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p153_r0.wav",
+     "prompt_index": 153,
+     "replicate": 0
+    },
+    {
+     "caption": "A pretend duck quacks in cartoon fashion while an adult female speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p154_r0.wav",
+     "prompt_index": 154,
+     "replicate": 0
+    },
+    {
+     "caption": "A low loud hum gets lower followed by an explosion",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p155_r0.wav",
+     "prompt_index": 155,
+     "replicate": 0
+    },
+    {
+     "caption": "Scrapping and filing of wood followed by a man talking as a dog barks in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p156_r0.wav",
+     "prompt_index": 156,
+     "replicate": 0
+    },
+    {
+     "caption": "Gurgling water with men singing in background metal scraping metal",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p157_r0.wav",
+     "prompt_index": 157,
+     "replicate": 0
+    },
+    {
+     "caption": "An elderly man speaking",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p158_r0.wav",
+     "prompt_index": 158,
+     "replicate": 0
+    },
+    {
+     "caption": "Dog yapping and panting",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p159_r0.wav",
+     "prompt_index": 159,
+     "replicate": 0
+    },
+    {
+     "caption": "A series of doors slamming open as footsteps shuffle and plastic clack while a woman speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p160_r0.wav",
+     "prompt_index": 160,
+     "replicate": 0
+    },
+    {
+     "caption": "Muffled speech and insect buzzing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p161_r0.wav",
+     "prompt_index": 161,
+     "replicate": 0
+    },
+    {
+     "caption": "Praying with mechanical noise in background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p162_r0.wav",
+     "prompt_index": 162,
+     "replicate": 0
+    },
+    {
+     "caption": "A young girl talks followed by another young girl laughing then a young man yelling as a river stream splashes and flows with a crowd of people talking in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p163_r0.wav",
+     "prompt_index": 163,
+     "replicate": 0
+    },
+    {
+     "caption": "Distant humming of engines with people speaking and whistling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p164_r0.wav",
+     "prompt_index": 164,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaks followed by heavy sizzling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p165_r0.wav",
+     "prompt_index": 165,
+     "replicate": 0
+    },
+    {
+     "caption": "Dog whimpering and barking together with rustling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p166_r0.wav",
+     "prompt_index": 166,
+     "replicate": 0
+    },
+    {
+     "caption": "Burping and then laughing with continuous burping",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p167_r0.wav",
+     "prompt_index": 167,
+     "replicate": 0
+    },
+    {
+     "caption": "An aircraft engine is running smoothly and consistently",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p168_r0.wav",
+     "prompt_index": 168,
+     "replicate": 0
+    },
+    {
+     "caption": "A swarm of insects buzzing as birds chirp in the background while wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p169_r0.wav",
+     "prompt_index": 169,
+     "replicate": 0
+    },
+    {
+     "caption": "A large truck engine running idle as a man is talking and wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p170_r0.wav",
+     "prompt_index": 170,
+     "replicate": 0
+    },
+    {
+     "caption": "A power tool drill operating continuously",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p171_r0.wav",
+     "prompt_index": 171,
+     "replicate": 0
+    },
+    {
+     "caption": "Cup being set down followed a man talking and mixing something in the cup",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p172_r0.wav",
+     "prompt_index": 172,
+     "replicate": 0
+    },
+    {
+     "caption": "Pigeons coo and flap their wings",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p173_r0.wav",
+     "prompt_index": 173,
+     "replicate": 0
+    },
+    {
+     "caption": "A rustling followed by a soulful whistling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p174_r0.wav",
+     "prompt_index": 174,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking followed by a toilet flushing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p175_r0.wav",
+     "prompt_index": 175,
+     "replicate": 0
+    },
+    {
+     "caption": "A fire truck sounds the siren as it travels",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p176_r0.wav",
+     "prompt_index": 176,
+     "replicate": 0
+    },
+    {
+     "caption": "Continuous crinkling in a quiet environment",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p177_r0.wav",
+     "prompt_index": 177,
+     "replicate": 0
+    },
+    {
+     "caption": "Pigeons cooing as wood clanks and an animal hisses",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p178_r0.wav",
+     "prompt_index": 178,
+     "replicate": 0
+    },
+    {
+     "caption": "Whistling with wings flapping, birds chirping, and pigeons cooing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p179_r0.wav",
+     "prompt_index": 179,
+     "replicate": 0
+    },
+    {
+     "caption": "Wind blows hard",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p180_r0.wav",
+     "prompt_index": 180,
+     "replicate": 0
+    },
+    {
+     "caption": "An adult female speaks and an animal growls playfully",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p181_r0.wav",
+     "prompt_index": 181,
+     "replicate": 0
+    },
+    {
+     "caption": "A motorboat engine running as a man is talking followed by a plastic clank while wind blows into a microphone",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p182_r0.wav",
+     "prompt_index": 182,
+     "replicate": 0
+    },
+    {
+     "caption": "A crowd of people applauding and cheering",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p183_r0.wav",
+     "prompt_index": 183,
+     "replicate": 0
+    },
+    {
+     "caption": "Water sloshes as a motor runs, then a man briefly speaks",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p184_r0.wav",
+     "prompt_index": 184,
+     "replicate": 0
+    },
+    {
+     "caption": "A man talking during footsteps on leaves as birds chirp in the background.",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p185_r0.wav",
+     "prompt_index": 185,
+     "replicate": 0
+    },
+    {
+     "caption": "Water trickles down followed by some rattling",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p186_r0.wav",
+     "prompt_index": 186,
+     "replicate": 0
+    },
+    {
+     "caption": "Aircraft engine revs and creates propeller which",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p187_r0.wav",
+     "prompt_index": 187,
+     "replicate": 0
+    },
+    {
+     "caption": "Vehicle running with a far away voice in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p188_r0.wav",
+     "prompt_index": 188,
+     "replicate": 0
+    },
+    {
+     "caption": "Camera rattling and muffling as a woman speaks in the background",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p189_r0.wav",
+     "prompt_index": 189,
+     "replicate": 0
+    },
+    {
+     "caption": "A man speaking as someone hisses while pigeons are cooing and bird wings are flapping",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p190_r0.wav",
+     "prompt_index": 190,
+     "replicate": 0
+    },
+    {
+     "caption": "A truck engine running while warning beeps sound followed by a man yelling then compressed air releasing",
+     "wav": "/teamspace/jobs/r2-shortft/artifacts/audioldm-modality-swap-pruning/artifacts/icassp_gate0/r2_shortft/gen/shortft_ac_native_p191_r0.wav",
+     "prompt_index": 191,
+     "replicate": 0
+    }
+   ],
+   "reps": 1
+  }
+ ],
+ "generation_provenance": {
+  "shortft__ac_short": {
+   "gen_manifest_sha256": "6079a0735c48d8352a26d9f737f93746e9843e0ce92e2295dffd9cf10f44748a",
+   "n": 192,
+   "devices": [
+    "cuda"
+   ],
+   "git_sha": "6c0f85e34fd916526d9e60eb3a767357911c4af0",
+   "checkpoint": "shortft_raw:223e4a9a448926db",
+   "recipe": {
+    "name": "frozen",
+    "ddim": 50,
+    "guidance": 2.5,
+    "eta": 0.0,
+    "latent_t": 96,
+    "duration_s": 3.84,
+    "reps": 1,
+    "gen_salt": "RECOVERY-CROSS-SEVERITY-REP-1|GENERATION|2026-08-30",
+    "weight_convention": "ema",
+    "first_n": null,
+    "tag": null
+   },
+   "frames": 61472
+  },
+  "shortft__ac_native": {
+   "gen_manifest_sha256": "6d566c6a9574d806ff11a304edeaad48cc73e9a1b4ce9d363f3916a99604fe7d",
+   "n": 192,
+   "devices": [
+    "cuda"
+   ],
+   "git_sha": "6c0f85e34fd916526d9e60eb3a767357911c4af0",
+   "checkpoint": "shortft_raw:223e4a9a448926db",
+   "recipe": {
+    "name": "frozen",
+    "ddim": 50,
+    "guidance": 2.5,
+    "eta": 0.0,
+    "latent_t": 256,
+    "duration_s": 10.24,
+    "reps": 1,
+    "gen_salt": "RECOVERY-CROSS-SEVERITY-REP-1|GENERATION|2026-08-30",
+    "weight_convention": "ema",
+    "first_n": null,
+    "tag": null
+   },
+   "frames": 163872
+  }
+ },
+ "protocol_doc_sha256": "ede6a0aae4c53a7c71cff36b854d4938651111f729924f0ff481eb9e46240111",
+ "job": "shortft",
+ "convention": "each group = ONE seed-once fused-CLAP call in (prompt_index, replicate) order (rev 365dea6e); floors are shuffled captions from the same embeddings"
+}

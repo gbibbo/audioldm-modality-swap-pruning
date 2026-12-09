@@ -12,7 +12,7 @@ Not here:
 * model checkpoints.
 * credentials.
 
-The total size is about 3 MB of JSON.
+The total size is about 10 MB: about 3 MB of JSON plus about 6.5 MB of job logs.
 
 ## Layout
 
@@ -30,7 +30,15 @@ stages/<stage>__<job>.json       stage completion record (shards, skipped, finis
 frozen_reference/                the frozen per-prompt scores of the submitted paper (Lightning scorer outputs), byte-identical
   xsev_sev2_groups_out.json      sha256 6235857f…; P (pruned2_A) and P+FT (recovered2), r0; the gate's reference and E2's r0
   xsev_dense192_groups_out.json  sha256 e8029325…; dense control (not used by the rebuttal verdicts)
+manifests_r0_frozen/<cell>.json  the 4 frozen r0 cells (pruned2_A, recovered2 x 2 contexts) as recovered from the
+                                 Lightning Studio on 2026-12-06: prompt_index, ytid, wav, wav_sha256, and the sha256
+                                 of the source generation manifest and transfer tar
+runs/<job>/attempt-NN.log        the raw log of each direct Colab attempt (setup, generation or scoring), as captured
+runs/<job>/attempt-NN.result.json   outcome, finished_utc, code SHA, ops SHA, GPU
+SHA256SUMS_r0_and_runs           sha256 of every file in manifests_r0_frozen/ and runs/
 ```
+
+The other per-prompt scorer outputs of the paper are in `configs/research/paper_score_outputs/`.
 
 Both sha256 values are the ones committed in `configs/research/xsev_dense_192_control_result.json` (`inputs`).
 The verdict script reads these files at `artifacts/icassp_gate0/_score_tmp/`, which is gitignored. The copies here are
